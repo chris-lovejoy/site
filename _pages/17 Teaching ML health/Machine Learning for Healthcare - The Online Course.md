@@ -108,8 +108,8 @@ In this video, I share my thoughts about how best to get started with machine le
 
 ### From this course:
 
--   [PDF summary of this course](https://drive.google.com/file/d/1Ly0BM_joF9Xeu8ihoAxTA0tUm69ArqZL/view?usp=sharing)
--   [PDF summary of how to read a machine learning paper](https://drive.google.com/file/d/1CxRHRLqONNyYnzlQXJxNYGdXQeUHuBsL/view)
+-   [PDF summary of this course](/assets/pdfs/ML for healthcare course summary.pdf)
+-   [PDF summary of how to read a machine learning paper](/assets/pdfs/Checklist for ML in healthcare papers.pdf)
 
 ### Other useful resources:
 
