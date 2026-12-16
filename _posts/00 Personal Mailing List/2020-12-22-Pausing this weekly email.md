@@ -42,7 +42,7 @@ I wrote several email series:
 
 - Being productive as a parent: [1](/write-off), 2, 3, 4
     
-- AI in healthcare: [1](/PT2020S), [2](https://web.archive.org/web/20200609063740/https://chrislovejoy.me/drugs/), [3](/ai-replace-doctors), 4
+- AI in healthcare: [1](/PT2020S), 2, [3](/ai-replace-doctors), 4
     
 - Transitioning into data science / learning to code: [1](/technical-mentors), [2](/technical-portfolio), [3](/bootcamp-course), [4](/domain-specific-machine-learning), [5](/all-projects), [6](/learn-projects)
     
