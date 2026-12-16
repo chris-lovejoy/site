@@ -65,6 +65,47 @@ jobs:
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v3
 
+  # Checks on the built site. These block a PR, but not a deployment: a push
+  # straight to main still goes live, with a failed run to flag the problem.
+  check:
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # to compare with the base commit
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+      - name: Setup Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 'lts/*'
+      - name: Download the built site
+        uses: actions/download-artifact@v8
+        with:
+          name: github-pages
+          path: artifact
+      - name: Unpack the built site
+        run: mkdir _site && tar -xf artifact/artifact.tar -C _site
+      - name: Check internal links and images
+        run: bash tools/check/links.sh _site
+      - name: Check pages in a browser
+        if: ${{ !cancelled() }}
+        run: |
+          npm install --no-save --ignore-scripts playwright-core@1.66.0
+          node tools/check/browser.mjs _site
+      - name: Check image sizes
+        if: ${{ !cancelled() && github.event_name != 'workflow_dispatch' }}
+        run: bash tools/check/image-size.sh "$BASE"
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+
   # Deployment job (skipped on pull requests — those only verify the build)
   deploy:
     if: github.event_name != 'pull_request'

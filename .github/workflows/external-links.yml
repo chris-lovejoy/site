@@ -1,0 +1,43 @@
+name: External links
+
+# Checks links to other sites once a month and lists dead ones in a GitHub
+# issue. Not run on PRs, because other sites go down at random.
+on:
+  schedule:
+    - cron: "0 7 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  external-links:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: --config tools/check/lychee.toml _posts _pages _tabs _notes _layouts/home.html
+          output: report.md
+          fail: false
+
+      - name: Report dead links in an issue
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: Dead external links
+        run: |
+          issue=$(gh issue list --state open --limit 200 --json number,title \
+            --jq "[.[] | select(.title == \"$TITLE\")][0].number // empty")
+          if [ -n "$issue" ]; then
+            gh issue edit "$issue" --body-file report.md
+            gh issue comment "$issue" --body "Checked again: the list above is up to date."
+          else
+            gh issue create --title "$TITLE" --body-file report.md
+          fi
