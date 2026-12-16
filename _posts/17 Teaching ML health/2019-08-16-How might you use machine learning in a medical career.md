@@ -53,7 +53,7 @@ There are an increasingly large number of companies working to use machine learn
 ### Routes in and recommended next steps:
 
 -   [Networking](https://www.youtube.com/watch?v=1N1w1HTpNWw)
--   Monitor opportunities boards such as [Doctorpreneurs](https://www.opportunities.doctorpreneurs.com/) and [Medic Footprints](https://medicfootprints.org/career-opportunities/)
+-   Monitor opportunities boards such as [Doctorpreneurs](https://doctorpreneurs.com/opportunities/) and [Medic Footprints](https://medicfootprints.org/career-opportunities/)
 -   Contact companies directly
 
 

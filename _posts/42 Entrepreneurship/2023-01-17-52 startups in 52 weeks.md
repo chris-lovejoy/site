@@ -44,7 +44,7 @@ Pieter [defines a startup](https://levels.io/12-startups-12-months/) quite broad
 
 **Week 0 (2nd Jan - 8th Jan)**: I came up with the *idea* of the 52 startups. I was still on holiday and didn't *truly* ship anything, so not counting this week towards the 52.
 
-**Week 1 (9th Jan - 15th Jan)**: I launched [CheckMyWriting.com](https://checkmyforeignwriting.com/). I summarised my learnings [here](/check-my-writing).
+**Week 1 (9th Jan - 15th Jan)**: I launched [CheckMyWriting.com](https://web.archive.org/web/20230930094815/https://checkmyforeignwriting.com/). I summarised my learnings [here](/check-my-writing).
 
 **Week 2 (16th - 22nd Jan)**: I launched my personal website (www.chrislovejoy.me). (Stretching the 'startup' idea here.. but I do hope to monetise this site at some point, and I spent 30+ hours on this, so didn't have time to ship much else.)
 

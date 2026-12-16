@@ -52,7 +52,7 @@ However, **I think we're now at the point where we can make the friction to shar
 
 Maybe there's scope for a back-and-forth between the LLM during the creation process. **The LLM could prompt you to think about certain recent experiences or learnings to get the ball rolling** - and it could ask clarifying questions to help it distill the thoughts effectively.
 
-I've seen Jason Liu (a fellow builder in the LLM space) do some variation of this, for example. He has a bunch of blog posts that are transcriptions of audio recordings ([eg](https://jxnl.github.io/blog/writing/2023/02/05/centaur-chess/)), as well as tweets which are transcriptions from him talking into a camera ([eg](https://twitter.com/jxnlco/status/1788558053094117691)).
+I've seen Jason Liu (a fellow builder in the LLM space) do some variation of this, for example. He has a bunch of blog posts that are transcriptions of audio recordings ([eg](https://web.archive.org/web/20240120142824/https://jxnl.github.io/blog/writing/2023/02/05/centaur-chess/)), as well as tweets which are transcriptions from him talking into a camera ([eg](https://twitter.com/jxnlco/status/1788558053094117691)).
 
 So if this works, maybe **my process simply becomes: Spend the day doing *cool stuff*. Sit down for 10 mins at the end of the day, answering questions from an AI and riffing into a camera.** And all the rest is taken care of.
 

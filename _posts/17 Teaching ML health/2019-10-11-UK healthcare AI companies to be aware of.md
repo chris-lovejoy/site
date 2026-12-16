@@ -48,7 +48,7 @@ Babylon are one of the top-funded private healthcare AI companies in the UK. The
 
 **In their words:** Babylon’s mission is to put an accessible and affordable health service in the hands of every person on earth.
 
-**Careers opportunities:** They offer a ‘clinical AI fellowship’ for doctors above F2 level. [https://www.babylonhealth.com/careers-hub/careers-hub](https://www.babylonhealth.com/careers-hub/careers-hub)
+**Careers opportunities:** They offer a ‘clinical AI fellowship’ for doctors above F2 level. [https://www.babylonhealth.com/careers-hub/careers-hub](https://web.archive.org/web/20190719054845/https://www.babylonhealth.com/careers-hub/careers-hub/)
 
 ---
 

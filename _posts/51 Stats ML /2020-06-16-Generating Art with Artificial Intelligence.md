@@ -6,7 +6,7 @@ public_date: 2020-06-16 00:00:00
 tags:
   - Machine Learning
   - Coding
-image: assets/images/article-covers/Alexanderplatz-1.png
+image: assets/images/article-covers/Alexanderplatz-1.jpg
 type: article
 status: complete
 ---
@@ -26,13 +26,13 @@ _I spent a good many evenings eating in this dining hall throughout my 6 years a
 
 ### Alexanderplatz, Berlin (in the style of ["The Great Wave"](https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa))
 
-![](/assets/images/article-images/Alexanderplatz.png)
+![](/assets/images/article-images/Alexanderplatz.jpg)
 
 _I met my partner in Alexanderplatz - this style felt right_
 
 ### A mountain house (in the style of ['Wreck' by Peter Lanyon](https://www.tate.org.uk/art/artworks/lanyon-wreck-t03693))
 
-![](/assets/images/article-images/mountain_house-wreck_CL2.png)
+![](/assets/images/article-images/mountain_house-wreck_CL2.jpg)
 
 _I want to live in a mountain house_
 
@@ -44,7 +44,7 @@ _I grew up in this village_
 
 ### Caius Library, Cambridge (in the style of [Udnie by Picabia](https://en.wikipedia.org/wiki/File:Francis_Picabia,_1913,_Udnie_(Young_American_Girl,_The_Dance),_oil_on_canvas,_290_x_300_cm,_Mus%C3%A9e_National_d%E2%80%99Art_Moderne,_Centre_Georges_Pompidou,_Paris..jpg))
 
-![](/assets/images/article-images/caius_lib-udnie_CL2.png)
+![](/assets/images/article-images/caius_lib-udnie_CL2.jpg)
 
 _I spent perhaps more time than I should have studying in this library_
 

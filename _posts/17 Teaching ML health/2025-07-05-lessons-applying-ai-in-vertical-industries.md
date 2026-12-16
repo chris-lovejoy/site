@@ -19,7 +19,7 @@ Building vertical AI applications presents unique challenges. The playbook is st
 
 There were a lot of great talks about vertical AI applications. The ones that stood out to me were:
 
-- [WhyHow AI](https://whyhow.ai/) talking about how they scrape the web and surface trends to litigation lawyers
+- [WhyHow AI](https://web.archive.org/web/20250521092612/https://whyhow.ai/) talking about how they scrape the web and surface trends to litigation lawyers
 - [Stride](https://stride.ai/) talking about their SMS-based support system for people needing healthcare advice
 - [Harvey AI](https://www.harvey.ai/) talking about their RAG system for indexing 10s of millions of legal docs and surfacing to lawyers
 
@@ -65,7 +65,7 @@ At Anterior, we believe healthcare administration workflows can be broken down i
 
 ## Structuring unstructured domain knowledge to anchor AI outputs
 
-A helpful approach here is to make an explicit, structured representation of the domain knowledge. Tom Smoker from [WhyHow.AI](https://whyhow.ai/) outlined how they do this in the legal domain using knowledge graphs. He outlined the advantages from doing so:
+A helpful approach here is to make an explicit, structured representation of the domain knowledge. Tom Smoker from [WhyHow.AI](https://web.archive.org/web/20250521092612/https://whyhow.ai/) outlined how they do this in the legal domain using knowledge graphs. He outlined the advantages from doing so:
 
 - you can empower domain experts to directly directly interact with the knowledge in natural language
 - you can directly modify the graphs based on domain expertise
@@ -83,11 +83,11 @@ This high bar is true in healthcare too and we've taken similar approaches. We a
 
 Overall, it was a great experience and I learned a lot. If you want to check out the original talks we referred to, check them out here:
 
-- [Beyond Documents - Implementing Knowledge Graphs in Legal Agents](https://www.youtube.com/live/RR5le0K4Wtw?feature=shared&t=11060) - [WhyHow.AI](https://whyhow.ai/)
+- [Beyond Documents - Implementing Knowledge Graphs in Legal Agents](https://www.youtube.com/live/RR5le0K4Wtw?feature=shared&t=11060) - [WhyHow.AI](https://web.archive.org/web/20250521092612/https://whyhow.ai/)
 - [Case Study + Deep Dive - Telemedicine Support Agents with LangGraph+MCP](https://www.youtube.com/watch?v=sn79oS4MZFI)
 - [Scaling Enterprise-Grade RAG Systems: Lessons from the Legal Frontier - Harvey AI](https://www.youtube.com/live/a0TyTMDh1is?feature=shared&t=1480)
 
 
 ---
 
-*Original version at [Anterior.com](https://www.anterior.com/insights/vertical-ai-takeaways)*.
+*Original version at [Anterior.com](https://www.anterior.com/insights/building-ai/vertical-ai-takeaways)*.

@@ -13,7 +13,7 @@ tags:
 
 #### **TL;DR**
 
-I’m committing to _not_ writing weekly emails or making YouTube videos until atleast mid-2021. I’m also strictly reducing content consumption. Basically, I’m [switching from output to input](https://buttondown.email/ChrisLovejoy/archive/how-to-make-the-most-of-free-moments/?utm_source=chris-lovejoy&utm_medium=email). I’m going to be focussed on a few specific areas.
+I’m committing to _not_ writing weekly emails or making YouTube videos until atleast mid-2021. I’m also strictly reducing content consumption. Basically, I’m [switching from output to input](/moments). I’m going to be focussed on a few specific areas.
 
 (I’ll still be checking my emails, so feel free to stay in touch.)
 
@@ -31,7 +31,7 @@ I reflected on mediums through which to do this at the end of last year, and opt
 
 I shared my rationale for the weekly email, which was basically (i) commit to weekly to build the writing habit, (ii) make it public to ensure I put in the effort and (iii) encourage myself to stop and reflect.
 
-A month in I added another condition: [to avoid superficiality](https://buttondown.email/ChrisLovejoy/archive/avoiding-superficiality-the-future-of-this-weekly/?utm_source=chris-lovejoy&utm_medium=email) by writing on larger topics as a series of smaller emails.
+A month in I added another condition: to avoid superficiality by writing on larger topics as a series of smaller emails.
 
 Alongside this, I committed to making one YouTube video a week. I played around with various different ‘types’ of video, including vlogs, educational videos and reflections.
 
@@ -40,11 +40,11 @@ Alongside this, I committed to making one YouTube video a week. I played around 
 
 I wrote several email series:
 
-- Being productive as a parent: [1](https://buttondown.email/ChrisLovejoy/archive/never-writing-ourselves-off-productivity-lessons/?utm_source=chris-lovejoy&utm_medium=email), [2](https://buttondown.email/ChrisLovejoy/archive/matching-tasks-to-moments-a-method-to-maximise/?utm_source=chris-lovejoy&utm_medium=email), [3](https://buttondown.email/ChrisLovejoy/archive/strategies-for-sleeping-less-lessons-from/?utm_source=chris-lovejoy&utm_medium=email), [4](https://buttondown.email/ChrisLovejoy/archive/the-benefits-of-breaking-routines/?utm_source=chris-lovejoy&utm_medium=email)
+- Being productive as a parent: [1](/write-off)
     
-- AI in healthcare: [1](https://buttondown.email/ChrisLovejoy/archive/machine-learning-in-medicine-in-the-2020s-my/?utm_source=chris-lovejoy&utm_medium=email), [2](https://buttondown.email/ChrisLovejoy/archive/artificial-intelligence-in-drug-discovery/?utm_source=chris-lovejoy&utm_medium=email), [3](https://buttondown.email/ChrisLovejoy/archive/will-ai-replace-doctors/?utm_source=chris-lovejoy&utm_medium=email), [4](https://buttondown.email/ChrisLovejoy/archive/what-can-doctors-do-that-ai-cant/?utm_source=chris-lovejoy&utm_medium=email)
+- AI in healthcare: [1](/PT2020S), [2](/ai-replace-doctors)
     
-- Transitioning into data science / learning to code: [1](https://buttondown.email/ChrisLovejoy/archive/finding-and-learning-from-technical-mentors/?utm_source=chris-lovejoy&utm_medium=email), [2](https://buttondown.email/ChrisLovejoy/archive/building-a-project-portfolio/?utm_source=chris-lovejoy&utm_medium=email), [3](https://buttondown.email/ChrisLovejoy/archive/should-i-go-on-a-project-based-course-bootcamp/?utm_source=chris-lovejoy&utm_medium=email), [4](https://buttondown.email/ChrisLovejoy/archive/3-routes-to-combine-machine-learning-with-domain/?utm_source=chris-lovejoy&utm_medium=email), [5](https://buttondown.email/ChrisLovejoy/archive/every-coding-project-i-ever-did-and-what-i-learnt/?utm_source=chris-lovejoy&utm_medium=email), [6](https://buttondown.email/ChrisLovejoy/archive/6-reasons-to-learn-coding-through-projects/?utm_source=chris-lovejoy&utm_medium=email)
+- Transitioning into data science / learning to code: [1](/technical-mentors), [2](/technical-portfolio), [3](/bootcamp-course), [4](/domain-specific-machine-learning), [5](/all-projects), [6](/learn-projects)
     
 - Project for life automation: [1](https://chrislovejoy.me/job-scraper/?utm_source=chris-lovejoy&utm_medium=email), [2](https://towardsdatascience.com/i-created-my-own-youtube-algorithm-to-stop-me-wasting-time-afd170f4ca3a?utm_source=chris-lovejoy&utm_medium=email)
     
@@ -66,7 +66,7 @@ But far cooler than the numbers, in my opinion, are all the side perks from shar
 
 - Connecting you with like-minded people and creating cool opportunities (which are sometimes hard to predict).
     
-- Having an audience to collaborate with. (E.g. loads of great contributions to [ExplainThisPaper.com](http://explainthispaper.com/?utm_source=chris-lovejoy&utm_medium=email) have come via this newsletter)
+- Having an audience to collaborate with. (E.g. loads of great contributions to [ExplainThisPaper.com](https://web.archive.org/web/20201206011819/https://explainthispaper.com/) have come via this newsletter)
     
 - Building a business around. Lots of people have done this successfully. (I made a few £1,000s this year, but this is small relative to the time investment)
     

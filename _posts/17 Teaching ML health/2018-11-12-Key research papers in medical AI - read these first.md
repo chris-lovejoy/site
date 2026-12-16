@@ -15,7 +15,7 @@ This is an extremely active research field, with new papers published regularly.
 
 (Note: we have only included peer-reviewed papers, and not those solely published on arxiv.)
 
-For several of these papers, we have written [short summaries](https://explainthispaper.com) to outline the key findings and implications of the paper.
+For several of these papers, we have written [short summaries](https://web.archive.org/web/20201206011819/https://explainthispaper.com/) to outline the key findings and implications of the paper.
 
 ### General perspectives
 
@@ -25,15 +25,15 @@ For several of these papers, we have written [short summaries](https://explainth
 
 ### A selection of important papers (in chronological order)
 
-["Dermatologist-level classification of skin cancer with deep neural networks”](https://www.nature.com/articles/nature21056) – Esteva et al. (Nature, Feb 2017) - **_[see our summary here](https://chrislovejoy.me/melanoma/)_**
+["Dermatologist-level classification of skin cancer with deep neural networks”](https://www.nature.com/articles/nature21056) – Esteva et al. (Nature, Feb 2017)
 
 ["Passive Detection of Atrial Fibrillation Using a Commercially Available Smartwatch"](https://jamanetwork.com/journals/jamacardiology/fullarticle/2675364) - Tison et al. (JAMA Cardiology, May 2018)
 
-[“Clinically applicable deep learning for diagnosis and referral in retinal disease”](https://www.nature.com/articles/s41591-018-0107-6) - De Fauw et al. (Nature Medicine, Aug 2018) - _**[see our summary here](https://explainthispaper.com/automatically-diagnosing-retinal-disease-eye-scans/)**_
+[“Clinically applicable deep learning for diagnosis and referral in retinal disease”](https://www.nature.com/articles/s41591-018-0107-6) - De Fauw et al. (Nature Medicine, Aug 2018) - _**[see our summary here](https://web.archive.org/web/20230205143842/https://explainthispaper.com/automatically-diagnosing-retinal-disease-eye-scans/)**_
 
 ["Development and validation of a deep-learning algorithm for the detection of polyps during colonoscopy"](https://www.nature.com/articles/s41551-018-0301-3) - Wang et al. (Nature Biomedical Engineering, Oct 2018)
 
-[“The Artificial Intelligence Clinician learns optimal treatment strategies for sepsis in intensive care.”](https://www.ncbi.nlm.nih.gov/pubmed/30349085) – Komorowski et al. (Nature Medicine, Nov 2018) - **_[see our summary here](https://explainthispaper.com/recommending-doses-iv-fluids-and-vasopressor-sepsis-reinforcement-learning/)_**
+[“The Artificial Intelligence Clinician learns optimal treatment strategies for sepsis in intensive care.”](https://www.ncbi.nlm.nih.gov/pubmed/30349085) – Komorowski et al. (Nature Medicine, Nov 2018) - **_[see our summary here](https://web.archive.org/web/20230322160946/https://explainthispaper.com/recommending-doses-iv-fluids-and-vasopressor-sepsis-reinforcement-learning/)_**
 
 ["Deep learning for chest radiograph diagnosis: A retrospective comparison of the CheXNeXt algorithm to practicing radiologists"](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002686) - Rajpurkar et al. (PloS Medicine, Nov 2018)
 
