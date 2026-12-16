@@ -81,6 +81,6 @@ An LLM-native approach to building AI products is characterized by:
 
 ---
 
-*Also published at [Anterior.com](https://www.anterior.com/insights/machine-learning-vs-llm)*.
+*Also published at [Anterior.com](https://www.anterior.com/insights/building-ai/machine-learning-vs-llm)*.
 
 
