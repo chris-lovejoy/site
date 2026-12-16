@@ -40,9 +40,9 @@ Alongside this, I committed to making one YouTube video a week. I played around 
 
 I wrote several email series:
 
-- Being productive as a parent: [1](/write-off), 2, 3, 4
+- Being productive as a parent: [1](/write-off)
     
-- AI in healthcare: [1](/PT2020S), 2, [3](/ai-replace-doctors), 4
+- AI in healthcare: [1](/PT2020S), [2](/ai-replace-doctors)
     
 - Transitioning into data science / learning to code: [1](/technical-mentors), [2](/technical-portfolio), [3](/bootcamp-course), [4](/domain-specific-machine-learning), [5](/all-projects), [6](/learn-projects)
     
