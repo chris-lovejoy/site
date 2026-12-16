@@ -90,4 +90,4 @@ Overall, it was a great experience and I learned a lot. If you want to check out
 
 ---
 
-*Original version at [Anterior.com](https://www.anterior.com/insights/vertical-ai-takeaways)*.
+*Original version at [Anterior.com](https://www.anterior.com/insights/building-ai/vertical-ai-takeaways)*.

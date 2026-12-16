@@ -65,7 +65,7 @@ image:
 
 I help organizational leaders generate ROI from their AI investments, particularly in healthcare and life sciences, by building systems to incorporate domain expertise, leveraging pragmatic evaluations, and embedding LLM-native best practices. My experience:
 - 9 years practicing and training as a doctor then 7 years building AI products. My healthcare AI research has 1700+ citations (including the [first review paper comparing AI to clinicians](https://www.bmj.com/content/368/bmj.m689.abstract)). I trained ML algorithms pre-LLMs and then helped write the playbook for LLM-powered applications in healthcare.
-- Head of Clinical AI at Sequoia-backed startup [Anterior](https://www.anterior.com/insights/company-news/anterior-secures-usd20-million-series-a-to-unlock-administrative-efficiencies-for-healthcare) (seed -> series B), founding AI lead at Cera (seed -> series B) and founder of an EF-backed healthcare startup.
+- Head of Clinical AI at Sequoia-backed startup [Anterior](https://www.anterior.com/insights/announcements/anterior-secures-usd20-million-series-a-to-unlock-administrative-efficiencies-for-healthcare) (seed -> series B), founding AI lead at Cera (seed -> series B) and founder of an EF-backed healthcare startup.
 - Built healthcare AI systems processing millions of patients with 99%+ accuracy, [pioneering novel LLM architectures and human-in-the-loop review processes](https://www.youtube.com/watch?v=MRM7oA3JsFs) that scaled from solo development to production teams of 20+.
 
 I love working with frontier healthtech and life science startups (Series A and beyond) to build production-ready AI systems from the ground up, and with healthcare enterprises - including providers, payers, pharma, and medtech companies - to turn AI pilots into deployed products that deliver measurable value.
@@ -126,7 +126,7 @@ I bridge this gap. As a doctor who's built AI systems for 7 years, I understand 
 
 The “pre-LLM” era approach doesn’t work in today’s LLM world, yet most companies haven’t caught up. Building LLM-powered products requires new skill sets and approaches: context engineering, workflow decomposition and evaluation systems - rather than feature engineering, model architecture design and model accuracy optimization.
 
-I've lived through this evolution. I operated in this 'pre-LLM' world; I built state-of-the-art deep learning algorithms and published [the first study to compare AI and doctors](https://www.bmj.com/content/368/bmj.m689.abstract). I then spent 2 years building LLM-powered products for healthcare admin at a [Sequoia-backed start-up](https://www.anterior.com/insights/company-news/anterior-secures-usd20-million-series-a-to-unlock-administrative-efficiencies-for-healthcare). I help teams build in an LLM-native way; in how they architect their applications and write code, in how they hire and train their staff and in their operational processes.
+I've lived through this evolution. I operated in this 'pre-LLM' world; I built state-of-the-art deep learning algorithms and published [the first study to compare AI and doctors](https://www.bmj.com/content/368/bmj.m689.abstract). I then spent 2 years building LLM-powered products for healthcare admin at a [Sequoia-backed start-up](https://www.anterior.com/insights/announcements/anterior-secures-usd20-million-series-a-to-unlock-administrative-efficiencies-for-healthcare). I help teams build in an LLM-native way; in how they architect their applications and write code, in how they hire and train their staff and in their operational processes.
 
 
 <!-- ### My background is not like many others
@@ -137,7 +137,7 @@ I've used my medical background to figure out how we should be incorporating dom
 
 I've led >20 projects at the cutting edge of AI in healthcare. My mandate has always been: *AI can now do X - how can we use this to solve a real pain point, while proving and maintaining a strong performance over time*.
 
-In the last 2 years, AI capability has improved beyond a point that many never thought it would reach. As part of the founding team at [Anterior](https://www.anterior.com/news/anterior-raises-series-a), I've been at the forefront of that change. 
+In the last 2 years, AI capability has improved beyond a point that many never thought it would reach. As part of the founding team at [Anterior](https://www.anterior.com/insights/announcements/anterior-secures-usd20-million-series-a-to-unlock-administrative-efficiencies-for-healthcare), I've been at the forefront of that change. 
 
 I know what it takes to go from theory to real-world impact. Rather than telling you about the latest shiny new models, I'll guide you towards practical solutions:
 - Create simple baselines
@@ -145,7 +145,7 @@ I know what it takes to go from theory to real-world impact. Rather than telling
 - Prioritise business outcomes
 
 This pragmatic approach has been at the core of the following:
-- Building a clinical decision making system used by US healthcare insurers that cover 10s of millions of lives (at [Anterior](https://www.anterior.com/news/anterior-raises-series-a))
+- Building a clinical decision making system used by US healthcare insurers that cover 10s of millions of lives (at [Anterior](https://www.anterior.com/insights/announcements/anterior-secures-usd20-million-series-a-to-unlock-administrative-efficiencies-for-healthcare))
 - Building algorithms to predict clinical need, enabling the safer delivery of home care (at [Cera Care](https://sifted.eu/articles/cera-biggest-elderly-care-round)) 
 - Building the first model to accurately predict blood glucose from non-invasive measurements (at [ZOE](https://techcrunch.com/2024/07/30/nutrition-microbiome-zoe/)) -->
 

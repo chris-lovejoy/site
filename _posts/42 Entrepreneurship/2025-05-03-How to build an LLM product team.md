@@ -14,7 +14,7 @@ status: complete
 
 Team is the single biggest predictor of success -- but there's no 'playbook' yet for what teams building LLM products should look like.
 
-At Anterior, we've gone from first mover in the health insurance space to [raising $25M](https://www.anterior.com/news/anterior-secures-usd20-million-series-a-to-unlock-administrative-efficiencies-for-healthcare) and serving health insurers covering 50 million American lives.
+At Anterior, we've gone from first mover in the health insurance space to [raising $25M](https://www.anterior.com/insights/announcements/anterior-secures-usd20-million-series-a-to-unlock-administrative-efficiencies-for-healthcare) and serving health insurers covering 50 million American lives.
 
 As our company has grown from 4 to 40, we've made great progress and learnt from our mistakes along the way. I'll share some observations and recommendations based on my experiences of this journey.
 
