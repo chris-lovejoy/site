@@ -29,10 +29,16 @@
             {% endif %}
 
           {% elsif page.layout == 'category' or page.layout == 'tag' %}
+            <!-- Only link to the Tags or Categories page if it is turned on in _tabs -->
+            {% capture parent_url %}/{{ item }}/{% endcapture %}
+            {% assign parent_tab = site.tabs | where: 'url', parent_url | first %}
+            {% assign parent_name = site.data.locales[include.lang].tabs[item] | default: page.title %}
             <span>
-              <a href="{{ item | append: '/' | relative_url }}">
-                {{- site.data.locales[include.lang].tabs[item] | default: page.title -}}
-              </a>
+              {%- if parent_tab -%}
+                <a href="{{ parent_url | relative_url }}">{{ parent_name }}</a>
+              {%- else -%}
+                {{ parent_name }}
+              {%- endif -%}
             </span>
           {% endif %}
         {% endfor %}
