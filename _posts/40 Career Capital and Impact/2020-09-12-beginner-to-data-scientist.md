@@ -291,7 +291,7 @@ The [S2DS program](http://www.s2ds.org/) is great — I’d highly recommend
 
 I used the AI technique “style transfer” to take personal photos and give them an artistic style. I adapted existing code from GitHub.
 
-![](/assets/images/article-images/Alexanderplatz.png)
+![](/assets/images/article-images/Alexanderplatz.jpg)
 
 #### Main learnings and reflections:
 

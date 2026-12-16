@@ -62,7 +62,7 @@ This typically involves executing a fairly standard "data science" pipeline, whi
 
 ### So... where does AI and machine learning fit in?
 
-![](/assets/images/article-images/wheres-the-ai.gif)
+![](/assets/images/article-images/wheres-the-ai.webp)
 
 "Data science" encompasses the wider area of **using data to answer questions and to make predictions**. Machine learning techniques are *one* set of the tools that we can use. They're used pretty commonly, although sometimes "boring" statistical techniques are more appropriate.
 

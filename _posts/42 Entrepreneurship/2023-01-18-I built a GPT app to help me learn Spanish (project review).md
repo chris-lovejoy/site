@@ -20,7 +20,7 @@ After writing text in a language you're learning, it provides (with the help of 
 - the complexity of the text (using the CEFR framework)
 - an error-proof version of your writing
 
-![check-my-writing-tool](/assets/images/article-images/check-my-writing.gif)
+![check-my-writing-tool](/assets/images/article-images/check-my-writing.webp)
 
 The main motivation is that I'm learning Spanish and find writing short essays to be the best way for me to progress.
 
