@@ -97,7 +97,7 @@ I loved the [Total Language Transfer course](https://www.languagetransfer.org/co
 ### 2. Sharing in public creates accountability
 Even if nobody reads this articles, the fact that somebody *may* just check out this article and see that I haven't followed through can be a powerful motivational force.
 
-Initial inspiration for this came from stumbling across [Jamal's notes](https://notes.soyjamal.com).
+Initial inspiration for this came from stumbling across [Jamal's notes](https://web.archive.org/web/20230107052928/https://notes.soyjamal.com/).
 
 
 ### 3. I'll learn words that are useful for me
@@ -107,4 +107,4 @@ Given that I'm writing about areas I'm interested in, there's a pretty decent ch
 
 
 ## Actualizaciones
-En todos los textos, estoy escribiendo una versión editada. Para esto, estoy usando mi herramienta [CheckMyWriting](https://checkmyforeignwriting.com/).
+En todos los textos, estoy escribiendo una versión editada. Para esto, estoy usando mi herramienta [CheckMyWriting](https://web.archive.org/web/20230930094815/https://checkmyforeignwriting.com/).

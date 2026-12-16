@@ -35,7 +35,7 @@ I started by visualising what I wanted the tool to do. I wanted something that w
 
 I figured I could make some major productivity gains if I could batch-decide the videos I was going to watch each week and eliminate infinity scrolling YouTube browsing.
 
-![](/assets/images/article-images/YT-meme.png)
+![](/assets/images/article-images/YT-Meme.png)
 
 I knew I’d need the YouTube API to get video information ([what’s an API?](https://medium.com/@perrysetgo/what-exactly-is-an-api-69f36968a41f)). I’d then create a formula which processed that information to rank videos. For the final step, I planned to set up an automated email to myself using AWS Lambda, which would list the top-ranked videos.
 

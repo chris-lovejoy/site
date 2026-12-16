@@ -29,7 +29,7 @@ It lets me perpetually progress things 'on the backburner', and to hop in and ou
 
 Taking this approach has only become possible recently, thanks to new tools and technologies. I'll tell you what they are and why they're so powerful.
 
-*UPDATE: This won a prize in the "Obsidian October" competition 2022 - check out all entries [here](https://forum.obsidian.md/t/obsidian-october-2022-winners/49087).*
+*UPDATE: This won a prize in the "Obsidian October" competition 2022 - check out all entries [here](https://obsidian.md/blog/2022-obsidian-october-winners/).*
 
 ---
 
@@ -217,5 +217,5 @@ PS. One thing I haven't touched on in this article is how to *think scientifical
 ## Related articles
 
 A few other Chris's have written detailed systems more complex and in-depth than mine:
-- [Comprehensive Academic Workflow from Reading to Writing in Markdown](https://chris-grieser.de/Comprehensive-Academic-Workflow-from-Reading-to-Writing-in-Markdown) by Chris Grieser
+- [Comprehensive Academic Workflow from Reading to Writing in Markdown](https://chris-grieser.de/2021/12/20/comprehensive-academic-workflow.html) by Chris Grieser
 - [How I Read Research Papers with Obsidian and Zotero](https://bagerbach.com/blog/how-i-read-research-papers-with-obsidian-and-zotero) by Christian Bager Bach

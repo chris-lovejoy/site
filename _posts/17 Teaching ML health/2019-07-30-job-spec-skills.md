@@ -24,7 +24,7 @@ This pursuit has influenced my own career choices. After qualifying to be a doct
 
 After two years of rigorous self-study, alongside working full-time as a doctor, I am now undertaking a Master’s Degree in Machine Learning. My passion for the area extends to educating others, so I am creating [educational videos](https://www.youtube.com/watch?v=leDBwoaWQ6E) and running [educational courses](/ml-medics) in London.
 
-While this combination is particularly suited to my personal inclinations, there are limitless areas that can be combined in new and exciting ways. A friend of mine is studying to be a doctor and has a passion for rap music. He has combined this by writing raps exploring the human side of healthcare and is regularly invited to perform by different medical and arts societies. He is also [conducting research](https://www.kcl.ac.uk/archive/news/cultural/newsrecords/170726-arts-and-health-cultural-challenge-winners) into the therapeutic effects of the arts on our mental health.
+While this combination is particularly suited to my personal inclinations, there are limitless areas that can be combined in new and exciting ways. A friend of mine is studying to be a doctor and has a passion for rap music. He has combined this by writing raps exploring the human side of healthcare and is regularly invited to perform by different medical and arts societies. He is also conducting research into the therapeutic effects of the arts on our mental health.
 
 Developing expertise in multiple areas will also boost our employment prospects. By learning rare combinations of skills, we will stand out to potential employers. While the exact ways in which we may combine our skills may not be obvious, the potential will be clear.
 

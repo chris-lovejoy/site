@@ -15,7 +15,7 @@ _Note: a notebook accompanying this exercise is available [here](https://github.
 
 ## Pre-Requisites
 
-Ensure that you read [this starter tutorial](http://www.codemd.co.uk/colaboratory/) to learn the basics of Colaboratory and how to navigate around files, and the interface. We'll be using Colaboratory for our code so we won't need to download anything.
+Ensure that you read [this starter tutorial](https://www.codemd.co.uk/using-free-supercomputing-power-for-your-code/) to learn the basics of Colaboratory and how to navigate around files, and the interface. We'll be using Colaboratory for our code so we won't need to download anything.
 
 ## Stage 1 - Getting the Data
 
@@ -51,8 +51,6 @@ Thankfully, we have some handy functions for looking at different at different p
 ## Stage 3 - Tidying and Preparing the Data
 
 Now that we've had a look at the table, do you notice anything?
-
-![](/content/images/2019/11/temp.png)
 
 Firstly, it’s clear that there’s a few spelling errors; “**Hipertension**” and “**Handcap**”. Let’s correct those with the following code:
 
@@ -99,9 +97,7 @@ For example, calling the following code
 print('Handicap:',noShows.Handicap.unique())
 ```
 
-will show us all the values contained within the 'Handicap' column:
-
-![](/content/images/2019/11/Screenshot-2019-11-04-at-21.12.14.png)
+will show us all the values contained within the 'Handicap' column.
 
 **Trying calling this function for the remaining column names.**
 
@@ -236,11 +232,7 @@ plt.show()
 
 This will produce a graph showing how well our model distinguishes between attenders and non-attenders and different thresholds.
 
-Using the variables described above, this should provide something like this:
-
-![](/content/images/2019/11/auc.png)
-
-This is a weak-to-moderate AUC score, but that's to be expected as we didn't use too many variables in our model!
+Using the variables described above, this should provide a weak-to-moderate AUC score, but that's to be expected as we didn't use too many variables in our model!
 
 ## Summary
 
@@ -253,9 +245,7 @@ In early 2019, a research group in London did precisely the above, but using man
 
 Their best performing algorithm, an AdaBoost model, achieved an AUC of 0.848.
 
-It's a fantastic paper published in Nature Digital Medicine, and is well-worth a read [here](https://www.nature.com/articles/s41746-019-0103-3). I've written a brief summary of the paper [here](https://chrislovejoy.me/predicting-attendance/).
-
-![](/content/images/2019/11/Screenshot-2019-11-06-at-14.55.34.png)
+It's a fantastic paper published in Nature Digital Medicine, and is well-worth a read [here](https://www.nature.com/articles/s41746-019-0103-3).
 
 ## Some optional next steps with our code:
 

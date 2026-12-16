@@ -29,7 +29,7 @@ After a quick, rough brainstorm, the following areas have made it onto my initia
 - Intelligent knowledge management (extracting information from research, personal knowledge management)
 
 
-I have various ideas within each of this, which you can see [here](https://chrislovejoy.me/career-focus/?utm_source=chris-lovejoy&utm_medium=email) if interested. I’ve also thought about some tentative next steps in each area.
+I have various ideas within each of this. I’ve also thought about some tentative next steps in each area.
 
 This isn’t a complete list, just a first draft. I’m planning to update and grow this over time, and to proactively reach out to people for suggestions and deep conversations in coming months.
 

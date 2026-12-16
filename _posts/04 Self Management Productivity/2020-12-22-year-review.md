@@ -63,7 +63,7 @@ The biggest challenge I expect to face in 2021 is trying to resolve my dual iden
 
 ## 🔬 ExplainThisPaper.com: Making medical research accessible
 
-It’s been really fun to see [ExplainThisPaper](https://explainthispaper.com/) develop and grow organically. What [started out as a tweet](https://twitter.com/MustafaSultan/status/1296044335956471808) brought myself, [Stu](https://twitter.com/StuMaitland) and [Mustafa](https://twitter.com/MustafaSultan) together to work on making medical research papers accessible.
+It’s been really fun to see [ExplainThisPaper](https://web.archive.org/web/20201206011819/https://explainthispaper.com/) develop and grow organically. What [started out as a tweet](https://twitter.com/MustafaSultan/status/1296044335956471808) brought myself, [Stu](https://twitter.com/StuMaitland) and [Mustafa](https://twitter.com/MustafaSultan) together to work on making medical research papers accessible.
 
 I’m really happy with how things are going; with the appearance of the site, with the people we’ve brought on board to contribute and the future vision for the project.
 

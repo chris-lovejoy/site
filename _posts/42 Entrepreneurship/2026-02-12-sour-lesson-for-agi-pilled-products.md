@@ -7,7 +7,7 @@ tags:
   - Machine Learning
   - Entrepreneurship
   - Product
-image: assets/images/article-covers/sour-lesson.png
+image: assets/images/article-covers/sour-lesson.jpg
 type: article
 status: complete
 ---

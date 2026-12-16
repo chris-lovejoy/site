@@ -62,7 +62,7 @@ This typically involves executing a fairly standard "data science" pipeline, whi
 
 ### So... where does AI and machine learning fit in?
 
-![](/assets/images/article-images/wheres-the-ai.gif)
+![](/assets/images/article-images/wheres-the-ai.webp)
 
 "Data science" encompasses the wider area of **using data to answer questions and to make predictions**. Machine learning techniques are *one* set of the tools that we can use. They're used pretty commonly, although sometimes "boring" statistical techniques are more appropriate.
 
@@ -87,7 +87,7 @@ I don't think you should learn how to use these tools until *after* you learn to
 
 **Secondly, many of these tools are designed for companies, not individuals**. This makes the pricing prohibitive if you're a solo developer building your skillset.
 
-And **finally, to use the best tools you'll still need to write *some* code**. For example, [PyCaret](https://pycaret.org) is a popular library which lets you do a whole data science pipeline in 5-10 lines of code. But you still need to know how to set up your environment, load your data and execute those 5-10 lines of code.
+And **finally, to use the best tools you'll still need to write *some* code**. For example, [PyCaret](https://pycaret.gitbook.io/docs) is a popular library which lets you do a whole data science pipeline in 5-10 lines of code. But you still need to know how to set up your environment, load your data and execute those 5-10 lines of code.
 
 The key point is this: **Learning to code helps you use no-/low-code tools. Learning no-code tools won't help you to code.**
 
@@ -148,7 +148,7 @@ So the main things to do at this stage are:
 
 I'd recommend following some tutorials - and a lot of Googling (which includes copying + pasting error messages that you may get).
 
-It would also be helpful at this stage to establish some good practices. If you can, learn to use an environment manager like conda or venv (check out [this](https://protostar.space/why-you-need-python-environments-and-how-to-manage-them-with-conda) article and [this](https://realpython.com/python-virtual-environments-a-primer/#how-does-a-virtual-environment-work) one) - it'll put you in great stead for the future.
+It would also be helpful at this stage to establish some good practices. If you can, learn to use an environment manager like conda or venv (check out [this](https://web.archive.org/web/20220712163024/https://protostar.space/why-you-need-python-environments-and-how-to-manage-them-with-conda) article and [this](https://realpython.com/python-virtual-environments-a-primer/#how-does-a-virtual-environment-work) one) - it'll put you in great stead for the future.
 
 Sometimes you'll get the environment working, but then run into a new problem when you e.g. change computers or tweak your settings. This is normal, and over time you'll accumulate experience of how to solve these common problems.
 

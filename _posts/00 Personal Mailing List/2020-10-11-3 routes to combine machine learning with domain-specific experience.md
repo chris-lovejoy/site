@@ -90,7 +90,7 @@ But a lot of job applications led to straight-out rejection, so I never had the 
 
 The master’s didn’t guarantee I’d progress to an interview, but I definitely felt it helped me get a foot in the door.
 
-#### **MY CONCLUSION:** Probably worth it if from non-conventional background and serious about working in technical role. Doing a bootcamp is an alternative ([as per a previous email](https://buttondown.email/ChrisLovejoy/archive/should-i-go-on-a-project-based-course-bootcamp/?utm_source=chris-lovejoy&utm_medium=email)) but weaker support for the transition.
+#### **MY CONCLUSION:** Probably worth it if from non-conventional background and serious about working in technical role. Doing a bootcamp is an alternative ([as per a previous email](/bootcamp-course)) but weaker support for the transition.
 
 ## 📝 In summary
 
