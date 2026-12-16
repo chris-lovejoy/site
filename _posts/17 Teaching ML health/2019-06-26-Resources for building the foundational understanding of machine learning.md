@@ -59,7 +59,7 @@ They recommend 12 hour per week for 2 months to fully complete the course.
 
 ### Statistics
 
-An overview of statistics will be useful: check out [All of statistics: A Concise course in Statistical Inference by Larry Wasserman](http://www.ic.unicamp.br/~wainer/cursos/1s2013/ml/livro.pdf) or C[hapter 2 of An Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/).
+An overview of statistics will be useful: check out [All of statistics: A Concise course in Statistical Inference by Larry Wasserman](https://web.archive.org/web/20210324095937/https://www.ic.unicamp.br/~wainer/cursos/1s2013/ml/livro.pdf) or C[hapter 2 of An Introduction to Statistical Learning](https://www.statlearning.com/).
 
 ### [Brilliant](https://brilliant.org/)
 

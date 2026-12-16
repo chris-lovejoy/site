@@ -10,7 +10,7 @@ layout: page
 ---
 _This is an example to accompany the course "How To Read An Academic Paper: A 21st Century Superpower"._
 
-I recently summarised the paper "[Artificial Intelligence to Detect Papilledema from Ocular Fundus Photographs](https://www.nejm.org/doi/10.1056/NEJMoa1917130)" and shared it on ExplainThisPaper.com [here](https://explainthispaper.com/detecting-optic-nerve-swelling-with-ai/).
+I recently summarised the paper "[Artificial Intelligence to Detect Papilledema from Ocular Fundus Photographs](https://www.nejm.org/doi/10.1056/NEJMoa1917130)" and shared it on ExplainThisPaper.com [here](https://web.archive.org/web/20230205141124/https://explainthispaper.com/detecting-optic-nerve-swelling-with-ai/).
 
 Before reading the paper, I came up with as many questions as possible that the paper prompted - which I later answered.
 

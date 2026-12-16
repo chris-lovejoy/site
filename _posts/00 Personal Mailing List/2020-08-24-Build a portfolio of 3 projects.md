@@ -31,7 +31,7 @@ If a round of job applications comes up, or if somebody asks me about work I’v
 
 #### **📂 So how do you get projects?**
 
-I’m a big advocate of [designing our own projects](https://buttondown.email/ChrisLovejoy/archive/know-just-enough-for-the-next-step/?utm_source=chris-lovejoy&utm_medium=email), both for learning and for potentially contributing to community. But it’s not always easy, particularly when starting out.
+I’m a big advocate of [designing our own projects](/know-enough-next-step), both for learning and for potentially contributing to community. But it’s not always easy, particularly when starting out.
 
 A good source of ‘ready-made’ projects to work on is [Kaggle](http://kaggle.com/?utm_source=chris-lovejoy&utm_medium=email). They provide a dataset and often specific challenges. You can also see other people’s solutions, which is a great source of learning.
 

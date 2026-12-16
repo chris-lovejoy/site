@@ -25,7 +25,7 @@ For example: complications of myocardial infarctions as DARTH VADER, signs of ce
 
 Using mneumonics might seem an obvious thing, and it is – everyone uses these. However, it is worth mentioning it here for two reasons.
 
-First, you may be unaware of just how far some people take this method of learning: for instance, [http://bit.do/mnemonics-1](http://bit.do/mnemonics-1), [http://bit.do/mnemonics-2](http://bit.do/mnemonics-2), and even [http://bit.do/mnemonics-3](http://bit.do/mnemonics-3). Second, there are better and worse ways to use these, and better and worse mneumonics. The best mneumonics are like the ones I gave above – simple, punchy, and emotionally evocative, plus every letter stands for one and only one thing. All things which make memory easier, rather than just adding another layer to remember; the only missing element is being made up by you personally, which also aids memory. Bad mneumonics are long, boring, and redundant. This is the difference between ABCDE for assessment of a sick patient, and ABCDEFGHIJ for signs of chronic hepatitis.
+First, you may be unaware of just how far some people take this method of learning: for instance, http://bit.do/mnemonics-1, http://bit.do/mnemonics-2, and even http://bit.do/mnemonics-3. Second, there are better and worse ways to use these, and better and worse mneumonics. The best mneumonics are like the ones I gave above – simple, punchy, and emotionally evocative, plus every letter stands for one and only one thing. All things which make memory easier, rather than just adding another layer to remember; the only missing element is being made up by you personally, which also aids memory. Bad mneumonics are long, boring, and redundant. This is the difference between ABCDE for assessment of a sick patient, and ABCDEFGHIJ for signs of chronic hepatitis.
 
 **Signs of chronic liver disease (ABCDEFGHIJ)**
 
@@ -52,7 +52,7 @@ The real method of loci involves using the fact that our minds seem very, very g
 
 A related method for ordered lists is to tie the words and concepts into a story, again making it as emotionally evocative as possible. I have one for the inhibitors of CYP450 enzymes involving giant mushrooms and being thrown up on in the subway…
 
-I’ve successfully used this kind of method to remember lists of more than 20 drugs, bacteria, or similar things after only one reading and a couple of mental revisions, and, combined with the Spaced Repetition technique described [earlier](/chapter-2), retained them indefinitely. So, it does work, but you’ll have to try it for yourself.Some resources: [http://bit.do/memory-1](http://bit.do/memory-1), [http://bit.do/memory-2](http://bit.do/memory-2),  [http://bit.do/memory-3](http://bit.do/memory-3). Basically, just google the terms.
+I’ve successfully used this kind of method to remember lists of more than 20 drugs, bacteria, or similar things after only one reading and a couple of mental revisions, and, combined with the Spaced Repetition technique described [earlier](/chapter-2), retained them indefinitely. So, it does work, but you’ll have to try it for yourself.Some resources: http://bit.do/memory-1, http://bit.do/memory-2,  http://bit.do/memory-3. Basically, just google the terms.
 
 
 

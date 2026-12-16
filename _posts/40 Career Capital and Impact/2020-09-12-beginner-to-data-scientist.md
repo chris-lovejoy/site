@@ -48,7 +48,7 @@ Making this list helped me identify two themes:
 
 -   **Date Completed:** Jan — Feb 2018
 -   **Time Committed: ~30 hours** (roughly 2 evenings per week for 4-6 weeks)
--   **Link:** [Here](https://www.pluralsight.com/courses/code-school-javascript-road-trip-part-1) (now on Pluralsight).
+-   **Link:** [Here](https://web.archive.org/web/20180602085318/https://www.pluralsight.com/courses/code-school-javascript-road-trip-part-1) (now on Pluralsight).
 
 When starting off, I had no idea where to begin. I wasn’t even sure what coding language to learn.
 
@@ -198,7 +198,7 @@ We wanted to make a device to reduce this. We made a tool which takes a picture 
 
 -   **Date Completed:** Aug 2018— Sept 2019
 -   **Time Committed: ~200+ hours** (not only writing code, working roughly 1 working day per week)
--   **Links:** [NHSx report](https://www.nhsx.nhs.uk/ai-lab/explore-all-resources/understand-ai/predictive-analytics-assess-risk-and-trigger-care-interventions/) / [Media report](https://www.businesscloud.co.uk/news/cera-care-launches-ai-platform-bags-54m-in-new-funding/) / _unable to share model (commercially sensitive)_
+-   **Links:** [NHSx report](https://web.archive.org/web/20210123141335/https://www.nhsx.nhs.uk/ai-lab/explore-all-resources/understand-ai/predictive-analytics-assess-risk-and-trigger-care-interventions/) / [Media report](https://web.archive.org/web/20210125065420/https://www.businesscloud.co.uk/news/cera-care-launches-ai-platform-bags-54m-in-new-funding/) / _unable to share model (commercially sensitive)_
 
 While working for [Cera Care](https://ceracare.co.uk/) (a healthtech company in London), we built an algorithmic platform for predicting clinical deterioration. This was a big factor in the company’s subsequent £54 million funding round.
 
@@ -236,7 +236,7 @@ I created an initial skeleton using the Django framework, but ultimately didn’
 
 I decided to make some coding exercises specifically applied to healthcare, to encourage people with medical backgrounds to learn to code. I ended up making several:
 
-1.  How to code a medical calculator for SIRS: [blog](https://codemd.co.uk/2020/07/02/how-to-make-a-medical-calculator-sirs/) / [video](https://www.youtube.com/watch?v=ve9Mz58p4VA&list=PLZz4IsmMUFBw-1i7MujDwNoWE2mK4Yt53&ab_channel=ChrisLovejoy)
+1.  How to code a medical calculator for SIRS: [blog](https://web.archive.org/web/20201127075638/https://codemd.co.uk/2020/07/02/how-to-make-a-medical-calculator-sirs/) / [video](https://www.youtube.com/watch?v=ve9Mz58p4VA&list=PLZz4IsmMUFBw-1i7MujDwNoWE2mK4Yt53&ab_channel=ChrisLovejoy)
 2.  How to code a neural network to predict hospital attendance: [blog](/no-shows) / [video](https://www.youtube.com/watch?v=Y9O2_2NQ0RM&list=PLZz4IsmMUFBw-1i7MujDwNoWE2mK4Yt53&index=2&ab_channel=ChrisLovejoy)
 3.  Diagnosing breast cancer with AI: [blog](https://github.com/chris-lovejoy/CodingForMedicine/blob/main/exercises/Breast_cancer_features.ipynb) / [video](https://www.youtube.com/watch?v=c8s5GKRrenY&list=PLZz4IsmMUFBw-1i7MujDwNoWE2mK4Yt53&index=3&ab_channel=ChrisLovejoy)
 

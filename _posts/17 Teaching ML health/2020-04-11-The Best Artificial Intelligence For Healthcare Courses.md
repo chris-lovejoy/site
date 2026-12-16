@@ -22,7 +22,7 @@ Thankfully, there are several online courses that can get us up to speed:
 
 
 
-## [AI For Medicine](https://www.deeplearning.ai/ai-for-medicine/), by DeepLearning.AI
+## [AI For Medicine](https://www.deeplearning.ai/specializations/ai-for-medicine), by DeepLearning.AI
 
 This course is taught by Pranav Rajpurkar, a PhD student at Stanford under Andrew Ng.
 
