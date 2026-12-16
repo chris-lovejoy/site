@@ -1,0 +1,20 @@
+# Settings for the monthly external link check (.github/workflows/external-links.yml)
+
+# Only links to other sites: internal ones are checked on every PR.
+scheme = ["https", "http"]
+base_url = "https://chrislovejoy.me"
+exclude = [
+  '^https?://(www\.)?chrislovejoy\.me',
+  '^https?://(localhost|127\.0\.0\.1)',
+  # These sites refuse automated visits, so they always look dead.
+  '^https?://([a-z]+\.)?(linkedin|twitter|x|instagram|facebook)\.com',
+  # Unfilled template values
+  '\{\{|%7B%7B',
+]
+
+# "Not allowed" and "too many requests" mean the page probably exists.
+accept = ["200..=299", 401, 403, 405, 429, 999]
+timeout = 30
+max_retries = 3
+max_concurrency = 16
+no_progress = true
