@@ -1,0 +1,34 @@
+{%- comment -%}
+  Show a PDF inside a page, with a link to open it.
+
+  Arguments:
+    src - required, path or URL of the PDF
+    title - optional, name shown in the link
+    height - optional, CSS height, default: 600px
+
+  Usage:
+    {% raw %}{% include embed/pdf.html src='/assets/pdfs/example.pdf' title='Example' %}{% endraw %}
+{%- endcomment -%}
+
+{% assign pdf_url = include.src | strip %}
+{% assign title = include.title | default: 'PDF' | strip | escape %}
+
+{% unless pdf_url contains '://' %}
+  {%- capture pdf_url -%}
+    {% include media-url.html src=pdf_url subpath=page.media_subpath %}
+  {%- endcapture -%}
+{% endunless %}
+
+{% assign pdf_url = pdf_url | strip | replace: ' ', '%20' %}
+
+<p>
+  <iframe
+    class="embed-pdf"
+    loading="lazy"
+    src="{{ pdf_url }}#navpanes=0"
+    title="{{ title }}"
+    width="100%"
+    style="height: {{ include.height | default: '600px' }}; border: 1px solid var(--main-border-color)"
+  ></iframe>
+  <em><a href="{{ pdf_url }}">Open {{ title }}</a></em>
+</p>
