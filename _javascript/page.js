@@ -1,4 +1,4 @@
-import { basic, initSidebar, initTopbar } from './modules/layouts';
+import { basic, initSidebar } from './modules/layouts';
 import {
   loadImg,
   imgPopup,
@@ -9,7 +9,6 @@ import {
 loadImg();
 imgPopup();
 initSidebar();
-initTopbar();
 initClipboard();
 loadMermaid();
 basic();

@@ -1,0 +1,132 @@
+# DRAFT categories for the Writing page, grouped by folder. To be agreed with Chris,
+# then moved into each post's `categories` front matter.
+topics:
+  - slug: building-ai
+    name: "Building AI"
+  - slug: healthcare-ai
+    name: "Healthcare AI"
+  - slug: startups-careers
+    name: "Startups & careers"
+  - slug: medicine
+    name: "Medicine"
+  - slug: learning
+    name: "Learning"
+  - slug: letters
+    name: "Letters"
+posts:
+  "zero": letters
+  "plans": letters
+  "gradient-descent": letters
+  "masters": letters
+  "advice-from-mentors": letters
+  "weekly-review": letters
+  "consumption-creation": letters
+  "environment": letters
+  "good-ideas-flow": letters
+  "write-off": letters
+  "one-take-videos": letters
+  "3-rules-social-media": letters
+  "writing-an-impossible-list": letters
+  "next-steps-content-creation": letters
+  "know-enough-next-step": letters
+  "technical-mentors": letters
+  "technical-portfolio": letters
+  "bootcamp-course": letters
+  "business-mba": letters
+  "what-to-focus-on": letters
+  "domain-specific-machine-learning": letters
+  "not-much-to-say": letters
+  "who-am-i-serving": letters
+  "pausing": letters
+  "freedom-and-investors": letters
+  "right-partner": letters
+  "mistakes-avoid-ml-health": letters
+  "six-healthcare-problems": letters
+  "akm": learning
+  "learn": learning
+  "moments": learning
+  "year-in-review-2020": learning
+  "personal-ai-coach": learning
+  "forms": learning
+  "sharing": learning
+  "research": healthcare-ai
+  "hype": healthcare-ai
+  "foundation": healthcare-ai
+  "why": healthcare-ai
+  "technical-skills": healthcare-ai
+  "career": healthcare-ai
+  "local-projects": healthcare-ai
+  "companies": healthcare-ai
+  "PT2020S": healthcare-ai
+  "ai-courses": healthcare-ai
+  "no-shows": healthcare-ai
+  "considerations-ai-research": healthcare-ai
+  "medical-datasets": healthcare-ai
+  "ds-pipeline": healthcare-ai
+  "6-steps": healthcare-ai
+  "cnn-image-analysis": healthcare-ai
+  "sequential": healthcare-ai
+  "how-machine-learns": healthcare-ai
+  "intro-neural-networks": healthcare-ai
+  "why-ml-healthcare": healthcare-ai
+  "ml-papers-checklist": healthcare-ai
+  "clinical-ai-paper": healthcare-ai
+  "learn-ai-in-2024": healthcare-ai
+  "lessons-ai-verticals": building-ai
+  "transition": startups-careers
+  "all-projects": startups-careers
+  "freelancing": startups-careers
+  "paths-out-of-medicine": startups-careers
+  "public": startups-careers
+  "52-startups": startups-careers
+  "check-my-writing": startups-careers
+  "good-meetings": startups-careers
+  "llm-product-team": building-ai
+  "technical-leader": startups-careers
+  "sour-lesson": building-ai
+  "startup-equity": startups-careers
+  "art": building-ai
+  "correlation-causation": building-ai
+  "video-title-prediction": building-ai
+  "intepreting-ai": building-ai
+  "reduce-hallucinations": building-ai
+  "offline-evals-only": building-ai
+  "eval-mistakes": building-ai
+  "review-dashboard": building-ai
+  "llm-native-vs-traditional-ml": building-ai
+  "job-scraper": building-ai
+  "learn-projects": building-ai
+  "youtube-algorithm": building-ai
+  "bonus-2": medicine
+  "rap": medicine
+  "chapter-1": medicine
+  "chapter-2": medicine
+  "chapter-2-part-2": medicine
+  "intro": medicine
+  "chapter-3-part-2": medicine
+  "chapter-3": medicine
+  "chapter-4-part-2": medicine
+  "chapter-4": medicine
+  "chapter-5-part-2": medicine
+  "chapter-5": medicine
+  "bonus-1": medicine
+  "chapter-6-part-2": medicine
+  "chapter-6": medicine
+  "conclusion": medicine
+  "feynman": medicine
+  "bonus-4": medicine
+  "bonus-3": medicine
+  "model-answers": medicine
+  "pomodoro": medicine
+  "P20Y": medicine
+  "reflection-role-models": medicine
+  "ai-vs-doctors": healthcare-ai
+  "ai-doctors": healthcare-ai
+  "mission-critical-evals": building-ai
+  "llm-native-expert-system": building-ai
+  "ai-evals-in-vertical-industries": building-ai
+  "lessons-verticalized-agents": building-ai
+  "domain-experts-ai": building-ai
+  "domain-native-ai-org": building-ai
+  "ai-agents-for-enterprise": building-ai
+  "daily-spanish": learning
