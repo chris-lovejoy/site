@@ -1,21 +1,21 @@
 # frozen_string_literal: true
 
-# Warn when a post has no category, or an unknown one, in _data/writing_topics.yml
+# Warn when a post's categories don't match _data/writing_topics.yml
 
 Jekyll::Hooks.register :site, :post_read do |site|
-  data = site.data['writing_topics']
-  next unless data
-
-  known = data['topics'].map { |topic| topic['slug'] }
+  known = (site.data['writing_topics'] || []).map { |topic| topic['name'] }
+  next if known.empty?
 
   site.posts.docs.each do |post|
-    key = post.url.delete_prefix('/').delete_suffix('/')
-    topics = data['posts'][key]
+    categories = post.data['categories'] || []
+    unknown = categories - known
 
-    if topics.nil?
-      Jekyll.logger.warn 'Writing topics:', "add \"#{key}\" to _data/writing_topics.yml"
-    elsif topics.empty? || topics.size > 2 || (topics - known).any?
-      Jekyll.logger.warn 'Writing topics:', "\"#{key}\" needs one or two known categories"
-    end
+    problem =
+      if categories.empty? then 'has no category'
+      elsif unknown.any? then "has an unknown category: #{unknown.join(', ')}"
+      elsif categories.size > 2 then 'has more than two categories'
+      end
+
+    Jekyll.logger.warn 'Categories:', "#{post.relative_path} #{problem}" if problem
   end
 end

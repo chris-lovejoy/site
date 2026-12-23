@@ -41,7 +41,7 @@ permalink: /feed.xml
 
   {% if post.categories %}
     {% for category in post.categories %}
-    <category term="{{ category }}" />
+    <category term="{{ category | xml_escape }}" />
     {% endfor %}
   {% endif %}
 

@@ -1,135 +1,18 @@
-# Categories on the Writing page. Each post is listed by its permalink, with one or two
-# categories. Add new posts here: the build warns about any that are missing.
+# The categories on the Writing page, in button order. `slug` is used in the address,
+# e.g. /writing/?topic=medicine. Each post picks one or two by name in its front matter:
 #
-# They live here and not in each post's front matter because editing a post file
-# changes its "Updated" date.
-topics:
-  - slug: building-ai
-    name: "Building AI products"
-  - slug: healthcare-ai
-    name: "AI in healthcare"
-  - slug: ml-coding
-    name: "Machine learning & coding"
-  - slug: startups-careers
-    name: "Startups & careers"
-  - slug: medicine
-    name: "Medicine"
-  - slug: life-learning
-    name: "Life & learning"
-posts:
-  "zero": [life-learning]
-  "plans": [life-learning]
-  "gradient-descent": [life-learning]
-  "masters": [ml-coding, life-learning]
-  "advice-from-mentors": [life-learning]
-  "weekly-review": [life-learning]
-  "consumption-creation": [life-learning]
-  "environment": [life-learning]
-  "good-ideas-flow": [life-learning]
-  "write-off": [life-learning]
-  "one-take-videos": [life-learning]
-  "3-rules-social-media": [life-learning]
-  "writing-an-impossible-list": [life-learning]
-  "next-steps-content-creation": [life-learning]
-  "know-enough-next-step": [ml-coding, life-learning]
-  "technical-mentors": [ml-coding, startups-careers]
-  "technical-portfolio": [ml-coding, startups-careers]
-  "bootcamp-course": [ml-coding, startups-careers]
-  "business-mba": [startups-careers]
-  "what-to-focus-on": [startups-careers, life-learning]
-  "domain-specific-machine-learning": [ml-coding, healthcare-ai]
-  "not-much-to-say": [life-learning]
-  "who-am-i-serving": [life-learning]
-  "pausing": [life-learning]
-  "freedom-and-investors": [startups-careers, life-learning]
-  "right-partner": [startups-careers, life-learning]
-  "mistakes-avoid-ml-health": [healthcare-ai, ml-coding]
-  "six-healthcare-problems": [healthcare-ai, startups-careers]
-  "akm": [life-learning]
-  "learn": [life-learning]
-  "moments": [life-learning]
-  "year-in-review-2020": [life-learning]
-  "personal-ai-coach": [life-learning, building-ai]
-  "forms": [life-learning]
-  "sharing": [life-learning]
-  "research": [healthcare-ai]
-  "hype": [healthcare-ai]
-  "foundation": [ml-coding]
-  "why": [healthcare-ai, ml-coding]
-  "technical-skills": [ml-coding, startups-careers]
-  "career": [healthcare-ai, startups-careers]
-  "local-projects": [healthcare-ai]
-  "companies": [healthcare-ai]
-  "PT2020S": [ml-coding]
-  "ai-courses": [healthcare-ai]
-  "no-shows": [healthcare-ai, ml-coding]
-  "considerations-ai-research": [healthcare-ai]
-  "medical-datasets": [healthcare-ai]
-  "ds-pipeline": [ml-coding]
-  "6-steps": [ml-coding]
-  "cnn-image-analysis": [ml-coding]
-  "sequential": [ml-coding]
-  "how-machine-learns": [ml-coding]
-  "intro-neural-networks": [ml-coding]
-  "why-ml-healthcare": [healthcare-ai]
-  "ml-papers-checklist": [healthcare-ai]
-  "clinical-ai-paper": [healthcare-ai]
-  "learn-ai-in-2024": [ml-coding]
-  "lessons-ai-verticals": [building-ai]
-  "transition": [startups-careers, ml-coding]
-  "all-projects": [ml-coding, startups-careers]
-  "freelancing": [startups-careers]
-  "paths-out-of-medicine": [startups-careers, medicine]
-  "public": [startups-careers]
-  "52-startups": [startups-careers]
-  "check-my-writing": [ml-coding, life-learning]
-  "good-meetings": [startups-careers]
-  "llm-product-team": [building-ai, startups-careers]
-  "technical-leader": [startups-careers]
-  "sour-lesson": [building-ai]
-  "startup-equity": [startups-careers]
-  "art": [ml-coding]
-  "correlation-causation": [ml-coding]
-  "video-title-prediction": [ml-coding]
-  "intepreting-ai": [ml-coding]
-  "reduce-hallucinations": [building-ai]
-  "offline-evals-only": [building-ai]
-  "eval-mistakes": [building-ai]
-  "review-dashboard": [building-ai]
-  "llm-native-vs-traditional-ml": [building-ai, ml-coding]
-  "job-scraper": [ml-coding]
-  "learn-projects": [ml-coding]
-  "youtube-algorithm": [ml-coding, life-learning]
-  "bonus-2": [medicine, startups-careers]
-  "rap": [life-learning]
-  "chapter-1": [medicine]
-  "chapter-2": [medicine, life-learning]
-  "chapter-2-part-2": [medicine, life-learning]
-  "intro": [medicine]
-  "chapter-3-part-2": [medicine]
-  "chapter-3": [medicine]
-  "chapter-4-part-2": [medicine]
-  "chapter-4": [medicine]
-  "chapter-5-part-2": [medicine]
-  "chapter-5": [medicine]
-  "bonus-1": [medicine]
-  "chapter-6-part-2": [medicine]
-  "chapter-6": [medicine]
-  "conclusion": [medicine]
-  "feynman": [medicine, life-learning]
-  "bonus-4": [medicine]
-  "bonus-3": [medicine, life-learning]
-  "model-answers": [medicine]
-  "pomodoro": [medicine, life-learning]
-  "P20Y": [healthcare-ai, medicine]
-  "reflection-role-models": [medicine]
-  "ai-vs-doctors": [healthcare-ai]
-  "ai-doctors": [healthcare-ai]
-  "mission-critical-evals": [building-ai, healthcare-ai]
-  "llm-native-expert-system": [building-ai]
-  "ai-evals-in-vertical-industries": [building-ai]
-  "lessons-verticalized-agents": [building-ai]
-  "domain-experts-ai": [building-ai]
-  "domain-native-ai-org": [building-ai]
-  "ai-agents-for-enterprise": [building-ai]
-  "daily-spanish": [life-learning]
+#   categories: [Building AI products, AI in healthcare]
+#
+# The build warns about posts with no category or an unknown one.
+- slug: building-ai
+  name: "Building AI products"
+- slug: healthcare-ai
+  name: "AI in healthcare"
+- slug: ml-coding
+  name: "Machine learning & coding"
+- slug: startups-careers
+  name: "Startups & careers"
+- slug: medicine
+  name: "Medicine"
+- slug: life-learning
+  name: "Life & learning"

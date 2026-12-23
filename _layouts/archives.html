@@ -19,11 +19,10 @@ layout: page
 
   <div class="writing-topics" role="group" aria-label="Filter by topic">
     <button type="button" data-topic="" aria-pressed="true">All <span>{{ site.posts.size }}</span></button>
-    {% for topic in topics.topics %}
+    {% for topic in topics %}
       {% assign count = 0 %}
       {% for post in site.posts %}
-        {% assign key = post.url | remove_first: '/' %}
-        {% if topics.posts[key] contains topic.slug %}{% assign count = count | plus: 1 %}{% endif %}
+        {% if post.categories contains topic.name %}{% assign count = count | plus: 1 %}{% endif %}
       {% endfor %}
       <button type="button" data-topic="{{ topic.slug }}" aria-pressed="false">{{ topic.name | escape }} <span>{{ count }}</span></button>
     {% endfor %}
@@ -57,7 +56,9 @@ layout: page
       {% if popular == key %}{% assign rank = forloop.index %}{% endif %}
     {% endfor %}
 
-    <li data-year="{{ cur_year }}" data-topics="{{ topics.posts[key] | join: ' ' }}" data-rank="{{ rank }}"{% if rank == 999 %} class="unranked"{% endif %}>
+    {% capture slugs %}{% for topic in topics %}{% if post.categories contains topic.name %}{{ topic.slug }} {% endif %}{% endfor %}{% endcapture %}
+
+    <li data-year="{{ cur_year }}" data-topics="{{ slugs | strip }}" data-rank="{{ rank }}"{% if rank == 999 %} class="unranked"{% endif %}>
       {% assign ts = post.date | date_to_xmlschema %}
       <time class="date day" datetime="{{ ts }}" data-df="DD">{{ post.date | date: '%d' }}</time>
       <time class="date month small text-muted ms-1" datetime="{{ ts }}" data-df="{{ df_dayjs_m }}">

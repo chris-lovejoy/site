@@ -253,7 +253,7 @@ exclude:
   - KNOWN_ISSUES.md
 
 jekyll-archives:
-  enabled: [categories, tags]
+  enabled: [tags] # categories are filters on the Writing page
   layouts:
     category: category
     tag: tag
