@@ -132,7 +132,8 @@ script_includes:
         <div class="post-meta">
           <i class="far fa-folder-open fa-fw me-1"></i>
           {% for category in page.categories %}
-            <a href="{{ site.baseurl }}/categories/{{ category | slugify | url_encode }}/">{{ category }}</a>
+            {% assign topic = site.data.writing_topics | where: 'name', category | first %}
+            <a href="{{ '/writing/' | relative_url }}?topic={{ topic.slug }}">{{ category | escape }}</a>
             {%- unless forloop.last -%},{%- endunless -%}
           {% endfor %}
         </div>

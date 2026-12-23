@@ -5,6 +5,7 @@ permalink: good-meetings
 redirect_from: 
 public_date: 2023-12-07
 type: article
+categories: [Startups & careers]
 tags:
 - 
 ---

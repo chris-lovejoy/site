@@ -3,6 +3,7 @@ title: Why machine learning? Why medicine? Why the hype?
 permalink: hype
 redirect_from:
 public_date: 2019-06-25 09:50:00
+categories: [AI in healthcare]
 tags:
   - Machine Learning
 image: assets/images/article-covers/digital-brain.jpg

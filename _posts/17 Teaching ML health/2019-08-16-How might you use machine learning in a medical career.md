@@ -3,6 +3,7 @@ title: How might you use machine learning in a medical career?
 permalink: career
 redirect_from:
 public_date: 2019-08-16 11:57:00
+categories: [AI in healthcare, Startups & careers]
 tags:
   - Machine Learning
 image: assets/images/article-covers/signpost.jpeg

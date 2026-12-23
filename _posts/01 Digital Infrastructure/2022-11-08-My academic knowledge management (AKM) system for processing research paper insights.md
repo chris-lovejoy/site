@@ -2,6 +2,7 @@
 title: "The Academic Knowledge Management (AKM) system that 10x'd my research productivity"
 permalink: akm
 public_date: 2022-11-08
+categories: [Life & learning]
 tags:
   - Academia
   - Productivity

@@ -3,6 +3,7 @@ title: UK healthcare AI companies to be aware of
 permalink: companies
 redirect_from:
 public_date: 2019-10-11 00:01:00
+categories: [AI in healthcare]
 tags:
   - Machine Learning
 image: assets/images/article-covers/desks.jpeg

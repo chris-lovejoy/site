@@ -3,6 +3,7 @@ title: What will British healthcare look like in 20 years' time?
 permalink: P20Y
 redirect_from:
 public_date: 2019-02-11 20:48:00
+categories: [AI in healthcare, Medicine]
 tags:
   - Medicine
 image: assets/images/article-covers/EDS.png

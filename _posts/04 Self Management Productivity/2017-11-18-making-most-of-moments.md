@@ -3,6 +3,7 @@ title: Making the most of free moments
 permalink: moments
 redirect_from:
 public_date: 2017-11-18 00:00:00
+categories: [Life & learning]
 tags:
   - Productivity
 image: assets/images/article-covers/facing-board.jpeg

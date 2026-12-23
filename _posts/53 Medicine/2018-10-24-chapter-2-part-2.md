@@ -3,6 +3,7 @@ title: The Fundamentals of Fast Learning (Part 2)
 permalink: chapter-2-part-2
 redirect_from:
 public_date: 2018-10-24 19:25:00
+categories: [Medicine, Life & learning]
 tags:
   - Medicine
 image: assets/images/article-covers/glasses-on-desk.jpeg

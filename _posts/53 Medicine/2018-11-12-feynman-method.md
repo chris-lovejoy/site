@@ -3,6 +3,7 @@ title: The Feynman Method
 permalink: feynman
 redirect_from:
 public_date: 2018-11-12 11:43:00
+categories: [Medicine, Life & learning]
 tags:
   - Medicine
   - Productivity

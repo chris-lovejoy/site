@@ -5,6 +5,7 @@ permalink: paths-out-of-medicine
 redirect_from:
 public_date: 2025-02-26
 type: article
+categories: [Startups & careers, Medicine]
 tags:
   - Medicine
   - Careers

@@ -3,6 +3,7 @@ title: I built a GPT app to help me learn Spanish
 permalink: check-my-writing
 redirect_from: bip-1
 public_date: 2023-01-18 00:00:00
+categories: [Machine learning & coding, Life & learning]
 tags:
   - Artificial intelligence
   - Language learning

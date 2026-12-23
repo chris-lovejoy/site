@@ -3,6 +3,7 @@ title: Memorisation Techniques
 permalink: bonus-3
 redirect_from:
 public_date: 2018-11-12 13:19:00
+categories: [Medicine, Life & learning]
 tags:
   - Medicine
   - Productivity

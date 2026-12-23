@@ -3,6 +3,7 @@ title: Predicting Hospital No-Shows using Neural Networks (Coding Exercise)
 permalink: no-shows
 redirect_form:
 public_date: 2021-07-04 00:00:00
+categories: [AI in healthcare, Machine learning & coding]
 tags:
 image: assets/images/article-covers/hospital-beds.jpeg
 type: article

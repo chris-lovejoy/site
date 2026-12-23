@@ -5,6 +5,7 @@ permalink: why-ml-healthcare
 redirect_from:
 public_date: 2023-05-10
 type: article
+categories: [AI in healthcare]
 tags:
   - 
 note-to-self: In future, I may update this so that the article includes the actual content of the presentation - but I should definitely consider the utility of that.

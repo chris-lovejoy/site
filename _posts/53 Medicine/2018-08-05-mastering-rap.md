@@ -3,6 +3,7 @@ title: Mastering Rap by Dr Mandeep Singh
 permalink: rap
 redirect_from:
 public_date: 2018-08-05 00:00:00
+categories: [Life & learning]
 tags:
   - Perspectives and Reflections
 image: assets/images/article-covers/microphone.jpeg

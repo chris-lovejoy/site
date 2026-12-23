@@ -3,6 +3,7 @@ title: "Why your startup equity offer is worth less than you think - and what to
 permalink: startup-equity
 redirect_from:
 public_date: 2026-07-01
+categories: [Startups & careers]
 tags:
   - Entrepreneurship
 image:

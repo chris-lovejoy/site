@@ -3,6 +3,7 @@ title: "The Sour Lesson: A Guide to Building AGI-Pilled Products"
 permalink: sour-lesson
 redirect_from:
 public_date: 2026-02-12
+categories: [Building AI products]
 tags:
   - Machine Learning
   - Entrepreneurship

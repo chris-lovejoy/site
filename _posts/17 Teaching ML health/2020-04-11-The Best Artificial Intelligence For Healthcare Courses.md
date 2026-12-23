@@ -3,6 +3,7 @@ title: The Best Artificial Intelligence For Healthcare Courses
 permalink: ai-courses
 redirect_from:
 public_date: 2020-04-11 00:00:00
+categories: [AI in healthcare]
 tags:
   - Machine Learning
   - Medicine

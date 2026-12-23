@@ -3,6 +3,7 @@ title: The Fundamentals of Fast Learning (Part 1)
 permalink: chapter-2
 redirect_from:
 public_date: 2018-10-24 19:24:00
+categories: [Medicine, Life & learning]
 tags:
   - Medicine
 image: assets/images/article-covers/white-desk.jpeg

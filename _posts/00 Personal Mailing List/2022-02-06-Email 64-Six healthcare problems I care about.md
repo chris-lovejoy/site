@@ -6,6 +6,7 @@ redirect_from:
 public_date: 2022-02-06
 type: article
 status: 
+categories: [AI in healthcare, Startups & careers]
 tags:
 - Weekly email
 ---

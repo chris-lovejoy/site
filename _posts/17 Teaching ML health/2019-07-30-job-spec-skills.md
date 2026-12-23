@@ -3,6 +3,7 @@ title: On the importance of technical and job-specific skills
 permalink: technical-skills
 redirect_from:
 public_date: 2019-07-30 00:00:00
+categories: [Machine learning & coding, Startups & careers]
 tags:
 image: assets/images/article-covers/mountain.jpeg
 type: article

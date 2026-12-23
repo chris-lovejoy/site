@@ -6,6 +6,7 @@ redirect_from:
 public_date: 2020-08-17
 type: article
 status: 
+categories: [Machine learning & coding, Startups & careers]
 tags:
 - Weekly email
 ---

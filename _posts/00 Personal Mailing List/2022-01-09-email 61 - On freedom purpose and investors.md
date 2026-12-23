@@ -6,6 +6,7 @@ redirect_from:
 public_date: 2022-01-09
 type: article
 status: 
+categories: [Startups & careers, Life & learning]
 tags:
 - Weekly email
 ---

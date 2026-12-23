@@ -3,6 +3,7 @@ title: Automating my job search with Python (Using BeautifulSoup and Selenium)
 permalink: job-scraper
 redirect_from:
 public_date: 2020-05-05 00:00:00
+categories: [Machine learning & coding]
 tags:
   - Coding
 image: assets/images/article-covers/for-hire.jpeg

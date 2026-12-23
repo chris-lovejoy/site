@@ -2,6 +2,7 @@
 title: Learning from Others in Medicine
 permalink: bonus-4
 public_date: 2018-11-12 
+categories: [Medicine]
 tags:
 - Medicine
 image: "assets/images/article-covers/boat.jpeg"

@@ -6,6 +6,7 @@ redirect_from:
 public_date: 2020-09-13
 type: article
 status: 
+categories: [Startups & careers]
 tags:
 - Weekly email
 ---

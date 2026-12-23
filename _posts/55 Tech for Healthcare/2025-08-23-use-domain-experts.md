@@ -5,6 +5,7 @@ permalink: domain-experts-ai
 redirect_from: domain-expert-vertical-ai
 public_date: 2025-08-23
 type: article
+categories: [Building AI products]
 tags:
   - 
 status: complete

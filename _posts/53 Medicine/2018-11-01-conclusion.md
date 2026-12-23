@@ -3,6 +3,7 @@ title: Conclusion
 permalink: conclusion
 redirect_from:
 public_date: 2018-11-01 17:08:00
+categories: [Medicine]
 tags:
   - Medicine
 image: assets/images/article-covers/tunnel.jpeg

@@ -2,6 +2,7 @@
 title: "From Correlation to Causation in Machine Learning: Why and How our AI needs to understand causality"
 permalink: correlation-causation
 public_date: 2020-10-31 00:00:00
+categories: [Machine learning & coding]
 tags:
   - Machine Learning
 image: assets/images/article-covers/mesh.jpeg

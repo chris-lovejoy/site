@@ -6,6 +6,7 @@ redirect_from:
 public_date: 2020-07-26
 type: article
 status: 
+categories: [Life & learning]
 tags:
 - Weekly email
 ---

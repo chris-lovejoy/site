@@ -3,6 +3,7 @@ title: "The Domain-Native AI Organization: How to Leverage Domain Expertise"
 permalink: domain-native-ai-org
 redirect_from:
 public_date: 2026-04-09 00:00:00
+categories: [Building AI products]
 tags:
   - Machine Learning
   - Medicine

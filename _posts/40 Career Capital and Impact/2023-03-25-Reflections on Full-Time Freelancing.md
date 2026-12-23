@@ -5,6 +5,7 @@ permalink: freelancing
 redirect_from: 
 public_date: 2023-03-25
 type: article
+categories: [Startups & careers]
 tags:
 - Weekly email
 ---

@@ -3,6 +3,7 @@ title: "I fired my personal coach and built one with AI - it knows me better, gi
 permalink: personal-ai-coach
 redirect_from: 
 public_date: 2025-02-09 00:00:00
+categories: [Life & learning, Building AI products]
 tags:
   - Projects
   - Prototypes

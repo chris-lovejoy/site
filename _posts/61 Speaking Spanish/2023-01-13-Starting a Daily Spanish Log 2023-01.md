@@ -3,6 +3,7 @@ title: "An experiment in learning Spanish - writing a daily log, with a twist"
 permalink: daily-spanish
 redirect_from:
 public_date: 2023-01-13 00:12:00
+categories: [Life & learning]
 tags:
   - Spanish
   - Language learning

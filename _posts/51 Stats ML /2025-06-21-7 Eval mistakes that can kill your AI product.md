@@ -5,6 +5,7 @@ permalink: eval-mistakes
 redirect_from: 
 public_date: 2025-06-21
 type: article
+categories: [Building AI products]
 tags:
 ---
 

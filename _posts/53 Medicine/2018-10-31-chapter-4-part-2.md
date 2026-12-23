@@ -3,6 +3,7 @@ image: assets/images/article-covers/reading-white-room.jpeg
 title: Increasing Your Impact (and the power of Self-Education) (Part 2)
 permalink: chapter-4-part-2
 public_date: 2018-10-31 16:32:00
+categories: [Medicine]
 tags:
   - Medicine
 type: article

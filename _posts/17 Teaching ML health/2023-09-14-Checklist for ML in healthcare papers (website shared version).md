@@ -5,6 +5,7 @@ permalink: ml-papers-checklist
 redirect_from: 
 public_date: 2023-09-14
 type: article
+categories: [AI in healthcare]
 tags:
 - 
 ---

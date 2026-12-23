@@ -3,6 +3,7 @@ title: Resources for building the foundational understanding of machine learning
 permalink: foundation
 public_date: 2019-06-26 10:41:00
 redirect_from: 
+categories: [Machine learning & coding]
 tags:
   - Machine Learning
 image: assets/images/article-covers/foundation.jpeg
