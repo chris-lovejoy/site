@@ -3,6 +3,7 @@ title: "Who to hire first for your LLM product team? 3 principles for building L
 permalink: llm-product-team
 redirect_from: 
 public_date: 2025-05-03
+categories: [Building AI products, Startups & careers]
 tags:
   - Machine
   - Learning

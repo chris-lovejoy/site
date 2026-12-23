@@ -6,6 +6,7 @@ redirect_from:
 public_date: 2020-10-11
 type: article
 status: 
+categories: [Machine learning & coding, AI in healthcare]
 tags:
 - Weekly email
 ---

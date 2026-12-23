@@ -5,6 +5,7 @@ permalink: medical-datasets
 redirect_from:
 public_date: 2023-03-10
 type: article
+categories: [AI in healthcare]
 tags:
   - 
 alias: open access medical datasets github repo

@@ -3,6 +3,7 @@ title: "Lessons on applying AI in vertical industries"
 permalink: lessons-ai-verticals
 redirect_from:
 public_date: 2025-07-09
+categories: [Building AI products]
 tags:
   - Machine Learning
   - Entrepreneurship

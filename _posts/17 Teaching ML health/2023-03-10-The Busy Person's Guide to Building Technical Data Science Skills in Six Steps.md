@@ -5,6 +5,7 @@ permalink: 6-steps
 redirect_from: d860a01073ceb56be9180d8908121373da15935b
 public_date: 2023-03-10
 type: article
+categories: [Machine learning & coding]
 tags:
   - 
 status: complete

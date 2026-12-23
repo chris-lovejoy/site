@@ -3,6 +3,7 @@ title: "Why enterprise tech stacks aren't ready for AI agents — and the primit
 permalink: ai-agents-for-enterprise
 redirect_from:
 public_date: 2026-07-03 00:00:00
+categories: [Building AI products]
 tags:
   - Machine Learning
   - Medicine

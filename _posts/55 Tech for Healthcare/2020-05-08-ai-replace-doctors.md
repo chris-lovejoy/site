@@ -3,6 +3,7 @@ title: Some thoughts on the role of AI in healthcare and whether AI will replace
 permalink: ai-doctors
 redirect_from: ai-replace-doctors
 public_date: 2020-05-08 00:00:00
+categories: [AI in healthcare]
 tags:
   - Machine Learning
   - Medicine

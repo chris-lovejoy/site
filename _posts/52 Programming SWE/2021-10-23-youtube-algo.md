@@ -3,6 +3,7 @@ title: I created my own YouTube algorithm (to stop me wasting time)
 permalink: youtube-algorithm
 redirect_from:
 public_date: 2021-10-23 00:00:00
+categories: [Machine learning & coding, Life & learning]
 tags:
   - Coding
   - Productivity

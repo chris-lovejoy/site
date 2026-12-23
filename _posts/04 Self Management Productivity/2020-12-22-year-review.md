@@ -3,6 +3,7 @@ title: "Personal Year in Review: 2020"
 permalink: year-in-review-2020
 redirect_from:
 public_date: 2020-12-22 00:00:00
+categories: [Life & learning]
 tags:
   - Perspectives and Reflections
 image: assets/images/article-covers/cliff-view.jpeg

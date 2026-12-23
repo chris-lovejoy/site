@@ -3,6 +3,7 @@ title: "Mission-Critical Evals at Scale: Learnings from 100,000 medical decision
 permalink: mission-critical-evals
 redirect_from:
 public_date: 2025-02-22 00:00:00
+categories: [Building AI products, AI in healthcare]
 tags:
   - Machine Learning
   - Medicine

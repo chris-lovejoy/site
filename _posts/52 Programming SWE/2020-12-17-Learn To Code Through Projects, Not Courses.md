@@ -3,6 +3,7 @@ title: Learn To Code Through Projects, Not Courses
 permalink: learn-projects
 redirect_from:
 public_date: 2020-12-17 00:00:00
+categories: [Machine learning & coding]
 tags:
   - Coding
 image: assets/images/article-covers/construction.jpeg

@@ -3,6 +3,7 @@ title: A Scientific Approach to Research (Part 2) - The Supervisor
 permalink: chapter-5-part-2
 redirect_from:
 public_date: 2018-10-31 17:20:00
+categories: [Medicine]
 tags:
   - Medicine
 image: assets/images/article-covers/thoughtful-skeleton.jpeg

@@ -3,6 +3,7 @@ title: Mastering Clinical Medicine (Part 2)
 permalink: chapter-3-part-2
 redirect_from:
 public_date: 2018-10-27 03:35:00
+categories: [Medicine]
 tags:
   - Medicine
 image: assets/images/article-covers/medical-team.jpeg

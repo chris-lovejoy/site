@@ -4,6 +4,7 @@ title: Key considerations for the use of AI in healthcare and clinical research
 permalink: considerations-ai-research
 redirect_form:
 public_date: 2023-01-27
+categories: [AI in healthcare]
 tags:
 type: article
 status: complete

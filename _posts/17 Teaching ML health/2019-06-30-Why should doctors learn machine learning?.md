@@ -3,6 +3,7 @@ title: Why should doctors understand machine learning?
 permalink: why
 redirect_from:
 public_date: 2019-06-30 00:00:00
+categories: [AI in healthcare, Machine learning & coding]
 tags:
   - Medicine
   - Machine Learning

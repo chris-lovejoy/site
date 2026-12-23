@@ -5,6 +5,7 @@ permalink: offline-evals-only
 redirect_from: 
 public_date: 2025-02-16
 type: article
+categories: [Building AI products]
 tags:
 ---
 

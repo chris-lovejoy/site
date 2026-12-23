@@ -3,6 +3,7 @@ title: "AI Evals in Vertical Industries (Guest Talk with Shreya and Hamel)"
 permalink: ai-evals-in-vertical-industries
 redirect_from:
 public_date: 2025-08-03 00:00:00
+categories: [Building AI products]
 tags:
   - Machine Learning
   - Medicine

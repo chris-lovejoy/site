@@ -6,6 +6,7 @@ redirect_from:
 public_date: 2025-07-18
 social_preview_image: /assets/images/article-images/Scalpel.jpeg
 type: article
+categories: [Building AI products]
 tags:
 ---
 

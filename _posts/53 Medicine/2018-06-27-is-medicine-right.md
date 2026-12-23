@@ -3,6 +3,7 @@ title: Is medicine right for me?
 permalink: bonus-2
 redirect_from: career-2
 public_date: 2018-11-12 13:06:00
+categories: [Medicine, Startups & careers]
 tags:
   - Medicine
   - Perspectives and Reflections

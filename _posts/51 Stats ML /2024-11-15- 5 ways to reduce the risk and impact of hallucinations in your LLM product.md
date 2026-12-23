@@ -5,6 +5,7 @@ permalink: reduce-hallucinations
 redirect_from:
 public_date: 2024-11-15
 type: article
+categories: [Building AI products]
 tags:
 ---
 

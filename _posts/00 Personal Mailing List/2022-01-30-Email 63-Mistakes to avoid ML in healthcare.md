@@ -6,6 +6,7 @@ redirect_from:
 public_date: 2022-01-30
 type: article
 status: 
+categories: [AI in healthcare, Machine learning & coding]
 tags:
 - Weekly email
 ---

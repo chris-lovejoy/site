@@ -3,6 +3,7 @@ title: "How to find and hire a technical leader (when you're not technical)"
 permalink: technical-leader
 redirect_from: 
 public_date: 2025-07-08
+categories: [Startups & careers]
 tags:
   - Machine
   - Learning

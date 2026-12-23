@@ -3,6 +3,7 @@ title: "Artificial intelligence versus clinicians: systematic review of design, 
 permalink: ai-vs-doctors
 redirect_from:
 public_date: 2020-04-30 00:00:00
+categories: [AI in healthcare]
 tags:
   - Machine Learning
   - Medicine

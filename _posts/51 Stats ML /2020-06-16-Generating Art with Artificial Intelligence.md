@@ -3,6 +3,7 @@ title: Generating Art with Artificial Intelligence
 permalink: art
 redirect_from:
 public_date: 2020-06-16 00:00:00
+categories: [Machine learning & coding]
 tags:
   - Machine Learning
   - Coding

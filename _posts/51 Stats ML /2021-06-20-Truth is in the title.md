@@ -3,6 +3,7 @@ title: "The Truth Is In The Title? Video Title Generation as a novel training ob
 permalink: video-title-prediction
 redirect_from:
 public_date: 2021-06-20 00:00:00
+categories: [Machine learning & coding]
 tags:
   - Machine Learning
 image:

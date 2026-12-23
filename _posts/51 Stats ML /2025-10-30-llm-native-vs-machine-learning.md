@@ -3,6 +3,7 @@ title: "The new AI playbook: why LLM-native beats traditional ML in verticals"
 permalink: llm-native-vs-traditional-ml
 redirect_from:
 public_date: 2025-10-30
+categories: [Building AI products, Machine learning & coding]
 tags:
   - Machine Learning
   - Entrepreneurship

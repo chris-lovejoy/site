@@ -3,6 +3,7 @@ title: Commanding Clearer Communication (Part 2)
 permalink: chapter-6-part-2
 redirect_from:
 public_date: 2018-11-01 10:04:00
+categories: [Medicine]
 tags:
   - Medicine
 image: assets/images/article-covers/laptops-working.jpeg

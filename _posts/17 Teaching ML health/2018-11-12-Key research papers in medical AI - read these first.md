@@ -3,6 +3,7 @@ title: Key research papers in medical AI - read these first
 permalink: research
 redirect_from:
 public_date: 2018-11-12 00:00:00
+categories: [AI in healthcare]
 tags:
   - Machine Learning
 image: assets/images/article-covers/open-book.jpeg

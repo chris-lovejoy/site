@@ -4,6 +4,7 @@ title: "I'm launching 52 startups in 52 weeks"
 permalink: 52-startups
 redirect_form:
 public_date: 2023-01-17
+categories: [Startups & careers]
 tags:
   - startups
   - Building-in-public

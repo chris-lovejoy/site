@@ -3,6 +3,7 @@ title: Model Answer Examples for Medical Exam Vivas
 permalink: model-answers
 redirect_from:
 public_date: 2018-11-12 12:42:00
+categories: [Medicine]
 tags:
   - Medicine
 image: assets/images/article-covers/operating-room.jpeg

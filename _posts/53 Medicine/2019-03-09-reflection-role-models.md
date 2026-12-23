@@ -3,6 +3,7 @@ title: The benefits of reflection and role models in learning medicine
 permalink: reflection-role-models
 redirect_from:
 public_date: 2019-03-09 14:01:00
+categories: [Medicine]
 tags:
   - Medicine
   - Perspectives and Reflections

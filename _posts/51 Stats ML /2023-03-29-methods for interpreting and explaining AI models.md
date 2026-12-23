@@ -5,6 +5,7 @@ permalink: intepreting-ai
 redirect_from: 9537beebe3aa370886ec4946e4d68d80db73b2cd
 public_date: 2023-03-29
 type: article
+categories: [Machine learning & coding]
 tags:
   - ai-explainability
   - ai-interpretability

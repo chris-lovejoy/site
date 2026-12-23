@@ -4,6 +4,7 @@ title: "I'm going public"
 permalink: public
 redirect_from: bip
 public_date: 2023-01-16 12:00:00
+categories: [Startups & careers]
 tags:
   - Entrepreneurship
   - Building-in-public

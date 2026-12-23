@@ -5,6 +5,7 @@ permalink: learn-ai-in-2024
 redirect_from:
 public_date: 2024-11-09
 type: article
+categories: [Machine learning & coding]
 tags:
   - 
 ---

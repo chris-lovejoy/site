@@ -5,6 +5,7 @@ permalink: lessons-verticalized-agents
 redirect_from: 
 public_date: 2025-08-13
 type: article
+categories: [Building AI products]
 tags:
   - 
 status: complete

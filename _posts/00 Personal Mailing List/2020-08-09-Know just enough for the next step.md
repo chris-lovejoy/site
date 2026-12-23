@@ -6,6 +6,7 @@ redirect_from:
 public_date: 2020-08-09
 type: article
 status: 
+categories: [Machine learning & coding, Life & learning]
 tags:
 - Weekly email
 ---

@@ -3,6 +3,7 @@ title: The benefits of expressing ideas in multiple forms (such as text vs slide
 permalink: forms
 redirect_from:
 public_date: 2019-03-31 00:00:00
+categories: [Life & learning]
 tags:
   - Productivity
 image: assets/images/article-covers/bridge.jpeg

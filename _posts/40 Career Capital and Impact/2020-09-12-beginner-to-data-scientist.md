@@ -3,6 +3,7 @@ title: "Beginner to Data Scientist in 25 months: Every Project and What I Learn
 permalink: all-projects
 redirect_from:
 public_date: 2020-09-12 00:00:00
+categories: [Machine learning & coding, Startups & careers]
 tags:
   - Machine Learning
   - Careers

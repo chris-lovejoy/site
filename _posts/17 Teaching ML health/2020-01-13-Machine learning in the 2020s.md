@@ -3,6 +3,7 @@ title: "Machine learning in medicine in the 2020s: My thoughts"
 permalink: PT2020S
 redirect_from:
 public_date: 2020-01-13 00:00:00
+categories: [Machine learning & coding]
 tags:
   - Machine Learning
 image: assets/images/article-covers/mirage.jpeg
