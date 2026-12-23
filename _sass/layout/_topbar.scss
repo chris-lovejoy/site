@@ -76,11 +76,18 @@
   }
 }
 
-#sidebar-trigger,
-#search-trigger {
+#sidebar-trigger {
   display: none;
 
   @include bp.lt(bp.get(lg)) {
     display: block;
+  }
+}
+
+#topbar-spacer {
+  width: 2.75rem;
+
+  @include bp.lg {
+    display: none;
   }
 }
