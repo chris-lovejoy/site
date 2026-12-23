@@ -137,11 +137,10 @@ export function initWritingList() {
 
   function render() {
     const words = fold(state.query).split(/\s+/).filter(Boolean);
-    const shown = posts.filter(
-      (post) =>
-        (!state.topics.size || state.topics.has(post.topic)) &&
-        words.every((word) => post.title.includes(word) || post.foldedBody.includes(word))
+    const matches = posts.filter((post) =>
+      words.every((word) => post.title.includes(word) || post.foldedBody.includes(word))
     );
+    const shown = matches.filter((post) => !state.topics.size || state.topics.has(post.topic));
     if (state.sort === 'popular') {
       shown.sort((a, b) => a.rank - b.rank || a.order - b.order);
     }
@@ -159,6 +158,10 @@ export function initWritingList() {
       const { topic } = button.dataset;
       const on = topic ? state.topics.has(topic) : !state.topics.size;
       button.setAttribute('aria-pressed', on);
+      // counts follow the search, so a button never promises more than it shows
+      button.querySelector('span').textContent = topic
+        ? matches.filter((post) => post.topic === topic).length
+        : matches.length;
     });
     sortButtons.forEach((button) => {
       button.setAttribute('aria-pressed', button.dataset.sort === state.sort);
