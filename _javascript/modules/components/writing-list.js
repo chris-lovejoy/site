@@ -75,7 +75,7 @@ export function initWritingList() {
       el,
       order,
       year: el.dataset.year,
-      topic: el.dataset.topic,
+      topics: el.dataset.topics.split(' '),
       rank: Number(el.dataset.rank),
       path: link.pathname,
       title: fold(`${link.textContent} ${el.querySelector('.book')?.textContent || ''}`),
@@ -140,7 +140,7 @@ export function initWritingList() {
     const matches = posts.filter((post) =>
       words.every((word) => post.title.includes(word) || post.foldedBody.includes(word))
     );
-    const shown = matches.filter((post) => !state.topics.size || state.topics.has(post.topic));
+    const shown = matches.filter((post) => !state.topics.size || post.topics.some((topic) => state.topics.has(topic)));
     if (state.sort === 'popular') {
       shown.sort((a, b) => a.rank - b.rank || a.order - b.order);
     }
@@ -160,7 +160,7 @@ export function initWritingList() {
       button.setAttribute('aria-pressed', on);
       // counts follow the search, so a button never promises more than it shows
       button.querySelector('span').textContent = topic
-        ? matches.filter((post) => post.topic === topic).length
+        ? matches.filter((post) => post.topics.includes(topic)).length
         : matches.length;
     });
     sortButtons.forEach((button) => {

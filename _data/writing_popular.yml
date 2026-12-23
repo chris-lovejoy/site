@@ -1,5 +1,6 @@
-# PLACEHOLDER order for the "Popular" sort: the posts in the homepage's Popular list.
-# To be replaced with GoatCounter view counts plus a manual boost for talks.
+# Order of the "Popular" sort on the Writing page. Posts not listed follow, newest first.
+# Currently matches the homepage's Popular list; to be replaced with GoatCounter view
+# counts plus a manual boost for talks.
 - llm-native-expert-system
 - akm
 - video-title-prediction

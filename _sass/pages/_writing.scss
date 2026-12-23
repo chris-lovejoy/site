@@ -173,6 +173,10 @@
         display: none;
       }
 
+      &.unranked::before {
+        content: '';
+      }
+
       a {
         margin-left: 0;
       }
