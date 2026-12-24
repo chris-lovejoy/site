@@ -46,7 +46,7 @@ Modularising the process makes it easy to perform each step in isolation - even 
 
 This is what my system looks like:
 
-![](/assets/images/article-images/akm_workflow.png)
+![Workflow diagram: papers from email, word of mouth, Twitter and browsing go into Zotero, then become atomic notes on each paper in Obsidian, then higher-level topic notes that combine many papers](/assets/images/article-images/akm_workflow.png)
 
 Let's go through each step in turn.
 
@@ -80,7 +80,7 @@ Obsidian is phenomenal because it:
 
 (In theory, knowledgement management systems like Notion may work here but I think it's much weaker on the above points.)
 
-![](/assets/images/article-images/obsidian.png)
+![Obsidian homepage, with the heading: A second brain, for you, forever](/assets/images/article-images/obsidian.png)
 
 If you want to quickly set up your Obsidian folders, you can download my templates [here](https://github.com/chris-lovejoy/academic-knowledge-management).
 
@@ -96,7 +96,7 @@ I use the ['Zotfile' Zotero extension](http://zotfile.com) to automatically re-n
 
 I've set up a folder structure within Zotero which encompasses the main areas that papers may fall into. I use a combination of Projects-based folders (organised as a numbered list) and broader areas of interest (starting with 'R' for 'Resource'). This current looks like the following:
 
-![](/assets/images/article-images/Zotero_folders.png)
+![List of Zotero folders: numbered project folders, then resource folders marked with an R](/assets/images/article-images/Zotero_folders.png)
 
 *Note: The 'Resources' folders are aligned with folders that I have on my local computer (accessed through Obsidian), which maintains consistency with where the accompanying note will be created. The 'Project' and 'Resource' naming is a loose adaptation of Tiago Forte's ["PARA" structure](https://fortelabs.com/blog/para/).)*
 
@@ -123,7 +123,7 @@ It's very easy to iteratively improve my notes, for example if I re-read the pap
 
 Likewise, I can always add to and update my summary notes, using the principles of "[Progressive Summarisation](https://fortelabs.com/blog/progressive-summarization-ii-examples-and-metaphors/)".
 
-| ![](/assets/images/article-images/extracted_annotations.png) | 
+| ![Zotero window with a list of papers on the left and the highlights extracted from one of them on the right](/assets/images/article-images/extracted_annotations.png) | 
 |:--:| 
 | *Extracted markdown annotations in Zotero - ready to be exported to Obsidian* |
 
@@ -150,7 +150,7 @@ However, I do have certain sections at the top of the note:
 
 [Here's an example](https://github.com/chris-lovejoy/academic-knowledge-management/blob/main/2_topics/Decentralised%20data%20storage.md) of a topic note on decentralised data storage.
 
-![](/assets/images/article-images/decen_data_storage.png)
+![Obsidian note on decentralised data storage, with topic tags, self-test questions, things left to understand and a summary](/assets/images/article-images/decen_data_storage.png)
 
 I'll keep revisiting these topic notes and improve them over time (this example is still quite raw). 
 

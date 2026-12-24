@@ -56,7 +56,7 @@ I attended the first cohort and [gave a guest lecture](https://chrislovejoy.me/a
 - For more open-ended tasks (such as agentic and multi-step pipelines), it's helpful to define the 'states' that the LLM pipeline can pass between (e.g., "calling weather", "deciding next step").
 - You can map these defined 'states' it into a matrix as a "transition-failure heatmap" aka a "failure funnel", to see where your pipeline is going wrong:
 
-![transition-failure-heatmap](../assets/images/article-images/transition-failure-heatmap.png)
+![Heatmap of where a pipeline first fails, by step. The most failures, 12, are between generating and running SQL](../assets/images/article-images/transition-failure-heatmap.png)
 
 
 <!-- %% TODO: chapters 9, 10 and 11 %% -->

@@ -21,7 +21,7 @@ A review dashboard should **optimise for three things** by following three princ
 
 In this article I'll demonstrate each of these principles using examples from building "Scalpel": the domain expert review dashboard we built at Anterior to enable a small team of clinicians to review >100,000 medical decisions.
 
-| ![scalpel-review-dashboard](../assets/images/article-images/Scalpel.jpeg) | 
+| ![Scalpel review dashboard: the AI's answer with buttons for correct, incorrect, domain knowledge and failure mode, beside the medical record](../assets/images/article-images/Scalpel.jpeg) | 
 |:--:| 
 | *Scalpel - the review dashboard we built at Anterior* |
 
@@ -31,7 +31,7 @@ The best UIs enable human reviewers to:
 - specify how the AI has failed
 - suggest improvements to the AI system
 
-![3-things-from-reviews](../assets/images/article-images/3-things-from-reviews.png)
+![Domain expert reviews lead to performance metrics, failure modes and suggested improvements](../assets/images/article-images/3-things-from-reviews.png)
 
 Using spreadsheets or tooling providers is a potential starting point, but you'll quickly hit limits and need to migrate to your own. They restrict the kinds of data views you can get (spreadsheets struggle when you want to examine intermediate steps, for example) and it's hard to directly translate review outputs into application improvements.
 
@@ -70,14 +70,14 @@ The entire purpose of a review dashboard is to generate data that is helpful in 
 
 **Identifying failure modes tells you in what way your LLM pipeline is making mistakes.** This lets you both focus efforts on improving it and quantify the impact of those improvements (by re-testing on failure mode cases). Work with domain experts to create an initial failure mode taxonomy. Then include a free text box as well to enable suggestions for new failure modes.
 
-| ![flaw-selection-dropdown](../assets/images/article-images/flaw-selection.png) | 
+| ![Dropdown for choosing a failure mode, such as photo, table, handwriting or guideline extraction](../assets/images/article-images/flaw-selection.png) | 
 |:--:| 
 | *Selecting the Failure Mode from a dropdown menu* |
 
 Correctness and failure modes help you characterise performance. But you can go a level beyond, and **directly ask for suggestions for improvement** and **potentially even make those improvements directly** (e.g., by tweaking prompts or adding content to a knowledge base). It's great to do this during the review flow, as you minimise lost context between separate "review" and "improvement" phases. It significantly increases the leverage of your domain experts. <!-- potentially add link to other article - on doctors as the bridge -->
 
 
-| ![pipeline-improvements-domain-experts](../assets/images/article-images/pipeline-improvements-domain-experts.png) | 
+| ![Diagram: domain experts suggest new prompts and domain knowledge from the review dashboard, and domain-specific evals decide what goes live](../assets/images/article-images/pipeline-improvements-domain-experts.png) | 
 |:--:| 
 | *Translating human reviews into AI system improvements* |
 

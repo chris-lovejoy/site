@@ -22,7 +22,7 @@ tags:
 
 I think about LLM products along two axes: **impact and control**.
 
-![](/assets/images/article-images/control x impact matrix.png)
+![Two-by-two grid of control against impact of output. High control with low impact is green, low control with high impact is red, and the other two are yellow](/assets/images/article-images/control x impact matrix.png)
 
 Impact of the LLM output would be high if eg. the LLM makes a medical decision which gets blindly followed.
 
@@ -68,7 +68,7 @@ This also has the advantage of making inference quicker and cheaper because the 
 
 This is a "hack" [I came up with 6 months ago](https://x.com/ChrisLovejoy_/status/1813107260249297259) and was since [shared by openAI as well](https://openai.com/index/introducing-structured-outputs-in-the-api/).
 
-![](/assets/images/article-images/openai-structured-output-example.png)
+![OpenAI documentation showing JSON output with a list of reasoning steps before the final answer](/assets/images/article-images/openai-structured-output-example.png)
 
 LLMs do better when you ask them to reason first before making a decision. (If you ask them to make a decision then reason, their reasoning will often anchor on justifying the decision - even if the decision isn't correct).
 

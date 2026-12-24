@@ -37,7 +37,7 @@ There’s also huge potential for collaboration with the many companies working 
 
 Understanding ML will also enable you to cut through the hype and help shift the discussion towards a more measured, accurate appraisal of the current state of affairs. When a leading machine learning researcher reports that AI can now diagnosed pneumonia better than radiologists, you will have the insight to explain why this is not the case.
 
-![](/assets/images/article-images/andrew-ng.png)
+![Tweet by Andrew Ng asking if radiologists should worry about their jobs, as AI can diagnose pneumonia from chest X-rays better than them. Eric Topol replies that it at best matched four radiologists](/assets/images/article-images/andrew-ng.png)
 
 
 The implementation of ML across society and in healthcare will represent one of the key transformations of our generation. As doctors, we want to have a say about how this takes place. There are many ethical issues to be considered and these do not always align with the financial incentives of companies working in the area. Understanding ML can enable us to be informed and responsible members of our medical community, who can contribute to discussions and policy decisions, thereby facilitating the introduction of AI in a safe, effective and patient-centred way.

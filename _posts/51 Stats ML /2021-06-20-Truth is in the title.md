@@ -91,10 +91,10 @@ The dataset includes supplementary information from the HowTo100M dataset, inclu
 
 The original intention of the HowTo100M dataset was to create a text-to-video retrieval search engine for “how-to” videos, with "an emphasis on instructional videos where content creators teach complex tasks with an explicit intention of explaining the visual content on screen”. This introduces a bias in the types of videos present in the dataset. Additionally, it only contains videos less than 2,000 seconds long, with more than 100 views and containing more than 100 words. Full details of this dataset can be found in the original paper[^42].
 
-![](/assets/images/truth-in-the-title/tran_len_hist.png){: w="300" h="200" }
+![Histogram of transcript lengths in tokens. Most are under 2,000, with a long tail beyond 6,000](/assets/images/truth-in-the-title/tran_len_hist.png){: w="300" h="200" }
 _Fig 1: Distribution of transcript lengths in dataset_
 
-![](/assets/images/truth-in-the-title/cat_split_new.png){: w="300" h="200" }
+![Chart of video categories: food and entertaining 40%, hobbies and crafts 24%, home and garden 19%, other 8%, cars and other vehicles 4%, pets and animals 3%, education and communications 2%](/assets/images/truth-in-the-title/cat_split_new.png){: w="300" h="200" }
 _Fig 2: Split of video categories in dataset_
 
 
@@ -243,7 +243,7 @@ There is some evidence that the model is less prone to make "clickbaity" titles.
 
 There are cases where the model has the right general theme, but misses the true focus of the video. For example, for the video "Primitive Technology: Cord drill and Pump drill", the model generates "How to Drill a Hole in a Stone". Here, the model may detect that much of the video content describes the mechanics of using the technology, even if that is not the primary focus. Sometimes more basic errors are seen, such as repetition: "Granny Granny Car and Granny Inside of the Granny Garage". Repeating sequences have been previously noted as a common failure mode for GPT-2[^44]. We partially address this by enforcing no repeating sequences of 3 tokens or more, but this still permits titles like the example above. A further step could look to selectively allow repetition of more common tokens such as "the" but not less common tokens such as "Granny".
 
-![](/assets/images/truth-in-the-title/criteria_graph_with_acc.PNG){: w="400" h="300" }
+![Bar chart of human and AI title ratings: useful 3.97 and 3.63, succinct 3.63 and 3.91, well-written 3.90 and 3.53, accurate 4.43 and 3.00](/assets/images/truth-in-the-title/criteria_graph_with_acc.PNG){: w="400" h="300" }
 _Fig 3: Human evaluation average ratings from 1-5 for generated and true titles for the criteria: Useful, Succinct, Well-Written, Accurate_
 
 
@@ -278,7 +278,7 @@ Adapting the captions from the HowTo100M dataset into full coherent transcripts 
 
 Finally, in order to filter out auto-generated/poor quality transcripts we removed any transcripts which were not fully punctuated. In practice, we found the most accurate indicator of a fully punctuated transcript was if it contained at least one comma followed by a space and at least one full stop followed by a space. 
 
-![](/assets/images/truth-in-the-title/data-preprocessing-diagram.png){: w="600" h="400" }
+![Flowchart of data preparation: titles and transcripts are cleaned and filtered separately, then videos that pass both are combined into the final dataset](/assets/images/truth-in-the-title/data-preprocessing-diagram.png){: w="600" h="400" }
 _Fig 4: YouTube Titles and Transcripts data preprocessing_
 
 ### Human evaluation criteria
@@ -337,7 +337,7 @@ Please see Table 7.
 
 ### Examples where generated titles from final model are preferred to true titles
 
-![](/assets/images/truth-in-the-title/egs_table.PNG){: w="600" h="400" }
+![Table of three videos comparing real and generated titles, with the generated title scoring higher overall each time](/assets/images/truth-in-the-title/egs_table.PNG){: w="600" h="400" }
 _Fig 5: Examples where generated titles outperform true titles. U: Useful, S: Succinct, WW: Well-Written, A: Accuracy. Mean scores are reported._
 
 
