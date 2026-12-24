@@ -10,8 +10,12 @@ image:
 
 <!-- To add a talk or podcast, edit _data/talks.yml or _data/podcasts.yml -->
 
+{% assign featured = site.data.talks | where: "featured", true %}
+{% assign others = site.data.talks | where_exp: "talk", "talk.featured != true" %}
+{% assign talks = featured | concat: others %}
+
 <ul class="talks">
-{% for talk in site.data.talks %}
+{% for talk in talks %}
 <li>
 <a href="https://www.youtube.com/watch?v={{ talk.video }}" data-video="{{ talk.video }}" aria-label="Play {{ talk.title | escape }}"><img src="{{ talk.image }}" alt="" width="640" height="360"></a>
 <div>

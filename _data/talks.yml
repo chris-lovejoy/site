@@ -1,5 +1,6 @@
-# Talks on the Speaking page, newest first. The first one is shown largest.
+# Talks on the Speaking page, newest first.
 #
+#   featured: shown first and largest, whatever its date (set this on one talk)
 #   video: the YouTube ID; the player only loads when someone clicks the picture
 #   article: the matching post, if there is one
 - title: "Why Your Enterprise Tech Stack Isn’t Ready for AI Agents"
@@ -24,6 +25,7 @@
 - title: "Make Your LLM App a Domain Expert: How to Build an Expert System"
   event: "AI Engineer World’s Fair"
   date: "June 2025"
+  featured: true
   video: MRM7oA3JsFs
   image: /assets/images/talks/expert-system.jpg
   article: /llm-native-expert-system

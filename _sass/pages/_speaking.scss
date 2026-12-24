@@ -76,7 +76,7 @@
     }
   }
 
-  /* the newest talk, and any that's playing, take the full width */
+  /* the featured talk, and any that's playing, take the full width */
   li:first-child [data-video],
   .playing iframe {
     flex: 1 1 100%;
