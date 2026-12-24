@@ -181,7 +181,7 @@
     height: $knob-size;
     border-radius: 50%;
     background: var(--mode-toggle-knob-bg);
-    box-shadow: 0 1px 3px rgb(0 0 0 / 35%);
+    box-shadow: 0 1px 2px rgb(0 0 0 / 20%);
     transition: transform 0.2s ease-in-out;
 
     @at-root :root[data-bs-theme='dark'] #mode-toggle::before {
@@ -196,7 +196,7 @@
   }
 
   &:hover {
-    border-color: var(--link-color);
+    border-color: var(--mode-toggle-icon-color);
   }
 
   &:focus-visible {
@@ -204,18 +204,20 @@
     outline-offset: 2px;
   }
 
-  i {
+  svg {
     position: relative;
-    width: $knob-size;
-    font-size: 0.95rem;
-    text-align: center;
+    width: 1rem;
+    height: 1rem;
+    margin: 0 calc((#{$knob-size} - 1rem) / 2);
+    fill: none;
+    stroke: var(--mode-toggle-icon-color);
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
 
-  .fa-sun {
-    color: var(--mode-toggle-sun-color);
-  }
-
-  .fa-moon {
-    color: var(--mode-toggle-moon-color);
+  @at-root :root[data-bs-theme='light'] #mode-toggle .sun,
+    :root[data-bs-theme='dark'] #mode-toggle .moon {
+    stroke: var(--mode-toggle-active-color);
   }
 }
