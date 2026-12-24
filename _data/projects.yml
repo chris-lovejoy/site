@@ -1,6 +1,16 @@
 # The Projects page. Each project needs a title, year, summary and at least one link.
-- group: "Tools I Built for Myself"
+- group: "Tools I Built"
   projects:
+    - title: "Mailroom"
+      year: 2026
+      summary: "A Chrome extension that holds new Gmail messages out of sight until you click Show, so email can't interrupt you."
+      links:
+        Code and demo: https://github.com/chris-lovejoy/mailroom
+    - title: "Evidence-Based Medicine MCP"
+      year: 2025
+      summary: "Lets an AI assistant answer medical questions from trusted clinical articles, with links to the sources."
+      links:
+        Code: https://github.com/chris-lovejoy/evidence-based-medicine-mcp
     - title: "Personal AI coach"
       year: 2025
       summary: "An AI performance coach that replaced my human one. It runs in Obsidian and updates its picture of me after each conversation."
@@ -38,3 +48,8 @@
       links:
         Exercise: /no-shows
         Notebook: https://github.com/chris-lovejoy/MLmedics/blob/master/Predicting_No_Shows.ipynb
+    - title: "Coding for Medicine"
+      year: 2020
+      summary: "Coding exercises based on medical problems, from building a medical calculator to diagnosing chest X-rays. Includes exercises by other contributors."
+      links:
+        Exercises: https://github.com/chris-lovejoy/CodingForMedicine
