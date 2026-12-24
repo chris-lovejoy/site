@@ -1,6 +1,7 @@
 ---
 image:
 title: Examples of Public Digital Gardens
+description: "Examples of people who share their notes in public, including Andy Matuschak, Anne-Laure Le Cunff and Maggie Appleton."
 permalink: digital-garden-examples
 redirect_form:
 public_date: 2023-01-27

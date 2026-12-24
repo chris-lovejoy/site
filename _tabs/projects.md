@@ -3,6 +3,7 @@ layout: page
 icon: fas fa-hammer
 order: 2.5 # between Writing and Speaking
 title: Projects
+description: "Tools, datasets and teaching projects by Chris Lovejoy, including Mailroom, a personal AI coach and a YouTube algorithm."
 ---
 
 <!-- To add a project, edit _data/projects.yml -->

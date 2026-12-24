@@ -1,6 +1,7 @@
 ---
 image:
 title: My Personal User Manual
+description: "How I like to work, run meetings and be contacted, plus the principles I try to live by."
 permalink: personal-user-manual
 public_date: 2022-02-13
 tags:

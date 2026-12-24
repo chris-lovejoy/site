@@ -1,6 +1,7 @@
 ---
 image:
 title: An Introduction to Neural Networks and Deep Learning
+excerpt: "Slides and video on how neural networks work, with worked examples, how they're trained, and how they lead to deep learning."
 permalink: intro-neural-networks
 redirect_from:
 public_date: 2023-05-10

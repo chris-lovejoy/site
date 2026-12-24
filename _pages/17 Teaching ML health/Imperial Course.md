@@ -1,6 +1,7 @@
 ---
 image:
 title: Python for Data Science and Machine Learning in Healthcare - Module at Imperial College London
+description: "Slides and practicals from my six-week Imperial College London module on Python, data science and machine learning in healthcare."
 permalink: imperial
 redirect_from:
 public_date: 2023-05-15

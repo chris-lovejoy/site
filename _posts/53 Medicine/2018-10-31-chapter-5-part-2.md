@@ -1,5 +1,6 @@
 ---
 title: A Scientific Approach to Research (Part 2) - The Supervisor
+excerpt: "How to find and contact a good research supervisor as a medical student, with example emails, and how to write up the paper."
 permalink: chapter-5-part-2
 redirect_from:
 public_date: 2018-10-31 17:20:00

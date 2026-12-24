@@ -1,5 +1,6 @@
 ---
 title: "Reflection templates"
+description: "Two templates for working through a difficult situation: my own, and one from Derek Sivers."
 permalink: reflection-templates
 redirect_from:
 public_date: 2022-02-27

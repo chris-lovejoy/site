@@ -1,6 +1,7 @@
 ---
 image:
 title: Free Copy of The Modern Medical Student Manual
+description: "Download a free copy of The Modern Medical Student Manual, my book on learning medicine."
 permalink: mmsm-free
 public_date: 2020-12-30
 tags:

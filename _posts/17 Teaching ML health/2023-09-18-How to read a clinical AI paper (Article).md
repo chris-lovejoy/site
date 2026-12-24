@@ -1,6 +1,7 @@
 ---
 image:
 title: How to read a clinical AI paper
+excerpt: "Slides on what makes clinical AI papers different from other papers, with a framework for reading and interpreting them."
 permalink: clinical-ai-paper
 redirect_from:
 public_date: 2023-09-18

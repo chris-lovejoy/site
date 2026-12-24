@@ -1,6 +1,7 @@
 ---
 image:
 title: A checklist for reading papers applying machine learning to healthcare
+description: "Questions to ask when reading a paper that applies machine learning to healthcare, from the data and methods to the conclusions."
 permalink: checklist
 public_date: 2022-03-01 00:01:00
 tags:

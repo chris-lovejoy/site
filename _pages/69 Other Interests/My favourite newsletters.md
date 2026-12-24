@@ -1,6 +1,7 @@
 ---
 image:
 title: My favourite newsletters
+description: "Newsletters I recommend on healthcare technology, building a company, machine learning and more."
 permalink: newsletters
 public_date: 2022-03-12
 tags:

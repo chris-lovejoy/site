@@ -3,6 +3,7 @@ layout: page
 icon: fas fa-microchip
 order: 4
 title: AI for Healthcare
+description: "My courses, articles and practical exercises on AI and machine learning for healthcare."
 permalink: ml4h
 redirect_from: ml-medics
 image: 
