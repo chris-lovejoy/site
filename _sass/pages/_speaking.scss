@@ -1,0 +1,107 @@
+@use '../abstracts/breakpoints' as bp;
+
+.content .talks,
+.content .podcasts {
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+    margin: 0;
+    padding: 1.25rem 0;
+
+    + li {
+      border-top: 1px solid var(--btn-border-color);
+    }
+  }
+}
+
+.content .talks {
+  margin-bottom: 3rem;
+
+  li > div {
+    flex: 1 1 18rem;
+    align-self: center;
+  }
+
+  h2 {
+    margin: 0 0 0.35rem;
+    font-size: 1.2rem;
+    line-height: 1.35;
+  }
+
+  p {
+    margin: 0 0 0.35rem;
+    color: var(--text-muted-color);
+  }
+
+  [data-video] {
+    position: relative;
+    flex: 1 1 100%;
+    border: 0;
+
+    @include bp.md {
+      flex: 0 0 13rem;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0;
+      border-radius: 10px;
+    }
+
+    /* play button */
+    &::after {
+      content: '\f04b';
+      position: absolute;
+      inset: 0;
+      width: 2.75rem;
+      height: 2.75rem;
+      margin: auto;
+      border-radius: 50%;
+      background: rgb(0 0 0 / 70%);
+      color: #ffffff;
+      font: var(--fa-font-solid);
+      line-height: 2.75rem;
+      text-align: center;
+    }
+
+    &:hover::after,
+    &:focus-visible::after {
+      background: var(--link-color);
+    }
+  }
+
+  /* the newest talk, and any that's playing, take the full width */
+  li:first-child [data-video],
+  .playing iframe {
+    flex: 1 1 100%;
+  }
+
+  .playing iframe {
+    margin: 0;
+  }
+
+  li:first-child h2 {
+    font-size: 1.5rem;
+  }
+}
+
+.content .podcasts {
+  li {
+    flex-wrap: nowrap;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 0.8rem 0;
+  }
+
+  span {
+    display: block;
+    color: var(--text-muted-color);
+    font-size: 0.95rem;
+  }
+}

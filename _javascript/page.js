@@ -3,7 +3,8 @@ import {
   loadImg,
   imgPopup,
   initClipboard,
-  loadMermaid
+  loadMermaid,
+  initVideos
 } from './modules/components';
 
 loadImg();
@@ -11,4 +12,5 @@ imgPopup();
 initSidebar();
 initClipboard();
 loadMermaid();
+initVideos();
 basic();

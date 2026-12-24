@@ -1,0 +1,35 @@
+# Talks on the Speaking page, newest first. The first one is shown largest.
+#
+#   video: the YouTube ID; the player only loads when someone clicks the picture
+#   article: the matching post, if there is one
+- title: "Why Your Enterprise Tech Stack Isn’t Ready for AI Agents"
+  event: "AI Engineer World’s Fair, San Francisco"
+  date: "July 2026"
+  with: "Saul Howard"
+  video: mav15aW9lLM
+  image: /assets/images/talks/enterprise-tech-stack.jpg
+  article: /ai-agents-for-enterprise
+- title: "How to Leverage Domain Expertise"
+  event: "AI Engineer Europe"
+  date: "April 2026"
+  video: kfSDc2eVLo4
+  image: /assets/images/talks/domain-expertise.jpg
+  article: /domain-native-ai-org
+- title: "Lessons from Building Verticalized Agents"
+  event: "Lightning lesson with Jason Liu"
+  date: "August 2025"
+  video: 9CHktrroCDU
+  image: /assets/images/talks/verticalized-agents.jpg
+  article: /lessons-verticalized-agents
+- title: "Make Your LLM App a Domain Expert: How to Build an Expert System"
+  event: "AI Engineer World’s Fair"
+  date: "June 2025"
+  video: MRM7oA3JsFs
+  image: /assets/images/talks/expert-system.jpg
+  article: /llm-native-expert-system
+- title: "Mission-Critical Evals at Scale (Learnings from 100k Medical Decisions)"
+  event: "AI Engineer Summit"
+  date: "February 2025"
+  video: cZ5ZJy19KMo
+  image: /assets/images/talks/mission-critical-evals.jpg
+  article: /mission-critical-evals
