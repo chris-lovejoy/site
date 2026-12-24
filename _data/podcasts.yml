@@ -1,0 +1,15 @@
+# Podcast appearances on the Speaking page. Leave out `url` if it's no longer online.
+- title: "Medicine, Data Science and YouTube"
+  show: "The Healthtech Podcast #159"
+  url: https://share.transistor.fm/s/739dc630
+- title: "Billion $ Health Ideas"
+  show: "Big Picture Medicine #109"
+  url: https://creators.spotify.com/pod/show/bigpicturemedicine/episodes/109-Billion--Health-Ideas-w-Dr-Chris-Lovejoy-Generative-AI--DTC-Weight-Loss--Cross-Border-Care-e1sl7tq
+- title: "Machine Learning for Medics 101"
+  show: "Big Picture Medicine #008"
+  url: https://creators.spotify.com/pod/show/bigpicturemedicine/episodes/008-Machine-Learning-for-Medics-101---Dr-Chris-Lovejoy-Doctor-and-Data-Scientist-edifud
+- title: "A Crash Course on Machine Learning, Where AI Fits Into Healthcare, and More"
+  show: "The Alternative CV Podcast #22"
+- title: "Medicine Meets Machine Learning: Tech, AI & Scalable Impact"
+  show: "High Impact Medicine Podcast"
+  url: https://www.youtube.com/watch?v=E9mwzlElXFQ

@@ -1,6 +1,7 @@
 ---
 image: 
 title: "Lessons from building verticalized agents (with Jason Liu)" 
+description: "How domain experts speed up AI development, why prompting beats finetuning for vertical agents, and how to earn customers' trust."
 permalink: lessons-verticalized-agents
 redirect_from: 
 public_date: 2025-08-13

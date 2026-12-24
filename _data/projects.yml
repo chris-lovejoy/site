@@ -1,0 +1,40 @@
+# The Projects page. Each project needs a title, year, summary and at least one link.
+- group: "Tools I Built for Myself"
+  projects:
+    - title: "Personal AI coach"
+      year: 2025
+      summary: "An AI performance coach that replaced my human one. It runs in Obsidian and updates its picture of me after each conversation."
+      links:
+        Write-up: /personal-ai-coach
+        Code: https://github.com/chris-lovejoy/personal-ai-coach
+    - title: "Check My Writing"
+      year: 2023
+      summary: "A GPT app for language learners: paste in your text to see its errors and its CEFR level. (No longer online.)"
+      links:
+        Write-up: /check-my-writing
+    - title: "My own YouTube algorithm"
+      year: 2021
+      summary: "Finds videos worth watching, so I don't depend on YouTube's recommendations."
+      links:
+        Write-up: /youtube-algorithm
+        Code: https://github.com/chris-lovejoy/YouTube-video-finder
+    - title: "Job scraper"
+      year: 2020
+      summary: "Collected new listings from job sites, so I didn't have to keep checking them while looking for a data science role."
+      links:
+        Write-up: /job-scraper
+        Code: https://github.com/chris-lovejoy/job-scraper
+- group: "Datasets and Teaching"
+  projects:
+    - title: "YouTube Titles and Transcripts"
+      year: 2021
+      summary: "A dataset of 17,886 video titles and transcripts, built for a paper on generating video titles."
+      links:
+        Paper: /video-title-prediction
+        Dataset: https://github.com/chris-lovejoy/youtube-titles-and-transcripts
+    - title: "Predicting hospital no-shows"
+      year: 2021
+      summary: "A coding exercise with a worked notebook: which patients will miss their appointment?"
+      links:
+        Exercise: /no-shows
+        Notebook: https://github.com/chris-lovejoy/MLmedics/blob/master/Predicting_No_Shows.ipynb

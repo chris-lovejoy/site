@@ -1,5 +1,6 @@
 ---
 title: "Own your vertical: A playbook for building a domain-native LLM application"
+description: "How to turn domain experts' insights into a better LLM product, using a system that took ours from 95% to 99% in eight weeks."
 permalink: llm-native-expert-system
 redirect_from:
 public_date: 2025-05-13 00:00:00

@@ -1,5 +1,6 @@
 ---
 title: "Why enterprise tech stacks aren't ready for AI agents — and the primitives that can unlock them"
+description: "Why AI agents that look good in a pilot get stuck in enterprise systems, and what to build instead for audit trails, sensitive data and approvals."
 permalink: ai-agents-for-enterprise
 redirect_from:
 public_date: 2026-07-03 00:00:00

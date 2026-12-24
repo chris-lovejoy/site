@@ -1,5 +1,6 @@
 ---
 title: "The Domain-Native AI Organization: How to Leverage Domain Expertise"
+description: "Why winning in vertical AI is an organisational problem, and three roles for domain experts: Oracle, Evaluator and Architect."
 permalink: domain-native-ai-org
 redirect_from:
 public_date: 2026-04-09 00:00:00
