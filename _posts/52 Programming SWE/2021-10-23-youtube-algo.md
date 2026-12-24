@@ -1,5 +1,5 @@
 ---
-title: I created my own YouTube algorithm (to stop me wasting time)
+title: I created my own YouTube algorithm (to find videos I genuinely want to watch)
 permalink: youtube-algorithm
 redirect_from:
 public_date: 2021-10-23 00:00:00
