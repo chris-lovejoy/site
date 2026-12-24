@@ -7,8 +7,6 @@ title: Projects
 
 <!-- To add a project, edit _data/projects.yml -->
 
-Things I've built, with the write-up and code where I've shared them.
-
 {% for section in site.data.projects %}
 
 ## {{ section.group }}
