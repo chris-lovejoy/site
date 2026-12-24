@@ -1,53 +1,16 @@
 <form
   action="https://buttondown.com/api/emails/embed-subscribe/chris-lovejoy"
   method="post"
-  target="popupwindow" 
+  target="popupwindow"
   onsubmit="window.open('https://buttondown.com/chris-lovejoy', 'popupwindow')"
-  class="embeddable-buttondown-form"
-  style="
-    text-align: center;
-    max-width: 400px;
-    margin: 2.5rem auto;
-    padding: 2rem;
-    border-radius: 12px;
-    background-color: #f8f9fa;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
-    border: 1px solid #e9ecef;
-  "
+  class="post-signup"
 >
-  <label 
-    for="bd-email" 
-    style="
-      display: block;
-      margin-bottom: 1rem;
-      font-weight: 600;
-      font-size: 1.1rem;
-      color: #212529;
-    "
-  >
-    Enter your email to receive updates
-  </label>
-  
-  <input 
-    type="email" 
-    name="email" 
-    id="bd-email"
-    placeholder="you@example.com"
-    style="
-      width: 100%;
-      padding: 0.75rem 1rem;
-      margin-bottom: 1.25rem;
-      border: 1px solid #dee2e6;
-      border-radius: 6px;
-      font-size: 1rem;
-      background-color: white;
-      color: #495057;
-      transition: all 0.2s ease;
-    "
-    onFocus="this.style.borderColor='#0d6efd'; this.style.boxShadow='0 0 0 3px rgba(13, 110, 253, 0.25)'"
-    onBlur="this.style.borderColor='#dee2e6'; this.style.boxShadow='none'"
-  />
-  
+  <label for="bd-email">I send an email when I publish something new</label>
+  <div>
+    <input type="email" name="email" id="bd-email" placeholder="you@example.com" required>
+    <button type="submit">Subscribe</button>
+  </div>
+
   {% if include.tags %}
     {% assign has_medicine = false %}
     {% assign has_careers = false %}
@@ -74,23 +37,4 @@
       <input type="hidden" name="tag" value="LLM-Product" />
     {% endif %}
   {% endif %}
-
-  <input 
-    type="submit" 
-    value="Subscribe"
-    style="
-      background-color: #0d6efd;
-      color: #ffffff;
-      border: none;
-      padding: 0.75rem 2rem;
-      border-radius: 6px;
-      cursor: pointer;
-      font-weight: 500;
-      font-size: 1rem;
-      transition: all 0.2s ease;
-      width: 100%;
-    "
-    onmouseover="this.style.filter='brightness(90%)'"
-    onmouseout="this.style.filter='brightness(100%)'"
-  />
 </form>
