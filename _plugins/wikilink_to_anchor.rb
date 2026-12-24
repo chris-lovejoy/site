@@ -76,6 +76,11 @@ class WikilinksToAnchor < Jekyll::Generator
                 "<a class='internal-link' href='/404'>#{$1}</a>"
             end
 
+            # Jekyll took the excerpt before the links were converted. Take it again,
+            # so page descriptions and previews don't show [[raw links]].
+            if current_note.data['excerpt'].is_a?(Jekyll::Excerpt)
+                current_note.data['excerpt'] = Jekyll::Excerpt.new(current_note)
+            end
         end
         puts "Finished converting wikilinks to anchor tags."
     end

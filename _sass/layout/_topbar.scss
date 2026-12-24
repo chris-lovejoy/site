@@ -69,6 +69,9 @@
 
   @include bp.lt(bp.get(lg)) {
     display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
   @include bp.lg {
