@@ -1,6 +1,6 @@
 ---
 title: Why machine learning? Why medicine? Why the hype?
-excerpt: "A plain introduction to machine learning and AI, why there's so much hype, and what it has to do with medicine."
+description: "A plain introduction to machine learning and AI, why there's so much hype, and what it has to do with medicine."
 permalink: hype
 redirect_from:
 public_date: 2019-06-25 09:50:00

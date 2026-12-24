@@ -1,5 +1,6 @@
 ---
 title: Resources for building the foundational understanding of machine learning
+description: "Courses and books for learning the maths, theory and Python behind machine learning, plus its use in medicine, as recommended in 2019."
 permalink: foundation
 public_date: 2019-06-26 10:41:00
 redirect_from: 

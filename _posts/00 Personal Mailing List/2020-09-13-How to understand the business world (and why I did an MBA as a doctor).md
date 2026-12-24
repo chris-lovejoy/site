@@ -1,6 +1,7 @@
 ---
 image: 
 title: How to understand the business world (and why I did an MBA as a doctor)
+description: "A video, newsletters and websites for improving your financial literacy, and who a low-cost online MBA like mine does and doesn't suit."
 permalink: business-mba
 redirect_from: 
 public_date: 2020-09-13

@@ -1,6 +1,6 @@
 ---
 title: Making the most of free moments
-excerpt: "A simple system for using the free moments in your day: decide what to take in and what to create, then let the context choose."
+description: "A simple system for using the free moments in your day: decide what to take in and what to create, then let the context choose."
 permalink: moments
 redirect_from:
 public_date: 2017-11-18 00:00:00

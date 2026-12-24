@@ -1,6 +1,7 @@
 ---
 image: /assets/images/posts/freelancing/cover.jpeg
 title: Reflections on Full-Time Freelancing
+description: "What I learned from three months of full-time freelancing: no safety net, several projects at once, and income that still depends on my time."
 permalink: freelancing
 redirect_from: 
 public_date: 2023-03-25

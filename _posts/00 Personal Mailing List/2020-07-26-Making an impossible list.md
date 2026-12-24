@@ -1,6 +1,7 @@
 ---
 image: 
 title: Making an impossible list
+description: "How an impossible list differs from a bucket list by being public, iterative and focused on action now, and why I made one."
 permalink: writing-an-impossible-list
 redirect_from: 
 public_date: 2020-07-26

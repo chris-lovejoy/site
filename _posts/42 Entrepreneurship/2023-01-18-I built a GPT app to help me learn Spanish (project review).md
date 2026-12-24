@@ -1,5 +1,6 @@
 ---
 title: I built a GPT app to help me learn Spanish
+description: "What I learnt building a GPT tool that gives feedback on Spanish writing, and why generating reading texts at the right level proved harder."
 permalink: check-my-writing
 redirect_from: bip-1
 public_date: 2023-01-18 00:00:00

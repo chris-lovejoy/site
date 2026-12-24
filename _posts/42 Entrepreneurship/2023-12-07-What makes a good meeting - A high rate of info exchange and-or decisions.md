@@ -1,6 +1,7 @@
 ---
 image:
 title: "What makes a good meeting? A high rate of info exchange and/or decisions"
+description: "Why meetings should be judged on two measures, the rate of information exchange and the rate of decisions, and what bad ones really cost."
 permalink: good-meetings
 redirect_from: 
 public_date: 2023-12-07

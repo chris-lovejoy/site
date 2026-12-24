@@ -1,7 +1,7 @@
 ---
 image: 
 title: Build a portfolio of 3 projects
-excerpt: "To be taken seriously as a technical person, you need something to show. Why I aim for three great projects, and how to find them."
+description: "To be taken seriously as a technical person, you need something to show. Why I aim for three great projects, and how to find them."
 permalink: technical-portfolio
 redirect_from: 
 public_date: 2020-08-24

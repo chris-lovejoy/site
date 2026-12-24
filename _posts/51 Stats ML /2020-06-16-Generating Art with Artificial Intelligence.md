@@ -1,5 +1,6 @@
 ---
 title: Generating Art with Artificial Intelligence
+description: "How I used style transfer to turn photos of places that matter to me into artwork in the style of The Scream and The Great Wave."
 permalink: art
 redirect_from:
 public_date: 2020-06-16 00:00:00

@@ -1,6 +1,7 @@
 ---
 image: 
 title: "Why custom AI review dashboards transform AI products - and how to build one"
+description: "Three principles for building a review dashboard, from the one that let a small team of clinicians review over 100,000 medical decisions."
 permalink: review-dashboard
 redirect_from: 
 public_date: 2025-07-18

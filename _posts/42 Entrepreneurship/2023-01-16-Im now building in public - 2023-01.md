@@ -1,6 +1,7 @@
 ---
 alias: building in public, build in public
 title: "I'm going public"
+description: "Why I swapped stealth mode for building micro-startups in public, as a solo founder and parent, despite the risk of being copied."
 permalink: public
 redirect_from: bip
 public_date: 2023-01-16 12:00:00

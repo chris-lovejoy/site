@@ -1,5 +1,6 @@
 ---
 title: "Why your startup equity offer is worth less than you think - and what to do about it"
+description: "How to work out what start-up equity is really worth, what to ask for and how to negotiate."
 permalink: startup-equity
 redirect_from:
 public_date: 2026-07-01

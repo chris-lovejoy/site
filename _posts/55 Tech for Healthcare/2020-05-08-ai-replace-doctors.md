@@ -1,5 +1,6 @@
 ---
 title: Some thoughts on the role of AI in healthcare and whether AI will replace doctors
+description: "Why AI will automate some of what doctors do, starting with narrow tasks, but won't replace them because we won't let it."
 permalink: ai-doctors
 redirect_from: ai-replace-doctors
 public_date: 2020-05-08 00:00:00

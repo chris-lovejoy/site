@@ -1,6 +1,7 @@
 ---
 image: 
 title: 3 routes to combine machine learning with domain-specific experience
+description: "Whether you need a master's degree to work with machine learning, for three routes: academia, a start-up or a full-time technical role."
 permalink: domain-specific-machine-learning
 redirect_from: 
 public_date: 2020-10-11

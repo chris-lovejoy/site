@@ -1,6 +1,7 @@
 ---
 image: 
 title: On Finding the Right Partner (Business and Romantic)
+description: "What meeting my wife in a Berlin plaza and finding a cofounder had in common, from saying hello more often to trusting gut feelings."
 permalink: right-partner
 redirect_from:
 public_date: 2022-01-16

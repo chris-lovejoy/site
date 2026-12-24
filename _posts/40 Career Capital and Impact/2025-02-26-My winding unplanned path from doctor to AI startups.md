@@ -1,6 +1,7 @@
 ---
 image:
 title: My winding, unplanned path from Doctor to AI Startups (and all the steps in between)
+description: "How I tried consulting, public health, programming, teaching and start-ups on the way out of medicine, using small bets to find what I love."
 permalink: paths-out-of-medicine
 redirect_from:
 public_date: 2025-02-26

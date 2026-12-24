@@ -1,7 +1,7 @@
 ---
 image: 
 title: Finding and learning from technical mentors
-excerpt: "How technical friends sped up my early progress in coding and data science, and how to find your own."
+description: "How technical friends sped up my early progress in coding and data science, and how to find your own."
 permalink: technical-mentors
 redirect_from: 
 public_date: 2020-08-17

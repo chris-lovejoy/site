@@ -1,6 +1,7 @@
 ---
 image:
 title: 5 ways to reduce the risk and impact of hallucinations in your LLM product
+description: "How to make LLM hallucinations rarer and less harmful, from choosing lower-risk settings to structured reasoning and evals."
 permalink: reduce-hallucinations
 redirect_from:
 public_date: 2024-11-15

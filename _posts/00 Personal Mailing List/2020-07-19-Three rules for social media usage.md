@@ -1,6 +1,7 @@
 ---
 image: 
 title: Three rules for social media usage
+description: "Three habits that cut my impulsive procrastination online: question the urge, write posts before logging in, and note ideas for later."
 permalink: 3-rules-social-media
 redirect_from: 
 public_date: 2020-07-19

@@ -1,6 +1,6 @@
 ---
 title: "The Truth Is In The Title? Video Title Generation as a novel training objective for video summarisation"
-excerpt: "Can a model write a good YouTube title from a video's transcript? A paper and dataset of 17,886 video titles and transcripts."
+description: "Can a model write a good YouTube title from a video's transcript? A paper and dataset of 17,886 video titles and transcripts."
 permalink: video-title-prediction
 redirect_from:
 public_date: 2021-06-20 00:00:00

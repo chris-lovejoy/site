@@ -1,5 +1,6 @@
 ---
 title: "How to find and hire a technical leader (when you're not technical)"
+description: "Why to start with a working hypothesis of how your product should be built, some technical basics and a technical friend to advise you."
 permalink: technical-leader
 redirect_from: 
 public_date: 2025-07-08

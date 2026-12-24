@@ -1,6 +1,7 @@
 ---
 image: 
 title: The power of environment
+description: "Setting up a home studio made me want to record, and got me thinking about small changes at home that make good habits easier."
 permalink: environment
 redirect_from: 
 public_date: 2020-01-05

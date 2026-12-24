@@ -1,6 +1,7 @@
 ---
 image: 
 title: "7 eval mistakes that can kill your AI product (and how to avoid them)"
+description: "Seven common eval mistakes, from refusing to use vibes to outsourcing data labelling, and what to do instead of each."
 permalink: eval-mistakes
 redirect_from: 
 public_date: 2025-06-21

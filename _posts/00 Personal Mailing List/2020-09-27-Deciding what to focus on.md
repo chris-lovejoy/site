@@ -1,6 +1,7 @@
 ---
 image: 
 title: Deciding what to focus on
+description: "Why I decided to move from general machine learning skills to deep dives in healthcare AI, bioinformatics and knowledge management."
 permalink: what-to-focus-on
 redirect_from: 
 public_date: 2020-09-27

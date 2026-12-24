@@ -1,6 +1,7 @@
 ---
 image:
 title: Methods for interpreting and explaining AI models
+description: "A short reference on inherently interpretable models, post-hoc methods such as LIME and saliency maps, and where current methods fall short."
 permalink: intepreting-ai
 redirect_from: 9537beebe3aa370886ec4946e4d68d80db73b2cd
 public_date: 2023-03-29

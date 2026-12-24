@@ -1,5 +1,6 @@
 ---
 title: On the importance of technical and job-specific skills
+description: "Why new ideas come from getting to the edge of a field and combining it with another, as I'm doing with medicine and machine learning."
 permalink: technical-skills
 redirect_from:
 public_date: 2019-07-30 00:00:00

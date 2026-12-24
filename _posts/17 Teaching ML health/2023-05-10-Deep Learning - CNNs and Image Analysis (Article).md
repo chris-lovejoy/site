@@ -1,7 +1,7 @@
 ---
 image:
 title: Analysing image data in healthcare with deep learning
-excerpt: "Slides and video on analysing medical images: how computers encode them, how convolutional neural networks work, and the challenges."
+description: "Slides and video on analysing medical images: how computers encode them, how convolutional neural networks work, and the challenges."
 permalink: cnn-image-analysis
 redirect_from:
 public_date: 2023-05-10

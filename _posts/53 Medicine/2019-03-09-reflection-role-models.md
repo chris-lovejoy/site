@@ -1,6 +1,6 @@
 ---
 title: The benefits of reflection and role models in learning medicine
-excerpt: "Lessons from GP and coach Dr Paquita De Zulueta on comfort zones, learning by observation, and reflection in medicine."
+description: "Lessons from GP and coach Dr Paquita De Zulueta on comfort zones, learning by observation, and reflection in medicine."
 permalink: reflection-role-models
 redirect_from:
 public_date: 2019-03-09 14:01:00

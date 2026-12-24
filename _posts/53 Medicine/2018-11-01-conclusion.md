@@ -1,5 +1,6 @@
 ---
 title: Conclusion
+description: "A recap of my book for medical students and its four challenges: self-educate, do research, teach and enter an essay prize."
 permalink: conclusion
 redirect_from:
 public_date: 2018-11-01 17:08:00

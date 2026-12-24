@@ -1,6 +1,7 @@
 ---
 image: 
 title: When things don’t go according to plan
+description: "A three-step process for when plans fall apart: define the worst case, accept it as possible, then do everything you can to avoid it."
 permalink: plans
 redirect_from: 
 public_date: 2019-11-17

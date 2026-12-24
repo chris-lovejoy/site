@@ -1,6 +1,6 @@
 ---
 title: Mastering Clinical Medicine (Part 2)
-excerpt: "How to break clinical skills into parts and master the physical examination, from recognising signs to presenting findings."
+description: "How to break clinical skills into parts and master the physical examination, from recognising signs to presenting findings."
 permalink: chapter-3-part-2
 redirect_from:
 public_date: 2018-10-27 03:35:00

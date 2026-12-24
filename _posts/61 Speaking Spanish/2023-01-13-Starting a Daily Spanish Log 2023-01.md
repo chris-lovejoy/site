@@ -1,5 +1,6 @@
 ---
 title: "An experiment in learning Spanish - writing a daily log, with a twist"
+description: "My plan to write 250 words of Spanish a day for 30 days, looping through six topics, and why I stopped at day 16 and later restarted."
 permalink: daily-spanish
 redirect_from:
 public_date: 2023-01-13 00:12:00

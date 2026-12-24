@@ -1,5 +1,6 @@
 ---
 title: Is medicine right for me?
+description: "How to work out what is making you unhappy in medicine, three routes to consider, and the best resources to research before you leave."
 permalink: bonus-2
 redirect_from: career-2
 public_date: 2018-11-12 13:06:00

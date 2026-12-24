@@ -1,5 +1,6 @@
 ---
 title: What will British healthcare look like in 20 years' time?
+description: "A short story following a medical student through a hospital day of live-streamed surgery, sepsis alerts and chatbot patients."
 permalink: P20Y
 redirect_from:
 public_date: 2019-02-11 20:48:00

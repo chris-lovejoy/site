@@ -1,6 +1,6 @@
 ---
 title: "Beginner to Data Scientist in 25 months: Every Project and What I Learnt"
-excerpt: "Every course and project that took me from full-time doctor to full-time data scientist in just over two years, and what I learned from each."
+description: "Every course and project that took me from full-time doctor to full-time data scientist in just over two years, and what I learned from each."
 permalink: all-projects
 redirect_from:
 public_date: 2020-09-12 00:00:00

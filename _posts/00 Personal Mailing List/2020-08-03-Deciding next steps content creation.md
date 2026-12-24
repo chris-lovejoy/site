@@ -1,7 +1,7 @@
 ---
 image: 
 title: Deciding my next steps on content creation
-excerpt: "A candid look at why my YouTube channel is growing slowly, with the numbers, and where I might take it next."
+description: "A candid look at why my YouTube channel is growing slowly, with the numbers, and where I might take it next."
 permalink: next-steps-content-creation
 redirect_from: 
 public_date: 2020-08-03

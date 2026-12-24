@@ -1,5 +1,6 @@
 ---
 title: Model Answer Examples for Medical Exam Vivas
+description: "How I prepared for final OSCEs by recording model answers, with two examples: causes of a systolic murmur and tests after a faint."
 permalink: model-answers
 redirect_from:
 public_date: 2018-11-12 12:42:00

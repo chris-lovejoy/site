@@ -1,6 +1,7 @@
 ---
 image: 
 title: Six healthcare problems I care about
+description: "Six problems to start from before picking a technology, from not owning your health data to care that reacts rather than prevents."
 permalink: six-healthcare-problems
 redirect_from:
 public_date: 2022-02-06

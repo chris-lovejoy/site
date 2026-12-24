@@ -1,6 +1,7 @@
 ---
 image: 
 title: When good ideas flow
+description: "Why it's better to write on subjects where ideas come easily than to force it, from a 30-day blogging experiment and a four-hour burst in a library."
 permalink: good-ideas-flow
 redirect_from: 
 public_date: 2020-01-19

@@ -1,5 +1,6 @@
 ---
 title: How to find local medical AI projects to get involved with
+description: "Three ways for medics to find an AI research project to join, with email templates for contacting hospital data leads and paper authors."
 permalink: local-projects
 redirect_from:
 public_date: 2019-08-16 11:00:00

@@ -1,6 +1,6 @@
 ---
 title: Commanding Clearer Communication (Part 2)
-excerpt: "How medical students can learn to write well, through essay prizes and other writing, with principles for improving."
+description: "How medical students can learn to write well, through essay prizes and other writing, with principles for improving."
 permalink: chapter-6-part-2
 redirect_from:
 public_date: 2018-11-01 10:04:00

@@ -1,7 +1,7 @@
 ---
 image: /assets/images/posts/6-steps/cover.jpg
 title: "The Busy Person's Guide to Building Technical Data Science Skills (in Six Steps)" 
-excerpt: "A six-step roadmap for learning data science alongside a full-time job, with courses and exercises for each stage."
+description: "A six-step roadmap for learning data science alongside a full-time job, with courses and exercises for each stage."
 permalink: 6-steps
 redirect_from: d860a01073ceb56be9180d8908121373da15935b
 public_date: 2023-03-10

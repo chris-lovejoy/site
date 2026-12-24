@@ -1,5 +1,6 @@
 ---
 title: The benefits of expressing ideas in multiple forms (such as text vs slides)
+description: "How drafting the same material in Word and PowerPoint exposed gaps in my reasoning and forced me to find the key points."
 permalink: forms
 redirect_from:
 public_date: 2019-03-31 00:00:00

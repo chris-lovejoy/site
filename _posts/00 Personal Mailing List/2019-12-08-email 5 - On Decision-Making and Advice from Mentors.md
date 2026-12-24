@@ -1,6 +1,7 @@
 ---
 image: 
 title: On Decision-Making and Advice from Mentors
+description: "Why a mentor's advice only goes so far on personal decisions, and why you should always give yourself the final say."
 permalink: advice-from-mentors
 redirect_from: 
 public_date: 2019-12-08

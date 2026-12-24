@@ -1,6 +1,7 @@
 ---
 image: 
 title: Can LLMs make idea-sharing truly frictionless?
+description: "Why I struggle to share ideas while heads-down building, and how an LLM could turn rough notes into posts for each platform."
 permalink: sharing
 redirect_from: 
 public_date: 2024-05-18

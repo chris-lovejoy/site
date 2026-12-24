@@ -1,6 +1,7 @@
 ---
 image: 
 title: Should I go on a project-based course or bootcamp?
+description: "Why a project-based course can be the best step towards a technical job when you can't get one yet, and why a high price doesn't mean high value."
 permalink: bootcamp-course
 redirect_from: 
 public_date: 2020-09-06

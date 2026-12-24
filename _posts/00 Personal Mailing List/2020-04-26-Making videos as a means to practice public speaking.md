@@ -1,6 +1,7 @@
 ---
 image: 
 title: Making videos to practice public speaking
+description: "Why I decided to record my YouTube videos in a single take, so the practice carries over to real public speaking."
 permalink: one-take-videos
 redirect_from: 
 public_date: 2020-04-26

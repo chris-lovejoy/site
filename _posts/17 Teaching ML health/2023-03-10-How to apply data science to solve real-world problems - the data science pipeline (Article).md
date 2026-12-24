@@ -1,7 +1,7 @@
 ---
 image:
 title: How to apply data science to solve real-world problems - the data science pipeline
-excerpt: "Slides on what data science is, why it's useful, and the six steps of the data science pipeline."
+description: "Slides on what data science is, why it's useful, and the six steps of the data science pipeline."
 permalink: ds-pipeline
 redirect_from:
 public_date: 2023-03-10

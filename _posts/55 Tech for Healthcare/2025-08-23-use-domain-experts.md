@@ -1,6 +1,7 @@
 ---
 image: 
 title: "How to leverage domain experts for building domain-specific vertical AI" 
+description: "Why domain experts should do more than review AI outputs, which skills to hire for, and the case for one principal expert with the final say."
 permalink: domain-experts-ai
 redirect_from: domain-expert-vertical-ai
 public_date: 2025-08-23
