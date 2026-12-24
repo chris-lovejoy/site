@@ -12,7 +12,7 @@ note-to-self: In future, I may update this so that the article includes the actu
 status: No status
 ---
 
-This is a slideshow presentation accessible [here](./slides/clinical-ai-paper) (originally delivered as part of the [NHS Fellowship in Clinical AI](https://aicentre.co.uk/fellowships)).
+This is a slideshow presentation accessible [here](./slides/clinical-ai-paper) (originally delivered as part of the NHS Fellowship in Clinical AI).
 
 It covers what makes reading clinical AI papers different to other papers and provides a framework for reading and interpreting clinical AI papers.
 

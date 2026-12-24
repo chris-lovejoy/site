@@ -9,6 +9,7 @@ tags:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
 
@@ -30,17 +31,5 @@ Asi, tu puedes asegurar que en cada momento estas haciendo el mejor tarea posibl
 
 
 
-## Editado
-[TODO]
-
-
 ## Contexto
 - Google Translate: el input, la producción, asegurar
-
-
-## Aprendizajes
-[TODO]
-
-
-
-

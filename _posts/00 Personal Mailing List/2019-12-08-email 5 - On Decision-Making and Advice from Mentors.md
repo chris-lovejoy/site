@@ -59,7 +59,7 @@ I spent a lot of time reflecting on whether taking time out of medicine to do a 
 
 ### Links
 
-[**How to ask your mentors for help | Derek Sivers**](https://sivers.org/ment?utm_campaign=Chris%20Lovejoy&utm_medium=email&utm_source=Revue%20newsletter)
+[**How to ask your mentors for help \| Derek Sivers**](https://sivers.org/ment?utm_campaign=Chris%20Lovejoy&utm_medium=email&utm_source=Revue%20newsletter)
 
 I could talk more about how I foster a pro-active decision-making process, but I’ll save that for perhaps a future post.
 

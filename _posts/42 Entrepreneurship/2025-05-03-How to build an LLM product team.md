@@ -52,7 +52,7 @@ When building LLM products, you're not really "doing AI". You're chaining prompt
 
 Which means you don't really need machine learning engineers or researchers until much latter. This is one of the most common mistakes I've seen teams make and my friend Jason Liu [goes into more detail here](https://jxnl.co/writing/2024/04/08/hiring-mle-at-early-stage-companies/).
 
-Instead, prioritise competent full-stack engineers who can rapidly protoype, iterate and test new things. You want somebody who has good programming fundamentals (and knows when to ignore them in pursuit of being quick and scrappy).
+Instead, prioritise competent full-stack engineers who can rapidly prototype, iterate and test new things. You want somebody who has good programming fundamentals (and knows when to ignore them in pursuit of being quick and scrappy).
 
 
 ## 3. Get a domain expert who can code

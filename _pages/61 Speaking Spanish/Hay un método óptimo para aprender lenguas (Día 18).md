@@ -9,6 +9,7 @@ status: complete
 tags:
   - learning-spanish
 layout: page
+lang: es
 ---
 
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
@@ -26,4 +27,3 @@ En mi viaje de aprender **idiomas** hasta ahora, he **probado** varios métodos.
 
 ## Aprendizajes
 - Se usa "aprobar" para hablar sobre examenes, pero se usa "probar" cuando quieres describir intentar algo.
-

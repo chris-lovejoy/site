@@ -73,6 +73,6 @@ Other ways that you can increase that rate at which you learn include:
 
 ![6-steps-learn-faster](/assets/images/learn-faster-cycle.png){:class="img-responsive"}
 
-Congratulations on making it to the end of this article. However, having read this article will mean nothing if you don’t apply it. Print this off and put it on your wall, by your desk, or somewhere else where you will see it often. Save it on your phone. Repeat these six steps over and over until it becomes second nature — in the words of the [wise Uncle Drew](https://www.youtube.com/watch?v=spDdO_ZB-lE):
+Congratulations on making it to the end of this article. However, having read this article will mean nothing if you don’t apply it. Print this off and put it on your wall, by your desk, or somewhere else where you will see it often. Save it on your phone. Repeat these six steps over and over until it becomes second nature — in the words of the wise Uncle Drew:
 
 > “Master the fundamentals, so you can forget them. Then you can improvise and just concentrate on what really matters.”

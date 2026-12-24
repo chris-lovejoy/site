@@ -9,6 +9,7 @@ tags:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
 
@@ -35,15 +36,5 @@ Es importante tener el foque. Baja tu cabeza y cree que necesitas crear. Si trab
 
 
 
-## Editado
-[TODO]
-
-
 ## Context
 - Google Translate: jerarquía, mas logrado, sentirse desanimado, le importaría
-
-
-## Aprendizajes
-
-
-

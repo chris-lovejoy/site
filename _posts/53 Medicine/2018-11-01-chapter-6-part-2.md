@@ -32,7 +32,7 @@ Many essay prizes are not particularly well advertised but can be found in the h
 
 Useful websites to check out for essay titles:
 
--   The Royal Society of Medicine have loads of essay prizes in all different specialities: [https://www.rsm.ac.uk/prizes-awards/students.aspx](https://www.rsm.ac.uk/prizes-awards/students.aspx)
+-   The Royal Society of Medicine have loads of essay prizes in all different specialities: [https://www.rsm.ac.uk/prizes-and-awards/prizes-for-students/](https://www.rsm.ac.uk/prizes-and-awards/prizes-for-students/)
 -   Your university is likely to have some (and here the potential pool of applicants is much smaller)
 -   Specific specialties and their associated societies
 
@@ -103,7 +103,3 @@ If you are interested in developing writing, two of the best books on this subje
 ---
 
 {% include_relative mmsm.md %}
-
-
-
-

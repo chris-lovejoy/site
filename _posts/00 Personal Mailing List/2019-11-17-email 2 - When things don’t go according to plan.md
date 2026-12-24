@@ -39,6 +39,6 @@ _*I later saw a similar process laid out more formally in the book “How to sto
 
 ### **Favourite podcast of the week**
 
-[**George Hayward: comedian, lawyer and data scientist**](https://towardsdatascience.com/george-hayward-comedian-lawyer-and-data-scientist-86aae7d740b?gi=8d8f90303b55&utm_campaign=Chris%20Lovejoy&utm_medium=email&utm_source=Revue%20newsletter)
+**George Hayward: comedian, lawyer and data scientist**
 
-This was both educational and entertaining; the interviewee (Goerge Hayward) explained his somewhat unconventional route of studying law, then becoming a data scientist and comedian, and some of the parallels he sees between the different fields.
+This was both educational and entertaining; the interviewee (George Hayward) explained his somewhat unconventional route of studying law, then becoming a data scientist and comedian, and some of the parallels he sees between the different fields.

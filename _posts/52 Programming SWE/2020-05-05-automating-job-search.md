@@ -52,7 +52,7 @@ Using the **urlencode** function from **urllib** enabled me to slot the argu
 
 Then, with the handy help of **BeautifulSoup**, I could extract the HTML and parse it appropriately.
 
-Finally, I wanted to find the the appropriate ```<div>``` that contained all of the job listings. I found this by opening the URL (indeed.co.uk/jobs?q=data+scientist&l=london_) and using the ‘Inspect’ element. Using this, I could see that ```<td id=“resultsCol”>``` contained all of the job listings, so I used soup.find(id=“resultsCol”) to select all of these jobs.
+Finally, I wanted to find the appropriate ```<div>``` that contained all of the job listings. I found this by opening the URL (indeed.co.uk/jobs?q=data+scientist&l=london_) and using the ‘Inspect’ element. Using this, I could see that ```<td id=“resultsCol”>``` contained all of the job listings, so I used soup.find(id=“resultsCol”) to select all of these jobs.
 
 | ![](/assets/images/article-images/indeed-site.png) | 
 |:--:| 
@@ -165,8 +165,6 @@ I hope this was helpful/interesting!
 
 [https://realpython.com/beautiful-soup-web-scraper-python/](https://realpython.com/beautiful-soup-web-scraper-python/) — **a great overview / refresher on web scraping with Beautiful Soup**
 
-[https://towardsdatascience.com/looking-for-a-house-build-a-web-scraper-to-help-you-5ab25badc83e](https://towardsdatascience.com/looking-for-a-house-build-a-web-scraper-to-help-you-5ab25badc83e) — **another interesting use case for a web scraper: to identify potential houses to buy**
-
 [https://towardsdatascience.com/controlling-the-web-with-python-6fceb22c5f08](https://towardsdatascience.com/controlling-the-web-with-python-6fceb22c5f08) — **a great introduction of Selenium**
 
 [https://www.youtube.com/watch?v=--vqRAkcWoM](https://www.youtube.com/watch?v=--vqRAkcWoM) — **a great demo of selenium in use**
@@ -178,8 +176,3 @@ I hope this was helpful/interesting!
 ## A video I made about this
 
 {% include embed/youtube.html id="nK9LzpjeGKc" %}
-
-
----
-
-_This article was also featured in Towards Data Science [here](https://towardsdatascience.com/automating-my-job-search-with-python-ee2b465c6a8f)._

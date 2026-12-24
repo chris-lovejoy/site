@@ -68,7 +68,7 @@ At Anterior, we believe healthcare administration workflows can be broken down i
 
 A helpful approach here is to make an explicit, structured representation of the domain knowledge. Tom Smoker from [WhyHow.AI](https://web.archive.org/web/20250521092612/https://whyhow.ai/) outlined how they do this in the legal domain using knowledge graphs. He outlined the advantages from doing so:
 
-- you can empower domain experts to directly directly interact with the knowledge in natural language
+- you can empower domain experts to directly interact with the knowledge in natural language
 - you can directly modify the graphs based on domain expertise
 - you can visually inspect the graphs to understand the relations
 

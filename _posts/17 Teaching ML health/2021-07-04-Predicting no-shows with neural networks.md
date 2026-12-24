@@ -22,7 +22,7 @@ Ensure that you read [this starter tutorial](https://www.codemd.co.uk/using-free
 
 Let’s begin by starting a new Python 3 Notebook in Google Colab.
 
-We also need to download our data, which you can do by clicking [here](https://www.kaggle.com/joniarroba/noshowappointments/downloads/noshowappointments.zip/5).
+We also need to download our data, which you can do by clicking [here](https://www.kaggle.com/datasets/joniarroba/noshowappointments).
 
 You can unzip it on your computer, and you should see a file ‘KaggleV2-May_2016.csv’. That’s the file we want.
 

@@ -47,7 +47,7 @@ I wrote several email series:
     
 - Transitioning into data science / learning to code: [1](/technical-mentors), [2](/technical-portfolio), [3](/bootcamp-course), [4](/domain-specific-machine-learning), [5](/all-projects), [6](/learn-projects)
     
-- Project for life automation: [1](https://chrislovejoy.me/job-scraper/?utm_source=chris-lovejoy&utm_medium=email), [2](https://towardsdatascience.com/i-created-my-own-youtube-algorithm-to-stop-me-wasting-time-afd170f4ca3a?utm_source=chris-lovejoy&utm_medium=email)
+- Project for life automation: [1](https://chrislovejoy.me/job-scraper/?utm_source=chris-lovejoy&utm_medium=email), [2](/youtube-algorithm)
     
 
 I made a load of Youtube videos too (56 in total). Most of them are (respectfully) pretty bad. The only ones I’d recommend are:
@@ -94,7 +94,7 @@ If my top priority was to keep growing this newsletter, then I believe the best 
     
 - Focus on a clear audience and ‘value add’ from the newsletter
     
-- Double-down on potential ‘viral content’ (like my [YouTube video finder](https://towardsdatascience.com/i-created-my-own-youtube-algorithm-to-stop-me-wasting-time-afd170f4ca3a?utm_source=chris-lovejoy&utm_medium=email)), which feeds into the newsletter (I got an extra ~100 subscribers after sharing that post)
+- Double-down on potential ‘viral content’ (like my [YouTube video finder](/youtube-algorithm)), which feeds into the newsletter (I got an extra ~100 subscribers after sharing that post)
     
 
 However, **that’s not my priority**, so this is what I’m doing to do instead:

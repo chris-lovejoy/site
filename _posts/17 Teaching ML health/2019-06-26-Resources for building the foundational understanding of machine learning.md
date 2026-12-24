@@ -64,7 +64,7 @@ An overview of statistics will be useful: check out [All of statistics: A Concis
 
 ### [Brilliant](https://brilliant.org/)
 
-An absolute fantastic resource. Presents you with theory then continually asks questions to help you develop your intuitions. (as well as maths, they have great modules on computer science, phyiscs, etc)
+An absolute fantastic resource. Presents you with theory then continually asks questions to help you develop your intuitions. (as well as maths, they have great modules on computer science, physics, etc)
 
 ### [Kahn Academy](https://www.khanacademy.org/)
 
@@ -135,7 +135,7 @@ Another useful resource is [**Kaggle.com**](https://www.kaggle.com/), which has 
 
 ## 4. Understand machine learning in medicine
 
-Once you've got a decent grasp on machine learning, the maths underlying it and the princples of coding, you're ready understand how it can be applied in medicine.
+Once you've got a decent grasp on machine learning, the maths underlying it and the principles of coding, you're ready understand how it can be applied in medicine.
 
 ### Academic articles
 
@@ -152,4 +152,3 @@ _Don't worry about watching this if you've already read the whole post!_
 
 
 {% include embed/youtube.html id="A3utNDWZuvE" %}
-

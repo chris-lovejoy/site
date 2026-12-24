@@ -8,6 +8,7 @@ redirect_from:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 
 
@@ -23,10 +24,6 @@ Estos momentos son muy importante. Significan que estas intentando hacer algo en
 Hay beneficios de aprender algo a un nivel muy alto. Creo que volverse muy alto en un habilidad facilitar volverse muy alto en un otro. Josh Waitzkin es un ejemplo de esto. Cuando era niño, era un prodigio de ajedrez. Y mas tarde, cambó a artes marciales mixtas. Escribío un libro llama "El arte de aprender" sobre su experiencias.
 
 Un otra nota: esto es mi día final antes de volver al subjecto del primera día. Esto signifca que yo necessito revisar mi escritos anteriores (todavia no hice lo). Esto facilitar mas mejora.
-
-## Editado
-[TODO]
-
 
 ## Contexto
 - Google Translate: principiante, ajedrez, prodigio, artes marciales mixtas
@@ -47,5 +44,3 @@ Un otra nota: esto es mi día final antes de volver al subjecto del primera día
 
 
 ---
-
-

@@ -101,7 +101,7 @@ One early project of mine was enabling students to share academic resources via 
 
 **Or how about writing code that’s useful for one person?** What part of **_your_** life could you write code to help with?
 
-I made my [Job Web Scraper](https://towardsdatascience.com/automating-my-job-search-with-python-ee2b465c6a8f) because I was tired of manually checking different job listing websites. Similarly, I made my [Intentional YouTube Video Finder](https://towardsdatascience.com/i-created-my-own-youtube-algorithm-to-stop-me-wasting-time-afd170f4ca3a) because I didn’t like being at the mercy of the YouTube algorithm and wanted a way to find videos that were valuable to me.
+I made my [Job Web Scraper](/job-scraper) because I was tired of manually checking different job listing websites. Similarly, I made my [Intentional YouTube Video Finder](/youtube-algorithm) because I didn’t like being at the mercy of the YouTube algorithm and wanted a way to find videos that were valuable to me.
 
 Of course, it’s going to be difficult to make truly valuable or scalable projects when you're starting out. You’re not going to make the next AlphaGo after completing your first online course.
 
@@ -147,5 +147,3 @@ The possibilities for making cool things with code are endless - let’s get sta
 ---
 
 _Many thanks to [Luke Harries](https://twitter.com/LukeHarries_), Abdel Mahmoud and Alok Suresh for feedback on this article._
-
-_Also available on [Medium](https://towardsdatascience.com/6-reasons-you-should-learn-to-code-through-projects-not-courses-a6ffe4438fda)_

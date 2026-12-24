@@ -9,6 +9,7 @@ status: complete
 tags:
   - learning-spanish
 layout: page
+lang: es
 ---
 
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
@@ -39,11 +40,3 @@ Mi objecto favorito es mi computadora. Me encanta porque me permite hacer muchas
 
 ## Contexto
 - Google Translate: no alcancé a escribir, racha, me doy cuenta, empeorando, matar dos liebres al tiempo, mi regreso
-
-
-
-## Aprendizajes
-[TODO]
-
-
-

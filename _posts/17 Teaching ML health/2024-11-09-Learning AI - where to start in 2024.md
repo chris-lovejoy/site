@@ -24,7 +24,7 @@ Where to start depends on what you want to learn. You should probably learn to c
 
 ### Generative AI
 
-If you're interested in generative AI, unless you're going really deep and creating your own models (which is unlikely), then you should just learn to code and not worry about the maths. Interacting with this models is through text (ie. prompts) and code (to pass the data to the model).
+If you're interested in generative AI, unless you're going really deep and creating your own models (which is unlikely), then you should just learn to code and not worry about the maths. Interacting with these models is through text (ie. prompts) and code (to pass the data to the model).
 
 To get started, open the [OpenAI Playground](https://platform.openai.com/playground/) and start testing out ideas. Once you find a task that the LLM performs well on, start coding an application around it.
 
@@ -61,5 +61,3 @@ Check out [this series of exercises](https://github.com/chris-lovejoy/CodingForM
 When starting out, you should probably learn to code (learn python btw!) but you only really need to learn maths for deep learning - and even then, you should try starting with nocode tools. (And yes - learning to code is still relevant despite LLMs being great at writing code.)
 
 For traditional ML and generative AI, you can get pretty far through self-study and experimentation. Deep learning becomes more technical and you may need to rely more on collaborators until you've built up your skills and confidence.
-
-
