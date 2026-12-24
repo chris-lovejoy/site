@@ -9,6 +9,7 @@ tags:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
 
@@ -29,12 +30,5 @@ En total, pasé circa 20 a 30 horas haciendo lo. Podrías argumentar que no es u
 Pero creo que en mi situacion no es asi. Creo que esto hará la friccion menos - y facilitar mi habilidad escribir mucho. Es un experimento que empezar ahora, asi podemos ver con tiempo.
 
 
-## Editado
-[TODO]
-
-	
 ## Contexto
 - Google Translate por: apariencia, marcarlo, Podrías argumenta, un acto de procrastinación sin embaro
-
-
-## Aprendizajes

@@ -8,6 +8,7 @@ redirect_from:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
 
@@ -30,17 +31,12 @@ Ya estoy muy contento con el posicion que tengo en esta momento. Peudo despertar
 Pero mi escritorio no esta fantastico hoy porque estoy muy cansada... :)
 
 
-## Editado
-[TODO]
-
-	
 ## Contexto
 - Google Translate: logro la libertad financiera, 
 - Grammar focus: 
 - Style focus: 
 
 ## Aprendizajes
-[TODO]
 *how to say?*:
 - there is more progress to be made
 - I studied both medicine and AI

@@ -8,6 +8,7 @@ redirect_from:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
 
@@ -28,22 +29,15 @@ Para mejorar capaz de eschuchar, en theoria intelligencia aritificial puede crea
 Intelligencia aritificial puede darte feedback sobre texto que creaste o palabras que hablaste, para facilitar mejorando de tu abilidad para escribiendo y hablando. Quízas voy a preguntar a GPT por feedback ahora...
 
 
-## Editado
-[TODO]
-
-	
 ## Contexto
 - Google Translate: for the words "feedback, cards, varies"
 - Grammar focus: none
 - Style focus: none
 
 ## Aprendizajes
-[TODO]
 - I consider that = 
 - "...which is where..." (p.ej. ".... spaced reptition, which is where...") = 
 - in fact = 
 - feedback = feedback
 - variar = varies
 - cartas = cards
-
-

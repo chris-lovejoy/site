@@ -31,4 +31,4 @@ I’m still trying to identify a central theme for what I like to write on, if t
 
 
 ### Related
-- **[Writing daily, but posting when ready | Derek Sivers](https://sivers.org/nod)** - This is a short article from Derek Sivers, where he shares some similar sentiment around forcing yourself to write.
+- **[Writing daily, but posting when ready \| Derek Sivers](https://sivers.org/nod)** - This is a short article from Derek Sivers, where he shares some similar sentiment around forcing yourself to write.

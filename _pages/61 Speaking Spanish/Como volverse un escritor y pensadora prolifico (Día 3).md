@@ -8,6 +8,7 @@ redirect_from:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
 
@@ -29,10 +30,6 @@ Un otro observacíon es que escribiendo para aprender un neuva lengua peude faci
 
 
 
-## Editado
-[TODO]
-
-	
 ## Contexto
 - Google Translate por: pensador, escritor, escritos, preocuparse, requisito, músculo, por eso (therefore)
 

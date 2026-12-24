@@ -59,7 +59,7 @@ This is supported by the fact that LLMs are much more flexible in the input data
 | :------------------------------------------------------------------------------------------------: |
 | A table comparing impact on business of traditional machine learning versus an LLM-native approach |
 
-This greater flexibility and generalizability comes with its own challenges, however. LLMs can hallucination, although that is becoming less common. Their behavior is less predictable because they’re stochastic or nondeterministic, so the same input may not necessarily give the same output. Their outputs are unstructured text which can represent a challenge for interoperability (especially important in healthcare). There are additional attack vectors for malicious actors, such as prompt injection (where malicious instructions are inserted into a prompt), sensitive data leakage, and model poisoning. Together, these challenges mean that successful deployment of AI requires building an LLM-native platform.
+This greater flexibility and generalizability comes with its own challenges, however. LLMs can hallucinate, although that is becoming less common. Their behavior is less predictable because they’re stochastic or nondeterministic, so the same input may not necessarily give the same output. Their outputs are unstructured text which can represent a challenge for interoperability (especially important in healthcare). There are additional attack vectors for malicious actors, such as prompt injection (where malicious instructions are inserted into a prompt), sensitive data leakage, and model poisoning. Together, these challenges mean that successful deployment of AI requires building an LLM-native platform.
 
 ## Building an LLM-native platform requires a new approach
 
@@ -83,5 +83,3 @@ An LLM-native approach to building AI products is characterized by:
 ---
 
 *Also published at [Anterior.com](https://www.anterior.com/insights/building-ai/machine-learning-vs-llm)*.
-
-

@@ -9,6 +9,7 @@ tags:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
 
@@ -25,13 +26,5 @@ Asi mi estrategia evolucionanda es el siguente:
 Me gustaría decir una cosa por cierto: esto es demasiado demasiado divertido :)
 
 
-## Editado
-[TODO]
-
-
 ## Contexto
-- Google Translate: evolucionando, maneras de 
-
-
-## Aprendizajes
-[TODO]
+- Google Translate: evolucionando, maneras de

@@ -9,6 +9,7 @@ status: complete
 tags:
   - learning-spanish
 layout: page
+lang: es
 ---
 
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*

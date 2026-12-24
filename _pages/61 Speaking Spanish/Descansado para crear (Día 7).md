@@ -8,6 +8,7 @@ redirect_from:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 ## Original
 
@@ -26,22 +27,7 @@ No hay una solucíon facil. Me gusta tener emocionada por mi trabajo. Pero neces
 Creo que el meta promixa para intentar es crear un horario muy estricto. Incluso reglas sobre cuando debo parar pensando sobre el trabajo :)
 
 
-## Editado
-[TODO]
-
-
 ## Contexto
 - Google Translate: Mencioné brevemente
 - Grammar focus:
 - Style focus:
-
-
-## Aprendizajes
-
-
-
-
-
-
-
-

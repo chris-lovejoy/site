@@ -304,7 +304,7 @@ I used the AI technique “style transfer” to take personal photos and give th
 
 -   **Date Completed:** May 2020
 -   **Time Committed:** **~10–15 hours** (a couple of evenings for a couple of weeks)
--   **Link:** Code on [GitHub](https://towardsdatascience.com/automating-my-job-search-with-python-ee2b465c6a8f) / [Blog](/job-scraper)
+-   **Link:** Code on [GitHub](https://github.com/chris-lovejoy/job-scraper) / [Blog](/job-scraper)
 
 I got bored while searching for new jobs, so wrote code that would automate the process.
 
@@ -319,11 +319,11 @@ I got bored while searching for new jobs, so wrote code that would automate the 
 
 -   **Date Completed:** June— Nov 2020
 -   **Time Committed:** **~40 hours** (around 10–15 hours a week for a few weeks, then a pause, then a weekend to wrap it up)
--   **Link:** Code on [GitHub](https://github.com/chris-lovejoy/YouTube-video-finder) / [Blog](https://towardsdatascience.com/i-created-my-own-youtube-algorithm-to-stop-me-wasting-time-afd170f4ca3a)
+-   **Link:** Code on [GitHub](https://github.com/chris-lovejoy/YouTube-video-finder) / [Blog](/youtube-algorithm)
 
 I felt the YouTube algorithm was hit-and-miss (at best), so I coded an alternative.
 
-The [blog write-up](https://towardsdatascience.com/i-created-my-own-youtube-algorithm-to-stop-me-wasting-time-afd170f4ca3a) ended up ranking first on Medium, which was pretty cool. I had several people reach out, and build on top of the code also.
+The [blog write-up](/youtube-algorithm) ended up ranking first on Medium, which was pretty cool. I had several people reach out, and build on top of the code also.
 
 #### Main learnings and reflections:
 
@@ -340,11 +340,3 @@ I’ve written my best code since starting this job (but unfortunately can’t s
 I hope some of these projects have given you ideas and inspiration for your coding journey.
 
 Chris
-
-
-
-
-
-
-
-

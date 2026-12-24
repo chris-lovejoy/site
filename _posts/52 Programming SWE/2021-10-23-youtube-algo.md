@@ -197,7 +197,7 @@ On the whole, the project is still pretty rough and there’s a lot more I could
 
 ### Similar projects:
 
--   [Automating my job search with Python](https://towardsdatascience.com/automating-my-job-search-with-python-ee2b465c6a8f)
+-   [Automating my job search with Python](/job-scraper)
 -   [Creating digital art using AI](/art)
 
 ### YouTube API:
@@ -215,19 +215,3 @@ On the whole, the project is still pretty rough and there’s a lot more I could
 
 
 **_Many thanks to_** [**_Luke Harries_**](https://twitter.com/LukeHarries_)**_,_** [**_Josh Case_**](https://twitter.com/_JoshCase)**_,_** [**_Oscar Bennett_**](https://twitter.com/ofbennett) **_and_** [**_Mustafa Sultan_**](https://twitter.com/MustafaSultan) **_for their feedback on this blog and code._**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

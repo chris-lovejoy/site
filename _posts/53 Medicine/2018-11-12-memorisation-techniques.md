@@ -13,9 +13,9 @@ status: complete
 ---
 Despite one’s best efforts to learn everything for understanding, there can be times where you are presented with a list of names (the branches of the external carotid artery, for example) or numbers (doses of medications) and just have to memorise them. This happens less commonly than you might think, but it does happen; and when it does, it helps to have a few memory techniques ready to enhance your mental horsepower and make keeping those details in a little easier.
 
-This section presents just four such techniques, with links to places you can learn more, starting very simple and moving to more advanced techniques (you can find many more by googling “mneumonic techniques”). You may find all or none of these useful – it varies from person to person, and in fact this section of Chris’ great masterpiece was not written by him, because he did not use memory tricks to learn… so yeah, your mileage may vary.
+This section presents just four such techniques, with links to places you can learn more, starting very simple and moving to more advanced techniques (you can find many more by googling “mnemonic techniques”). You may find all or none of these useful – it varies from person to person, and in fact this section of Chris’ great masterpiece was not written by him, because he did not use memory tricks to learn… so yeah, your mileage may vary.
 
-## 1.  **Letter and word mneumonics**
+## 1.  **Letter and word mnemonics**
 
 For example: complications of myocardial infarctions as DARTH VADER, signs of cerebellar dysfunction as DANISH and the causes as PASTRIES, and the aforementioned branches of the external carotid as Some Attractive Ladies Find Older… etc etc. You can finish that one off.
 
@@ -24,9 +24,9 @@ For example: complications of myocardial infarctions as DARTH VADER, signs of ce
 | *Figure 1: Star Wars - Return of the MI* |
 
 
-Using mneumonics might seem an obvious thing, and it is – everyone uses these. However, it is worth mentioning it here for two reasons.
+Using mnemonics might seem an obvious thing, and it is – everyone uses these. However, it is worth mentioning it here for two reasons.
 
-First, you may be unaware of just how far some people take this method of learning: for instance, http://bit.do/mnemonics-1, http://bit.do/mnemonics-2, and even http://bit.do/mnemonics-3. Second, there are better and worse ways to use these, and better and worse mneumonics. The best mneumonics are like the ones I gave above – simple, punchy, and emotionally evocative, plus every letter stands for one and only one thing. All things which make memory easier, rather than just adding another layer to remember; the only missing element is being made up by you personally, which also aids memory. Bad mneumonics are long, boring, and redundant. This is the difference between ABCDE for assessment of a sick patient, and ABCDEFGHIJ for signs of chronic hepatitis.
+First, you may be unaware of just how far some people take this method of learning: for instance, http://bit.do/mnemonics-1, http://bit.do/mnemonics-2, and even http://bit.do/mnemonics-3. Second, there are better and worse ways to use these, and better and worse mnemonics. The best mnemonics are like the ones I gave above – simple, punchy, and emotionally evocative, plus every letter stands for one and only one thing. All things which make memory easier, rather than just adding another layer to remember; the only missing element is being made up by you personally, which also aids memory. Bad mnemonics are long, boring, and redundant. This is the difference between ABCDE for assessment of a sick patient, and ABCDEFGHIJ for signs of chronic hepatitis.
 
 **Signs of chronic liver disease (ABCDEFGHIJ)**
 

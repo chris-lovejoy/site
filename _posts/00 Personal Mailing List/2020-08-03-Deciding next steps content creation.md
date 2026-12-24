@@ -68,7 +68,7 @@ To be honest, I’m not too concerned about slow growth as long as I feel there 
 
 I’ll also continue while it’s fun and exciting. I think making and sharing projects could be, so let’s see.
 
-If I feel that documenting my projects becomes a hinderance, then I’ll consider stepping back.
+If I feel that documenting my projects becomes a hindrance, then I’ll consider stepping back.
 
 ## **In summary,**
 

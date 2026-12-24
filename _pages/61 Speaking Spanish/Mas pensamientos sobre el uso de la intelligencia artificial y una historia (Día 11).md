@@ -9,6 +9,7 @@ tags:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
 
@@ -28,10 +29,6 @@ El sol estaba abajando cuando salí mi trabajar. Trabajía todo el dia y fue el 
 Me confundó. No sabía que podría hacer. Decidí decir ningun a nadie, y andar directamente a mi casa. Lo hicé y me acosté en mi cama. Inicialmente, no pudé dormir. Pero entonces me cuenta que soy un fantasma, y esto ocurencia fue normal. Me quedé dormido y dormía bien. (El fin.)
 
 Esta historia fue un poco differente del escritos de días anteriores. Para mi fue mas facíl. Mi foque fue casi completamente en el español, y menos en cual que quería escribir. Pienso que es un bueno idea para continuar. Y quizas es un idea que AI como GPT puede enablar
-
-
-## Editado
-[TODO]
 
 
 ## Contexto

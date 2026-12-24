@@ -2,6 +2,8 @@
 image:
 title: "Not exactly parenting advice"
 permalink: parenting
+sitemap: false
+noindex: true
 redirect_form:
 public_date: 2026-02-21
 tags:

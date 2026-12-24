@@ -9,6 +9,7 @@ tags:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
 
@@ -30,13 +31,5 @@ Alguno día, al leer un periodico de ajedrez, leí sobre un torneo que llegaría
 Cuando el torneo llegó, Fred sientó abrumado. El nivel de competición fue mas alto de lo que había visto antes. Después de algunos jueges dificiles, se encontré en el ultimo dieciseis jugadores. Al final, gané el torneo y se volvío famoso. El fin.
 
 
-## Editado
-[TODO]
-
-
 ## Contexto
 - Google Translate: un tablero de ajedrez, las piezas, jugaba contra sí mismo, abrumado, mas alto de lo que había visto antes.
-
-
-## Aprendizajes
-[TODO]

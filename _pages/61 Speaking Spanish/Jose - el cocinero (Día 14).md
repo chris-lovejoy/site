@@ -9,6 +9,7 @@ tags:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 *Context: [An experiment in learning Spanish - writing a daily log, with a twist](/daily-spanish)*
 
@@ -26,15 +27,5 @@ Creó neuvas recetas y a los clientes les gustó mucho. Una día, uno de los cli
 Para Jose su sueño se volvía real. Finalmente, tenía que siempre quería. La gente venieron de muy lejos a su restaurante para probar sus platos. El día mas orgulloso para el fue el día que su mama vino a su restaurante por el primera vez. Ella le encantó su comida y el lloró de felicidad.
 
 
-## Editado
-[TODO]
-
-
 ## Contexto
 - Google Translate: gerente, recetas, vino (no venío)
-
-
-## Aprendizajes
-[TODO]
-
- 

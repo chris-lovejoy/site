@@ -29,7 +29,7 @@ A selection of podcasts I've appeared on.
 
 ---
 
-## The Alternative CV Podcast #22: A Crash Course on Machine Learning, Where AI FIs Into Healthcare, and More
+## The Alternative CV Podcast #22: A Crash Course on Machine Learning, Where AI Fits Into Healthcare, and More
 
 #### PART 1:
 

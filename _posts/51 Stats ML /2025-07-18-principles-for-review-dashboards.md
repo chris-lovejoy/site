@@ -10,7 +10,7 @@ categories: [Building AI products]
 tags:
 ---
 
-Without metrics on performance of your AI product, you're flying bind. You don't truly know how your app is doing nor how you could improve it. Performance could drop and you won't know until your customers have already started leaving, by which point it's too late.
+Without metrics on performance of your AI product, you're flying blind. You don't truly know how your app is doing nor how you could improve it. Performance could drop and you won't know until your customers have already started leaving, by which point it's too late.
 
 One of the most effective ways to monitor AI performance is through human reviews of AI outputs and one of the best ways to empower fast and effective human reviews through a custom review dashboard. This provides the raw data and insights that drive product development. This is doubly important for vertical AI applications where domain experts act as "translators" between product usage and AI performance.
 
@@ -52,9 +52,9 @@ The quality and speed of reviews is heavily influenced by the review flow sequen
 
 I'd recommend that you **design the review flow from the ground up** rather than anchoring too much on existing flows (if they exist). At Anterior, we found that all nurses and doctors have their own workflows for the health administrative tasks we're automating; their own "way of doing things" that became habit over time. We also found these workflows varied widely (with some presumably being more effective than others).
 
-We considered this different approaches then created our own opinionated take on what a review should look like. E.g. one opinionated flow is: "read short summary of case for context -> understand the question the AI was asked -> see the relevant context in medical record -> review the AI output". We then designed our review interface to support that.
+We considered these different approaches then created our own opinionated take on what a review should look like. E.g. one opinionated flow is: "read short summary of case for context -> understand the question the AI was asked -> see the relevant context in medical record -> review the AI output". We then designed our review interface to support that.
 
-**You should aggresively reduce friction** in the review flow. Friction contributes to reviewer fatigue, slower reviews and lower quality output. We spent a lot of time shadowing our reviewers using the dashboard to identify and fix pain points in their process:
+**You should aggressively reduce friction** in the review flow. Friction contributes to reviewer fatigue, slower reviews and lower quality output. We spent a lot of time shadowing our reviewers using the dashboard to identify and fix pain points in their process:
 - too much scrolling? -> bring the information to where the user is 
 - too much clicking? -> add keyboard shortcuts
 - too many options? -> show only the first decision to be made, then surface the subsequent decision afterwards
@@ -64,9 +64,9 @@ The ideal flow is also closely related to what sort of data you want to collect 
 
 ## Principle 3: Design the reviews to give you the data you need
 
-The entire purpose of a review dashboard is to generate data that is helpful in improving your LLM appplication. Therefore, it's important to ask "what kind of information would be helpful?" and "therefore, what does my review output need to look like?"
+The entire purpose of a review dashboard is to generate data that is helpful in improving your LLM application. Therefore, it's important to ask "what kind of information would be helpful?" and "therefore, what does my review output need to look like?"
 
-**The first and most obvious thing is correctness of the LLM**. Knowing how you're performing in prodution is very valuable. You can segment this performance breakdown along axes of interest, such as type of user query. But you want more than that.
+**The first and most obvious thing is correctness of the LLM**. Knowing how you're performing in production is very valuable. You can segment this performance breakdown along axes of interest, such as type of user query. But you want more than that.
 
 **Identifying failure modes tells you in what way your LLM pipeline is making mistakes.** This lets you both focus efforts on improving it and quantify the impact of those improvements (by re-testing on failure mode cases). Work with domain experts to create an initial failure mode taxonomy. Then include a free text box as well to enable suggestions for new failure modes.
 
@@ -89,11 +89,11 @@ Other helpful data outputs from reviews might include:
 A domain expert review dashboard is one of the highest leverage things you can build for improving your LLM product. It provides a critical bridge between production data and application improvements, powered by domain expert reviewers.
 
 The three principles outlined enable you to achieve the three objectives for your review dashboard:
-- **To enable high quality reviews as quickly as possible** -> Optimise surfacing all required context, as clearly as possible (Princple 1) and Optimise the review flow sequence (Principle 2)
-- **To get actionable insights from your data** -> Design the reviews to give you the data you need (Princple 3)
+- **To enable high quality reviews as quickly as possible** -> Optimise surfacing all required context, as clearly as possible (Principle 1) and Optimise the review flow sequence (Principle 2)
+- **To get actionable insights from your data** -> Design the reviews to give you the data you need (Principle 3)
 
 
-*P.S. Building the dashboard doesn't need to be a huge lift. You can pretty far by 'vibe coding' your initial interface then iterating. See [this video](https://youtu.be/qH1dZ8JLLdU?feature=shared&t=771) for a demonstration of what that could look like.*
+*P.S. Building the dashboard doesn't need to be a huge lift. You can get pretty far by 'vibe coding' your initial interface then iterating. See [this video](https://youtu.be/qH1dZ8JLLdU?feature=shared&t=771) for a demonstration of what that could look like.*
 
 
 ---

@@ -8,6 +8,7 @@ redirect_from:
 type: page_only
 status: complete
 layout: page
+lang: es
 ---
 
 ## Original
@@ -31,17 +32,7 @@ Practicamente, eso significa que en las días que no tiene confianza en tu plan 
 Yo sé que no esta completamente la verdad. La vida no es tan sencillo. A veces, hay un opcion por parar algo - y continuar con algo otra cosa. En esta momento, no peudo explicar esto como quiero, porque mi español esta limitado. Pero voy a volver a esta subjeto en algunos días, y pienso que puedo escribir mas.
 
 
-## Editado
-[TODO]
-
-
 ## Contexto
 - Google Translate: impulso, ganancias exponenciales
 - Grammar focus:
 - Style focus:
-
-
-## Aprendizajes
-
-
-

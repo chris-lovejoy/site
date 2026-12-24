@@ -32,7 +32,7 @@ I am hopeful that this means by the end of the 2020s, our clinicians will be dra
 
 There are several types of data that were previously challenging to analyse, but that machine learning will enable.
 
-**Imaging** performs a central diagnostic and prognostic role in the majority of specialties; down the “pattern recognition” spectrum, from radiology and histopathology, to dermatology and opthalmology, to cardiology, gastroenterology and respiratory medicine. Given the relative maturity of ML-based imaging techniques, it is just a matter of data availability (both quantity and quality) before imaging-based tools become widespread.
+**Imaging** performs a central diagnostic and prognostic role in the majority of specialties; down the “pattern recognition” spectrum, from radiology and histopathology, to dermatology and ophthalmology, to cardiology, gastroenterology and respiratory medicine. Given the relative maturity of ML-based imaging techniques, it is just a matter of data availability (both quantity and quality) before imaging-based tools become widespread.
 
 **Text data** represents a different type of challenge, but one where ML, perhaps on a longer time trajectory, will begin routinely yielding new information and insights. Potential uses are multitudinous – pretty much anything that may be written about in medical notes could be turned into a research question. Recent examples include assessing stroke severity and predicting emergency department outcomes.
 
@@ -71,5 +71,3 @@ I believe we will continue to see many new start-ups looking to apply machine le
 I believe this lull will last until a new, non-deep learning area of ML comes to the forefront and a fresh round of potential arises.
 
 Either way, I'm excited to see what there is for me to write about at the start of the 2030s...
-
-

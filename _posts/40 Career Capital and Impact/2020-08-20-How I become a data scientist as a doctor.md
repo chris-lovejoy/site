@@ -54,7 +54,7 @@ I personally met these friends from multiple places; from attending events that 
 
 At some point, when it felt comfortable, I’d reach out for advice on a specific problem or project I was working on. Sometimes the problems were simple or the project ideas were bad, so I had to put my pride to the side and seek out the constructive criticism.
 
-_If you’re starting out, and looking for a technical friend to help you get started, feel free to reach out (email at_ [_hi@chrislovejoy.me_](mailto:hi@chrislovejoy.me)_, Twitter_ [_@ChrisLovejoy__](https://twitter.com/ChrisLovejoy_)_)._
+_If you’re starting out, and looking for a technical friend to help you get started, feel free to reach out (email at_ [_hi@chrislovejoy.me_](mailto:hi@chrislovejoy.me)_, Twitter_ [@ChrisLovejoy\_](https://twitter.com/ChrisLovejoy_)_)._
 
 ## (2) Build a portfolio: the rule of 3
 
@@ -110,10 +110,9 @@ My approach has been to work towards a solid understanding of (i) core concepts 
 
 So I guess the question is: what constitutes a ‘core concept?
 
-I can’t claim to be an authority on what you should know, but these pages appear useful:
+I can’t claim to be an authority on what you should know, but this page appears useful:
 
 -   [Essential Math for Data Science](https://medium.com/s/story/essential-math-for-data-science-why-and-how-e88271367fbd)
--   [10 Essential Skills You Need to Know to Start Doing Data Science](https://towardsdatascience.com/data-science-minimum-10-essential-skills-you-need-to-know-to-start-doing-data-science-e5a5a9be5991)
 
 **If I _were_ to suggest core concepts and skills, it would be something like:**
 

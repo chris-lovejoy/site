@@ -1,5 +1,6 @@
 ---
 layout: page
+lang: es
 cover:
 title: Personalizacion es un clave de aprender idiomas (Día 8)
 navigation: true
@@ -29,10 +30,6 @@ Creo que el "agento perfecto" para aprender lenguas puede hacer el proceso de ap
 La pregunta es: Es posible crear un intelligence artificial que puede hacer lo?
 
 Creo que sí, por que ultimamente es un problema de data. Si tienes data sobre muchas individuales: el informacion que le presentaba y como aprendaba, es posible. Probablemente, esto data no existen. Pero en el futuro es posibile. Veremos...
-
-
-## Editado
-[TODO]
 
 
 ## Context
