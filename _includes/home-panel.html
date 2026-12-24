@@ -23,11 +23,13 @@
   {% if talk %}
     <section>
       <h2>Latest talk</h2>
-      <a href="{{ '/speaking' | relative_url }}">
-        <img src="{{ talk.image | relative_url }}" alt="" width="640" height="360" loading="lazy">
-        {{ talk.title }}
-      </a>
-      <p>{{ talk.event }}, {{ talk.date }}</p>
+      <div class="latest-talk">
+        <a href="{{ '/speaking' | relative_url }}">
+          <img src="{{ talk.image | relative_url }}" alt="" width="640" height="360" loading="lazy">
+          {{ talk.title }}
+        </a>
+        <p>{{ talk.event }}, {{ talk.date }}</p>
+      </div>
     </section>
   {% endif %}
 
