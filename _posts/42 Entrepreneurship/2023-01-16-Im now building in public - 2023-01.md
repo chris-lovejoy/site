@@ -34,6 +34,6 @@ But I still think it makes sense. Firstly, because [ideas are cheap and executio
 
 I think a granular log of inputs and outputs over a significant period of time could be a valuable resource to others on a similar path. So that's what I hope to build, starting today.
 
-I'm initially going to be funding this through freelancing and through my personal savings. (I'm a medical doctor with 4 years experience building ML models, so I [help companies and researchers who have health-related data do this](/services).)
+I'm initially going to be funding this through freelancing and through my personal savings. (I'm a medical doctor with 4 years experience building ML models, so I help companies and researchers who have health-related data do this.)
 
 For my first project, **I want to use AI to make learning languages easier**. Follow [my Twitter](https://www.twitter.com/ChrisLovejoy_) for real-time updates, and I'll share a comprehensive report [here](/bip-1).

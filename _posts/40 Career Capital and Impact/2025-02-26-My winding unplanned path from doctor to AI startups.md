@@ -12,7 +12,7 @@ tags:
 ---
 
 
-In 2020, as the peak from the first wave of COVID subsided in the UK, I worked my final shift as a medical doctor. Since then, I've worked as a data scientist, founded a VC-backed start-up, been an [[Independent Consulting|independent consultant]] for 10+ health AI companies and now work at [Anterior](https://anterior.com/).
+In 2020, as the peak from the first wave of COVID subsided in the UK, I worked my final shift as a medical doctor. Since then, I've worked as a data scientist, founded a VC-backed start-up, been an independent consultant for 10+ health AI companies and now work at [Anterior](https://anterior.com/).
 
 It took me ~3 years to go from "I don't think I want to be a full-time doctor forever" to getting my first full-time role outside of medicine (as a data scientist) and it's been ~5 years since then. 
 

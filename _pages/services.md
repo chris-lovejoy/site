@@ -4,6 +4,8 @@ icon: fas fa-briefcase
 # order: 4
 title: Independent Consulting
 permalink: services
+# Retired for now: visitors are sent to the homepage. To bring this page back, delete the next line.
+redirect_to: /
 redirect_from: 
 image: 
 ---

@@ -13,7 +13,7 @@ image:
 
 <!-- Subscribe to my personal mailing list to receive updates when I release resources, share projects and announce events. -->
 
-On average, I send 1 email every ~2 weeks.
+I send an occasional email, usually when I've published something new.
 
 I'll never share your email with anyone and you can unsubscribe at any time.
 
