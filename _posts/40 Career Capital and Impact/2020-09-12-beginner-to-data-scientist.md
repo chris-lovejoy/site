@@ -315,7 +315,7 @@ I got bored while searching for new jobs, so wrote code that would automate the 
 
 ---
 
-### 📹 (17) I created my own YouTube algorithm (to stop me wasting time) [PROJECT]
+### 📹 (17) I created my own YouTube algorithm (to find videos I genuinely want to watch) [PROJECT]
 
 -   **Date Completed:** June— Nov 2020
 -   **Time Committed:** **~40 hours** (around 10–15 hours a week for a few weeks, then a pause, then a weekend to wrap it up)

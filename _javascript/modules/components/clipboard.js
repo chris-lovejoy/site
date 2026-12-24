@@ -100,44 +100,6 @@ function setCodeClipboard() {
   });
 }
 
-function setLinkClipboard() {
-  const btnCopyLink = document.getElementById('copy-link');
-
-  if (btnCopyLink === null) {
-    return;
-  }
-
-  btnCopyLink.addEventListener('click', (e) => {
-    const target = e.target;
-
-    if (isLocked(target)) {
-      return;
-    }
-
-    // Copy URL to clipboard
-    navigator.clipboard.writeText(window.location.href).then(() => {
-      const defaultTitle = target.getAttribute(ATTR_TITLE_ORIGIN);
-      const succeedTitle = target.getAttribute(ATTR_TITLE_SUCCEED);
-
-      // Switch tooltip title
-      target.setAttribute(ATTR_TITLE_ORIGIN, succeedTitle);
-      Tooltip.getInstance(target).show();
-
-      lock(target);
-
-      setTimeout(() => {
-        target.setAttribute(ATTR_TITLE_ORIGIN, defaultTitle);
-        unlock(target);
-      }, TIMEOUT);
-    });
-  });
-
-  btnCopyLink.addEventListener('mouseleave', (e) => {
-    Tooltip.getInstance(e.target).hide();
-  });
-}
-
 export function initClipboard() {
   setCodeClipboard();
-  setLinkClipboard();
 }
