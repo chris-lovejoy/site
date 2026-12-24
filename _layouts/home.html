@@ -16,20 +16,19 @@ panel_includes:
   {% endfor %}
 </nav>
 
-<h2>About Me</h2>
-<h4>
-  Hi, I'm Chris Lovejoy 👋 I build AI products for complex, domain-specific verticals like healthcare and life sciences.
-  <br/>
-  <br/>
-  Currently: Member of Technical Staff at <a href="https://www.anthropic.com/">Anthropic</a>.
-  <br/>
-  <br/>
-  Previously: founding team at <a href="https://www.anterior.com/">Anterior</a> 
-  (healthcare LLM startup <a href="https://www.anterior.com/insights/announcements/anterior-raises-40m-series">backed by Sequoia/NEA</a>), 
-  <a href="/medicine">medical doctor</a>, 
-  <a href="https://scholar.google.co.uk/citations?user=g3MOrpcAAAAJ">academic researcher</a> and <a href="/ml4h">lecturer</a>, 
-  and <a href="https://github.com/chris-lovejoy">ML engineer</a>. (<a href="/paths-out-of-medicine">My experiences going from one to the other</a>.)
-</h4>
+<h1 id="home-intro">
+  Hi, I'm Chris Lovejoy. I build AI products for complex, domain-specific verticals like healthcare and life sciences.
+</h1>
+<div class="home-background">
+  <p>Currently: Member of Technical Staff at <a href="https://www.anthropic.com/">Anthropic</a>.</p>
+  <p>
+    Previously: founding team at <a href="https://www.anterior.com/">Anterior</a>
+    (healthcare LLM startup <a href="https://www.anterior.com/insights/announcements/anterior-raises-40m-series">backed by Sequoia/NEA</a>),
+    <a href="/medicine">medical doctor</a>,
+    <a href="https://scholar.google.co.uk/citations?user=g3MOrpcAAAAJ">academic researcher</a> and <a href="/ml4h">lecturer</a>,
+    and <a href="https://github.com/chris-lovejoy">ML engineer</a>. (<a href="/paths-out-of-medicine">My experiences going from one to the other</a>.)
+  </p>
+</div>
 
 <h2>Popular</h2>
 <ul class="popular-cards">
@@ -55,7 +54,10 @@ panel_includes:
   {% for post in site.posts limit: 5 %}
     <li>
       <time datetime="{{ post.date | date_to_xmlschema }}" data-df="MMM YYYY">{{ post.date | date: '%b %Y' }}</time>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <div>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+      </div>
     </li>
   {% endfor %}
 </ul>
