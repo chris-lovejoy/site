@@ -7,7 +7,7 @@ public_date: 2018-10-24 19:24:00
 categories: [Medicine, Life & learning]
 tags:
   - Medicine
-image: assets/images/article-covers/white-desk.jpeg
+image: /assets/images/posts/chapter-2/cover.jpeg
 type: article
 status: complete
 ---
@@ -36,7 +36,7 @@ The benefits of ‘learning how to learn’ can yield rewards for the rest of ou
 
 Spaced repetition involves reviewing content at gradually increasing intervals. Research has shown that it dramatically increases the memory retention and thus efficiency of learning. The first scientist to demonstrate this phenomenon was Ebbinghaus.
 
-![Forgetting curve: memory fades after each review, but more slowly with every repetition](/assets/images/article-images/ebbinghaus.png)
+![Forgetting curve: memory fades after each review, but more slowly with every repetition](/assets/images/posts/chapter-2/ebbinghaus.png)
 
 
 A practical way to use this in medicine is as follows: when you learn some new information, recall it from memory and review your notes after about one hour, then one day, then one week, then one month, then six months and then one year.
@@ -51,13 +51,13 @@ I found Anki most useful for fuelling active recall by having a condition name o
 
 For example, Anki presents the card like this:
 
-![Anki flashcard with the prompt Mallory-Weiss Syndrome](/assets/images/article-images/ANKI_MWS.png)
+![Anki flashcard with the prompt Mallory-Weiss Syndrome](/assets/images/posts/chapter-2/ANKI_MWS.png)
 
 I would then spend about thirty seconds writing out as much as I can about Mallory-Weiss Syndrome (often using the rough format; aetiology, signs and symptoms, pathophysiology, complications, investigations, treatment).
 
 I would then click ‘show answer’ at which point it would show the reference information, as below, for me to see how much I got and what I missed out.
 
-![The same Anki flashcard with its answer: description, aetiology, pathogenesis, complications and treatment](/assets/images/article-images/ANKI_MWS_ans.png)
+![The same Anki flashcard with its answer: description, aetiology, pathogenesis, complications and treatment](/assets/images/posts/chapter-2/ANKI_MWS_ans.png)
 
 Based on how easy I found it and how much I was able to recall, I would select the appropriate option at the bottom and would then be re-presented with this card after the relevant period of time.
 
@@ -65,7 +65,7 @@ Based on how easy I found it and how much I was able to recall, I would select t
 
 I created a Review System which is easily organised through a central document as shown below. This is only one way to incorporate Spaced Repetition, but I will explain it to demonstrate the principle.
 
-![Review system in columns: priority order, to do, and daily, weekly, monthly and six-monthly reviews](/assets/images/article-images/review-system.png)
+![Review system in columns: priority order, to do, and daily, weekly, monthly and six-monthly reviews](/assets/images/posts/chapter-2/review-system.png)
 
 
 #### **The system works as follows:**
@@ -116,7 +116,7 @@ The **Feynman method** is a useful way to identify any gaps in understanding of 
 5. **Are you confident you understand and remember it but are having difficulty explaining it?** -> think of a way to simplify the concept. Is there anything you can remove while still making sense?
 
 
-![Feynman technique: select a concept, explain it as if to a 5-year-old, pinpoint gaps in knowledge, use an analogy, then simplify](/assets/images/article-images/feynman-flow.png)
+![Feynman technique: select a concept, explain it as if to a 5-year-old, pinpoint gaps in knowledge, use an analogy, then simplify](/assets/images/posts/chapter-2/feynman-flow.png)
 
 For a detailed example of the Feynman Method in use, click [here](/feynman).
 

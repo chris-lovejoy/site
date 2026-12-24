@@ -5,7 +5,7 @@ order: 3
 title: Learning Medicine
 permalink: medicine
 redirect_from: 
-image: assets/images/article-covers/caius.jpeg
+image: /assets/images/pages/medicine/cover.jpeg
 --- 
 While studying at Cambridge University medical school between 2011 and 2017, I kept a blog to record my experiences and reflections related to medicine. A selection of these are available [here](/tags/medicine).
 

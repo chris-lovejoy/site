@@ -1,5 +1,5 @@
 ---
-image: assets/images/article-covers/reading-white-room.jpeg
+image: /assets/images/posts/chapter-4-part-2/cover.jpeg
 title: Increasing Your Impact (and the power of Self-Education) (Part 2)
 excerpt: "How medical students can use self-education and transferable skills to find work they love and make it part of daily life."
 permalink: chapter-4-part-2

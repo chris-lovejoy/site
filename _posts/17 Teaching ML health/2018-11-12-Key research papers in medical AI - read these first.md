@@ -7,7 +7,7 @@ public_date: 2018-11-12 00:00:00
 categories: [AI in healthcare]
 tags:
   - Machine Learning
-image: assets/images/article-covers/open-book.jpeg
+image: /assets/images/posts/research/cover.jpeg
 type: article
 status: complete
 ---

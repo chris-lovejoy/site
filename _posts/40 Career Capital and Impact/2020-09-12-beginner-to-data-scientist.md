@@ -9,7 +9,7 @@ tags:
   - Machine Learning
   - Careers
   - Coding
-image: assets/images/article-covers/boxes.jpeg
+image: /assets/images/posts/all-projects/cover.jpeg
 type: article
 status: complete
 ---
@@ -137,7 +137,7 @@ I found that the key patient details could be exported to a .CSV file which I co
 
 After we implemented this system, we were able to improve the percentage receiving optimal monitoring from 22% to 71%.
 
-![Excel spreadsheet with a row for each patient, and formulas that work out which health checks are due](/assets/images/article-images/excel.png)
+![Excel spreadsheet with a row for each patient, and formulas that work out which health checks are due](/assets/images/posts/all-projects/excel.png)
 
 #### Main takeaway(s):
 
@@ -158,7 +158,7 @@ In a team of 5, we tried to build a tool that could predict who would respond ba
 
 However, this can't be applied in the real-world yet because we simply don't have the data. It's not routine for epigenetic data to be collected before, during and after drug treatment. Hopefully in the future, though!
 
-![Five hackathon team members holding their certificates in front of Cambridge Cancer Genomics banners](/assets/images/article-images/ccg.png)
+![Five hackathon team members holding their certificates in front of Cambridge Cancer Genomics banners](/assets/images/posts/all-projects/ccg.png)
 
 Main takeaway(s):**Hackathons are a great way to work on interesting problems and level-up skills.** The technical mentors and other team members taught me so much, and I used sk-learn for the first time.
 
@@ -293,7 +293,7 @@ The [S2DS program](http://www.s2ds.org/) is great — I’d highly recommend
 
 I used the AI technique “style transfer” to take personal photos and give them an artistic style. I adapted existing code from GitHub.
 
-![Berlin's TV tower and skyline, redrawn by AI in the style of The Great Wave](/assets/images/article-images/Alexanderplatz.jpg)
+![Berlin's TV tower and skyline, redrawn by AI in the style of The Great Wave](/assets/images/shared/Alexanderplatz.jpg)
 
 #### Main learnings and reflections:
 

@@ -8,7 +8,7 @@ categories: [Startups & careers]
 tags:
   - Entrepreneurship
   - Building-in-public
-image: assets/images/article-covers/indoor-construction.jpg
+image: /assets/images/posts/public/cover.jpg
 type: article
 status: complete
 ---

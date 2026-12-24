@@ -7,7 +7,7 @@ categories: [Life & learning]
 tags:
   - Spanish
   - Language learning
-image: assets/images/article-covers/madrid.jpg
+image: /assets/images/posts/daily-spanish/cover.jpg
 type: article
 status: complete
 ---

@@ -10,6 +10,21 @@
 
 This theme is a derivative work based on the [Chirpy Jekyll theme](https://github.com/cotes2020/jekyll-theme-chirpy) at commit [d47f39](https://github.com/cotes2020/jekyll-theme-chirpy/commit/d4f7f39ece2d8feaca963b8bfba331268b28811e).
 
+## Images
+
+Images live in `assets/images`, sorted by where they're used:
+
+| Folder | What goes in it |
+| --- | --- |
+| `posts/<permalink>/` | Images for one post, in a folder named after the post's `permalink` |
+| `pages/<permalink>/` | The same, for standalone pages and notes (last part of the permalink) |
+| `talks/` | Thumbnails for the Speaking page (`_data/talks.yml`) |
+| `site/` | Headshots and the social preview |
+| `shared/` | Images used by more than one post or page |
+
+- Name the cover image `cover.<ext>`, and give the others short descriptive names with no spaces.
+- Always link with the full path from the root, e.g. `/assets/images/posts/akm/cover.jpg`.
+
 ## Licence
 
 - **Code:** [MIT](LICENSE). You're welcome to reuse it.

@@ -44,7 +44,7 @@ Defining and maintaining this "failure mode taxonomy" requires someone with doma
 There are several mechanisms for improving your application, from tweaking prompts, to writing new pipelines to finetuning models. For domain-specific applications, techniques like context augmentation and in-context learning can be effective as well as direct prompt tweaks - all things domain experts are well placed to do.
 
 
-| ![Two ways to add expert knowledge to a prompt: context augmentation, with facts from a knowledge base, and in-context learning, with example inputs and outputs](../assets/images/article-images/prompt-injection-techniques.png) | 
+| ![Two ways to add expert knowledge to a prompt: context augmentation, with facts from a knowledge base, and in-context learning, with example inputs and outputs](/assets/images/posts/domain-experts-ai/prompt-injection-techniques.png) | 
 |:--:| 
 | *Prompt techniques that work well for domain-specific applications* |
 
@@ -72,7 +72,7 @@ It's worth calling out: you're unlikely to find somebody with all the above attr
 The approach I'd recommend is to find someone with *as many of these traits as possible*, then team them up with others (eg. data scientists, subject-matter experts with industry connections) to complement the gaps.
 
 
-| ![Slide: Hire more than just a domain expert. Useful extras are management, industry connections, data science, product and communication skills](../assets/images/article-images/more-than-just-domain-expert.png) | 
+| ![Slide: Hire more than just a domain expert. Useful extras are management, industry connections, data science, product and communication skills](/assets/images/posts/domain-experts-ai/more-than-just-domain-expert.png) | 
 |:--:| 
 | *Hire more than "just" a domain expert* |
 

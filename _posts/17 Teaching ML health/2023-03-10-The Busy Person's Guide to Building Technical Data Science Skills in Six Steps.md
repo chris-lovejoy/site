@@ -1,5 +1,5 @@
 ---
-image: assets/images/article-covers/connected-world.jpg
+image: /assets/images/posts/6-steps/cover.jpg
 title: "The Busy Person's Guide to Building Technical Data Science Skills (in Six Steps)" 
 excerpt: "A six-step roadmap for learning data science alongside a full-time job, with courses and exercises for each stage."
 permalink: 6-steps
@@ -64,13 +64,13 @@ This typically involves executing a fairly standard "data science" pipeline, whi
 
 ### So... where does AI and machine learning fit in?
 
-![Meme of a confused John Travolta looking around, captioned: so... where's the AI?](/assets/images/article-images/wheres-the-ai.webp)
+![Meme of a confused John Travolta looking around, captioned: so... where's the AI?](/assets/images/posts/6-steps/wheres-the-ai.webp)
 
 "Data science" encompasses the wider area of **using data to answer questions and to make predictions**. Machine learning techniques are *one* set of the tools that we can use. They're used pretty commonly, although sometimes "boring" statistical techniques are more appropriate.
 
 There's a sub-area of machine learning called "deep learning" which involves training neural networks. They're particularly good for certain types of data, like images and text data, and require large volumes of data to train.
 
-![Nested circles: deep learning inside machine learning, inside artificial intelligence](/assets/images/article-images/AI ML DL.png)
+![Nested circles: deep learning inside machine learning, inside artificial intelligence](/assets/images/posts/6-steps/AI-ML-DL.png)
 
 These can also be used as part of the data science pipeline. For example, you might want to classify some X-rays as being normal or not. However, for the majority of real-world use cases, only "simple" data science is required.
 

@@ -6,7 +6,7 @@ redirect_from:
 categories: [Machine learning & coding]
 tags:
   - Machine Learning
-image: assets/images/article-covers/foundation.jpeg
+image: /assets/images/posts/foundation/cover.jpeg
 type: article
 status: complete
 ---

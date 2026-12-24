@@ -7,7 +7,7 @@ categories: [Medicine, Life & learning]
 tags:
   - Medicine
   - Productivity
-image: assets/images/article-covers/feynmann.jpeg
+image: /assets/images/posts/feynman/cover.jpeg
 type: article
 status: complete
 ---

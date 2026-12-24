@@ -1,5 +1,5 @@
 ---
-image: assets/images/article-covers/jungle.jpeg
+image: /assets/images/posts/freelancing/cover.jpeg
 title: Reflections on Full-Time Freelancing
 permalink: freelancing
 redirect_from: 

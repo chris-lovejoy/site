@@ -49,7 +49,7 @@ Which led me to ask myself: what if I *make* my own AI coach. I'd seen [Peter Le
 
 I built my AI performance coach to work as follows:
 
-![Diagram of the AI coach: a life context prompt and a coach mode prompt feed a conversation in Obsidian. The transcript is saved and used to update the life context](/assets/images/article-images/AI-Performance-Coach-Diagram.png)
+![Diagram of the AI coach: a life context prompt and a coach mode prompt feed a conversation in Obsidian. The transcript is saved and used to update the life context](/assets/images/posts/personal-ai-coach/AI-Performance-Coach-Diagram.png)
 
 
 For the system prompt, I use a "Life Context" prompt. This is a condensed description of my life situation (job, relationships, finances), my current goals, how I want to get there, current strategies etc. To start with, I wrote a version of this out myself - and then it gets updated after every conversation using a python script which calls an LLM.
@@ -79,7 +79,7 @@ This is free software which sits on top of local markdown files. [This video](ht
 #### 2. Clone my [personal AI coach GitHub repo](https://github.com/chris-lovejoy/personal-ai-coach)
 You can do this by clicking 'Download ZIP':
 
-![The personal-ai-coach repository on GitHub, with the Code menu open and Download ZIP at the bottom](/assets/images/article-images/dl-ai-coach-github.png)
+![The personal-ai-coach repository on GitHub, with the Code menu open and Download ZIP at the bottom](/assets/images/posts/personal-ai-coach/dl-ai-coach-github.png)
 
 Or if you have the git CLI set up, you can do it via the command line, eg:
 

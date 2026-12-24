@@ -7,7 +7,7 @@ categories: [AI in healthcare]
 tags:
   - Machine Learning
   - Medicine
-image: assets/images/article-covers/doctor-texting.jpeg
+image: /assets/images/posts/ai-courses/cover.jpeg
 type: article
 status: complete
 ---

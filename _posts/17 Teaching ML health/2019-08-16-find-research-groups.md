@@ -6,7 +6,7 @@ public_date: 2019-08-16 11:00:00
 categories: [AI in healthcare]
 tags:
   - Machine Learning
-image: assets/images/article-covers/hospital.jpeg
+image: /assets/images/posts/local-projects/cover.jpeg
 type: article
 status: complete
 ---

@@ -7,13 +7,13 @@ public_date: 2017-11-18 00:00:00
 categories: [Life & learning]
 tags:
   - Productivity
-image: assets/images/article-covers/facing-board.jpeg
+image: /assets/images/posts/moments/cover.jpeg
 type: article
 status: complete
 ---
 ### A system for regulating inputs and outputs
 
-![Man seen from behind, looking at a wall covered in sketches and notes](/assets/images/article-images/making-the-most-of-free-moments.jpg)
+![Man seen from behind, looking at a wall covered in sketches and notes](/assets/images/posts/moments/making-the-most-of-free-moments.jpg)
 
 **Everything that we do (from a productive point of view) can be divided into input or output.**  Input is receiving the ideas of others. Studying is input. Reading is input. Listening to others is input.  Output is creation. Writing a blog is output. Brainstorming solutions to a problem is output. Working on a project is output. Free periods of time pop up at a number of occasions each day. Waiting for a bus. A lunch break. (Right now I’m on a plane.) These moments can be insufficient to work on a larger projects due to time restrictions, distractions and lack of resources (eg. no computer, no desk)  To benefit from these free periods we should decide what to do in advance. The default response is to plug in to the internet and browse social media or our other ‘go-to’ websites. While this is technically a form of input it has between minimal and negative value.
 

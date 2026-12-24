@@ -7,7 +7,7 @@ public_date: 2020-05-05 00:00:00
 categories: [Machine learning & coding]
 tags:
   - Coding
-image: assets/images/article-covers/for-hire.jpeg
+image: /assets/images/posts/job-scraper/cover.jpeg
 type: article
 status: complete
 ---
@@ -41,7 +41,7 @@ One of the main sites I was checking for data science jobs was [Indeed.co.uk](h
 
 I was pleased to see that they had a standardised format for URL, which would make the web scraping easier. **The URL was _‘indeed.co.uk/jobs?’_ followed by _‘q=job title’_ & _‘l=location’_** _—_ as below:
 
-| ![Indeed search results for data scientist jobs in London, with the search terms visible in the page address](/assets/images/article-images/indeed-jobs.png) | 
+| ![Indeed search results for data scientist jobs in London, with the search terms visible in the page address](/assets/images/posts/job-scraper/indeed-jobs.png) | 
 |:--:| 
 | *Searching for ‘data scientist’ jobs in London on Indeed.co.uk* |
 
@@ -55,7 +55,7 @@ Then, with the handy help of **BeautifulSoup**, I could extract the HTML and pa
 
 Finally, I wanted to find the appropriate ```<div>``` that contained all of the job listings. I found this by opening the URL (indeed.co.uk/jobs?q=data+scientist&l=london_) and using the ‘Inspect’ element. Using this, I could see that ```<td id=“resultsCol”>``` contained all of the job listings, so I used soup.find(id=“resultsCol”) to select all of these jobs.
 
-| ![Indeed search results beside the browser's developer tools, with the results column highlighted in the page and the code](/assets/images/article-images/indeed-site.png) | 
+| ![Indeed search results beside the browser's developer tools, with the results column highlighted in the page and the code](/assets/images/posts/job-scraper/indeed-site.png) | 
 |:--:| 
 | *Screenshot: Indeed.co.uk website* |
 
@@ -110,7 +110,7 @@ Finally, I wanted users to be do all of the above with a single function call. I
 
 Satisfyingly, this produced a final result which could be called pretty easily, as follows:
 
-![Notebook code that calls find\_jobs\_from for data scientist jobs in London and saves 15 new postings to a spreadsheet](/assets/images/article-images/job-scraper.png)
+![Notebook code that calls find\_jobs\_from for data scientist jobs in London and saves 15 new postings to a spreadsheet](/assets/images/posts/job-scraper/job-scraper.png)
 
 ---
 

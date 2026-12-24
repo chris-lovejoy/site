@@ -7,7 +7,7 @@ public_date: 2018-10-24 19:25:00
 categories: [Medicine, Life & learning]
 tags:
   - Medicine
-image: assets/images/article-covers/glasses-on-desk.jpeg
+image: /assets/images/posts/chapter-2-part-2/cover.jpeg
 type: article
 status: complete
 ---

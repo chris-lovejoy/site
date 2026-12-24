@@ -38,7 +38,7 @@ Calvin describes the three levels that Harvey use:
 - Semantic Evals - expert-labeled evaluation sets that capture nuanced desired behavior
 - Human Evals - expert-led reviews to evaluate different algorithms and models
 
-| ![Three levels of evals: programmatic, semantic and human. Human evals have the highest fidelity and programmatic evals the fastest iteration](/assets/images/article-images/harvey-ai-eval-levels.jpeg) |
+| ![Three levels of evals: programmatic, semantic and human. Human evals have the highest fidelity and programmatic evals the fastest iteration](/assets/images/posts/lessons-ai-verticals/harvey-ai-eval-levels.jpeg) |
 | :------------------------------------------------------------: |
 | _Source: Harvey AI's presentation at AI.Engineer World's Fair 2025._ |
 
@@ -56,7 +56,7 @@ AI systems don't achieve 100% accuracy. They will always be a degree of error. T
 
 Dan Mason shared how they do this with [Avila](https://avilascience.com/), a text message based system for helping people with their medical treatments at home. They use an online LLM-as-judge and a dynamic confidence score to decide whether an SMS can go out to a patient or needs a clinician review. They've built an interface which makes it easy for the clinician to come in, understand the context and make a call on sending the message (or some variant of it).
 
-| ![Avila dashboard with patient details, a text conversation, and suggested replies waiting for approval, each with a rationale and confidence score](/assets/images/article-images/avila-dashboard.png) |
+| ![Avila dashboard with patient details, a text conversation, and suggested replies waiting for approval, each with a rationale and confidence score](/assets/images/posts/lessons-ai-verticals/avila-dashboard.png) |
 | :------------------------------------------------------: |
 | _Screenshot of Avila dashboard. Source: avilascience.com_ |
 

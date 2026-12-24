@@ -8,7 +8,7 @@ tags:
   - Machine Learning
   - Entrepreneurship
   - Product
-image: assets/images/article-covers/sour-lesson.jpg
+image: /assets/images/posts/sour-lesson/cover.jpg
 type: article
 status: complete
 ---
@@ -42,7 +42,7 @@ In this essay, I'll share:
 #### Hierarchical Query Reasoning
 
 **The Context:** In the summer of 2023, I was building our first product for performing medical reviews, powered by GPT-3.5-Turbo-16k. A typical medical review requires processing:
-- Clinical guidelines (often 20-50 pages, and with complex nested logic - [see example](/assets/images/article-images/example_cms_guidance.png){: target="_blank" rel="noopener" })
+- Clinical guidelines (often 20-50 pages, and with complex nested logic - [see example](/assets/images/posts/sour-lesson/example_cms_guidance.png){: target="_blank" rel="noopener" })
 - Patient medical records (can be 100+ pages)
 
 16K tokens wasn't enough to reason over all of this at once.
@@ -82,7 +82,7 @@ It's now clear that prompting techniques should be the first point-of-call for i
 
 **What We Did:** I proposed building a scalable library of clinical knowledge which is dynamically injected at inference time based on the context the model is operating within.
 
-|          ![Diagram of domain experts using tooling to suggest pipeline changes and add domain knowledge. Domain evals decide what goes live, and pipelines retrieve the relevant knowledge in real time](/assets/images/article-images/domain_knowledge_injection.png)           |
+|          ![Diagram of domain experts using tooling to suggest pipeline changes and add domain knowledge. Domain evals decide what goes live, and pipelines retrieve the relevant knowledge in real time](/assets/images/posts/sour-lesson/domain_knowledge_injection.png)           |
 | :----------------------------------------------------------------------------------: |
 | _Source: [Lessons from building verticalized agents](/lessons-verticalized-agents)._ |
 
