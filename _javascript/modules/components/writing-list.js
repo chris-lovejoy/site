@@ -1,6 +1,6 @@
 /**
  * Search, topic filters and sorting for the Writing page.
- * The current view is kept in the address, e.g. ?topic=medicine&sort=popular&q=notes
+ * The current view is kept in the address, e.g. ?topic=medicine&sort=popular&view=titles&q=notes
  */
 
 const SNIPPET_BEFORE = 60;
@@ -13,14 +13,16 @@ function readState() {
   return {
     query: params.get('q') || '',
     topics: new Set((params.get('topic') || '').split(',').filter(Boolean)),
-    sort: params.get('sort') === 'popular' ? 'popular' : 'recent'
+    sort: params.get('sort') === 'popular' ? 'popular' : 'recent',
+    titlesOnly: params.get('view') === 'titles'
   };
 }
 
-function writeState({ query, topics, sort }) {
+function writeState({ query, topics, sort, titlesOnly }) {
   const params = new URLSearchParams();
   if (topics.size) params.set('topic', [...topics].join(','));
   if (sort !== 'recent') params.set('sort', sort);
+  if (titlesOnly) params.set('view', 'titles');
   if (query.trim()) params.set('q', query.trim());
   const search = params.toString().replace(/%2C/g, ',');
   history.replaceState(
@@ -61,12 +63,13 @@ function snippet(text, words) {
 
 export function initWritingList() {
   const controls = document.getElementById('writing-controls');
-  const list = document.getElementById('archives');
+  const list = document.getElementById('writing-list');
   if (!controls || !list) return;
 
   const input = document.getElementById('writing-search-input');
   const status = document.getElementById('writing-status');
   const topicButtons = [...controls.querySelectorAll('[data-topic]')];
+  const titlesButton = document.getElementById('writing-titles');
   const sortButtons = [...controls.querySelectorAll('[data-sort]')];
 
   const posts = [...list.querySelectorAll('li')].map((el, order) => {
@@ -74,11 +77,12 @@ export function initWritingList() {
     return {
       el,
       order,
-      year: el.dataset.year,
       topics: el.dataset.topics.split(' '),
       rank: Number(el.dataset.rank),
       path: link.pathname,
-      title: fold(`${link.textContent} ${el.querySelector('.book')?.textContent || ''}`),
+      title: fold(
+        [link, ...el.querySelectorAll('.book, .summary')].map((node) => node.textContent).join(' ')
+      ),
       body: '',
       foldedBody: ''
     };
@@ -113,28 +117,6 @@ export function initWritingList() {
       .finally(render);
   }
 
-  function group(items) {
-    const nodes = [];
-    let year;
-    let ul;
-    items.forEach((post) => {
-      if (!ul || (state.sort === 'recent' && post.year !== year)) {
-        year = post.year;
-        if (state.sort === 'recent') {
-          const heading = document.createElement('time');
-          heading.className = 'year lead d-block';
-          heading.textContent = year;
-          nodes.push(heading);
-        }
-        ul = document.createElement('ul');
-        ul.className = 'list-unstyled';
-        nodes.push(ul);
-      }
-      ul.append(post.el);
-    });
-    return nodes;
-  }
-
   function render() {
     const words = fold(state.query).split(/\s+/).filter(Boolean);
     const matches = posts.filter((post) =>
@@ -148,11 +130,13 @@ export function initWritingList() {
     shown.forEach((post) => {
       post.el.querySelector('.snippet')?.remove();
       const extra = words.length ? snippet(post.body, words) : null;
-      if (extra) post.el.append(extra);
+      if (extra) post.el.querySelector('div').append(extra);
     });
 
     list.classList.toggle('ranked', state.sort === 'popular');
-    list.replaceChildren(...group(shown));
+    list.classList.toggle('titles-only', state.titlesOnly);
+    list.replaceChildren(...shown.map((post) => post.el));
+    titlesButton.setAttribute('aria-pressed', state.titlesOnly);
 
     topicButtons.forEach((button) => {
       const { topic } = button.dataset;
@@ -198,6 +182,11 @@ export function initWritingList() {
       state.sort = button.dataset.sort;
       update();
     });
+  });
+
+  titlesButton.addEventListener('click', () => {
+    state.titlesOnly = !state.titlesOnly;
+    update();
   });
 
   controls.hidden = false;

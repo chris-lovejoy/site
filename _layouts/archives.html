@@ -6,8 +6,6 @@ layout: page
 
 {% include lang.html %}
 
-{% assign df_strftime_m = site.data.locales[lang].df.archives.strftime | default: '/ %m' %}
-{% assign df_dayjs_m = site.data.locales[lang].df.archives.dayjs | default: '/ MM' %}
 {% assign topics = site.data.writing_topics %}
 {% assign book = site.data.book_chapters %}
 
@@ -33,23 +31,13 @@ layout: page
       <button type="button" data-sort="recent" aria-pressed="true">Recent</button>
       <button type="button" data-sort="popular" aria-pressed="false">Popular</button>
     </span>
+    <button type="button" id="writing-titles" aria-pressed="false">Titles only</button>
     <span id="writing-status" role="status"></span>
   </div>
 </div>
 
-<div id="archives" class="pl-xl-3">
+<ul id="writing-list">
   {% for post in site.posts %}
-    {% assign cur_year = post.date | date: '%Y' %}
-
-    {% if cur_year != last_year %}
-      {% unless forloop.first %}</ul>{% endunless %}
-
-      <time class="year lead d-block">{{ cur_year }}</time>
-      {{ '<ul class="list-unstyled">' }}
-
-      {% assign last_year = cur_year %}
-    {% endif %}
-
     {% assign key = post.url | remove_first: '/' %}
     {% assign rank = 999 %}
     {% for popular in site.data.writing_popular %}
@@ -58,16 +46,14 @@ layout: page
 
     {% capture slugs %}{% for topic in topics %}{% if post.categories contains topic.name %}{{ topic.slug }} {% endif %}{% endfor %}{% endcapture %}
 
-    <li data-year="{{ cur_year }}" data-topics="{{ slugs | strip }}" data-rank="{{ rank }}"{% if rank == 999 %} class="unranked"{% endif %}>
-      {% assign ts = post.date | date_to_xmlschema %}
-      <time class="date day" datetime="{{ ts }}" data-df="DD">{{ post.date | date: '%d' }}</time>
-      <time class="date month small text-muted ms-1" datetime="{{ ts }}" data-df="{{ df_dayjs_m }}">
-        {{ post.date | date: df_strftime_m }}
-      </time>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      {% if book.posts contains key %}<span class="book">{{ book.name }}</span>{% endif %}
+    <li data-topics="{{ slugs | strip }}" data-rank="{{ rank }}"{% if rank == 999 %} class="unranked"{% endif %}>
+      <time datetime="{{ post.date | date_to_xmlschema }}" data-df="MMM YYYY">{{ post.date | date: '%b %Y' }}</time>
+      <div>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        {% if rank <= 15 %}<span class="popular">Popular</span>{% endif %}
+        {% if book.posts contains key %}<span class="book">{{ book.name }}</span>{% endif %}
+        {% if post.description %}<p class="summary">{{ post.description }}</p>{% endif %}
+      </div>
     </li>
-
-    {% if forloop.last %}</ul>{% endif %}
   {% endfor %}
-</div>
+</ul>

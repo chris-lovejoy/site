@@ -98,109 +98,100 @@
     }
   }
 
+  #writing-titles {
+    margin-right: auto;
+  }
+
   #writing-status {
     color: var(--text-muted-color);
   }
 }
 
-#archives {
-  $title-start: 6.2rem;
+/* A plain list: date, title, then a line on why to read it */
+#writing-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 
-  /* long titles wrap, lined up under the title rather than the date */
-  ul li {
-    overflow: visible;
-    padding: 0.75rem 0 0.75rem $title-start;
-    line-height: 1.4;
-    text-indent: -$title-start;
-    white-space: normal;
+  li {
+    display: flex;
+    flex-direction: column;
+    padding: 0.7rem 0;
+    border-top: 1px solid var(--btn-border-color);
+    line-height: 1.45;
 
-    > * {
-      text-indent: 0;
-    }
-
-    a::before {
-      top: 0.4rem;
+    @include bp.md {
+      flex-direction: row;
     }
   }
 
+  li > div {
+    min-width: 0;
+  }
+
+  a {
+    margin-right: 0.35rem;
+    font-size: 1.05rem;
+  }
+
+  time {
+    color: var(--text-muted-color);
+
+    @include bp.md {
+      flex: 0 0 6rem;
+    }
+  }
+
+  .popular,
   .book {
     color: var(--text-muted-color);
     font-size: 0.85rem;
-    margin-left: 0.5rem;
-
-    @include bp.lt(bp.get(lg)) {
-      display: block;
-      line-height: 1.2;
-      margin: 0.2rem 0 0;
-    }
+    white-space: nowrap;
   }
 
+  .popular {
+    font-weight: 600;
+  }
+
+  .summary,
   .snippet {
+    margin: 0.2rem 0 0;
     color: var(--text-muted-color);
-    font-size: 0.92rem;
-    line-height: 1.5;
-    white-space: normal;
-    margin: 0.3rem 0 0;
-
-    mark {
-      padding: 0 0.1em;
-    }
   }
 
-  /* let the timeline run the full height of rows with a second line */
-  ul li {
-    position: relative;
-
-    &::before {
-      position: absolute;
-      float: none;
-      top: 0;
-      bottom: 0;
-      height: auto;
-    }
+  .snippet mark {
+    padding: 0 0.1em;
   }
 
-  ul li a::before {
-    left: calc(75px - $title-start);
+  /* a search shows the matching text in place of the summary */
+  &.titles-only .summary,
+  .summary:has(~ .snippet) {
+    display: none;
   }
 
-  /* Popular: one ranked list, so no dates or timeline */
+  /* Popular: numbered by rank, so no dates or labels */
   &.ranked {
-    ul {
-      counter-reset: rank;
-    }
+    counter-reset: rank;
 
-    ul li {
+    li {
+      flex-direction: row;
       counter-increment: rank;
-      padding-left: 2.2rem;
-      text-indent: -2.2rem;
 
       &::before {
         content: counter(rank);
-        position: static;
-        display: inline-block;
-        width: 2.2rem;
-        height: auto;
-        margin-right: -0.25em; /* the space before the title */
-        text-indent: 0;
-        background: none;
+        flex: 0 0 2.2rem;
         color: var(--text-muted-color);
-        font-size: 0.9rem;
         font-variant-numeric: tabular-nums;
-      }
-
-      .date,
-      a::before {
-        display: none;
       }
 
       &.unranked::before {
         content: '';
       }
+    }
 
-      a {
-        margin-left: 0;
-      }
+    time,
+    .popular {
+      display: none;
     }
   }
 }
