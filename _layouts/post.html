@@ -12,21 +12,17 @@ script_includes:
 
 {% include toc-status.html %}
 
-<article class="px-1" data-toc="{{ enable_toc }}">
+<article class="essay px-1" data-toc="{{ enable_toc }}">
   <header>
+    {% comment %} page.image is only used for link previews, not shown here {% endcomment %}
     <h1 data-toc-skip>{{ page.title }}</h1>
     {% if page.description %}
-      <p class="post-desc fw-light mb-4">{{ page.description }}</p>
+      <p class="post-desc">{{ page.description }}</p>
     {% endif %}
 
     <div class="post-meta text-muted">
-      <!-- published date -->
-      <span>
-        {{ site.data.locales[lang].post.posted }}
-        {% include datetime.html date=page.date tooltip=true lang=lang %}
-      </span>
+      <span>{% include datetime.html date=page.date tooltip=true lang=lang %}</span>
 
-      <!-- lastmod date -->
       {% if page.last_modified_at and page.last_modified_at != page.date %}
         <span>
           {{ site.data.locales[lang].post.updated }}
@@ -34,65 +30,32 @@ script_includes:
         </span>
       {% endif %}
 
-      {% if page.image %}
-        {% capture src %}src="{{ page.image.path | default: page.image }}"{% endcapture %}
-        {% capture class %}class="preview-img{% if page.image.no_bg %}{{ ' no-bg' }}{% endif %}"{% endcapture %}
-        {% capture alt %}alt="{{ page.image.alt | xml_escape | default: "Preview Image" }}"{% endcapture %}
+      {% include read-time.html content=content prompt=true lang=lang %}
 
-        {% if page.image.lqip %}
-          {%- capture lqip -%}lqip="{{ page.image.lqip }}"{%- endcapture -%}
+      {% for category in page.categories %}
+        {% assign topic = site.data.writing_topics | where: 'name', category | first %}
+        {% if topic %}
+          <span><a href="{{ '/writing/' | relative_url }}?topic={{ topic.slug }}">{{ topic.name | escape }}</a></span>
         {% endif %}
+      {% endfor %}
 
-        <div class="mt-3 mb-3">
-          <img {{ src }} {{ class }} {{ alt }} w="1200" h="630" {{ lqip }}>
-          {%- if page.image.alt -%}
-            <figcaption class="text-center pt-2 pb-2">{{ page.image.alt }}</figcaption>
-          {%- endif -%}
+      {% comment %} Only name the authors when there are others {% endcomment %}
+      {% assign authors = page.authors %}
+      {% if page.author %}{% assign authors = page.author | split: ',' %}{% endif %}
+      {% if authors %}
+        <div class="authors">
+          {{ site.data.locales[lang].post.written_by }}
+          {% for author in authors %}
+            {% assign person = site.data.authors[author] %}
+            {%- if person.url -%}
+              <a href="{{ person.url }}">{{ person.name }}</a>
+            {%- else -%}
+              {{ person.name }}
+            {%- endif -%}
+            {%- unless forloop.last -%}, {% endunless -%}
+          {% endfor %}
         </div>
       {% endif %}
-
-      <div class="d-flex justify-content-between">
-        <!-- author(s) -->
-        <span>
-          {% if page.author %}
-            {% assign authors = page.author %}
-          {% elsif page.authors %}
-            {% assign authors = page.authors %}
-          {% endif %}
-
-          {{ site.data.locales[lang].post.written_by }}
-
-          <em>
-            {% if authors %}
-              {% for author in authors %}
-                {% if site.data.authors[author].url -%}
-                  <a href="{{ site.data.authors[author].url }}">{{ site.data.authors[author].name }}</a>
-                {%- else -%}
-                  {{ site.data.authors[author].name }}
-                {%- endif %}
-                {% unless forloop.last %}{{ '</em>, <em>' }}{% endunless %}
-              {% endfor %}
-            {% else %}
-              <a href="{{ site.social.links[0] }}">{{ site.social.name }}</a>
-            {% endif %}
-          </em>
-        </span>
-
-        <div>
-          <!-- pageviews -->
-          {% if site.pageviews.provider and site.analytics[site.pageviews.provider].id %}
-            <span>
-              <em id="pageviews">
-                <i class="fas fa-spinner fa-spin small"></i>
-              </em>
-              {{ site.data.locales[lang].post.pageview_measure }}
-            </span>
-          {% endif %}
-
-          <!-- read time -->
-          {% include read-time.html content=content prompt=true lang=lang %}
-        </div>
-      </div>
     </div>
   </header>
 
