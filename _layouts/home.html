@@ -2,6 +2,18 @@
 layout: default
 ---
 
+{% include lang.html %}
+
+<!-- The pages, one tap away on phones; wider screens have the sidebar -->
+<nav id="home-nav" aria-label="Pages">
+  {% for tab in site.tabs %}
+    {% capture tab_name %}{{ tab.url | split: '/' }}{% endcapture %}
+    <a href="{{ tab.url | relative_url }}">
+      {{- site.data.locales[lang].tabs[tab_name] | default: tab.title -}}
+    </a>
+  {% endfor %}
+</nav>
+
 <h2>About Me</h2>
 <h4>
   Hi, I'm Chris Lovejoy 👋 I build AI products for complex, domain-specific verticals like healthcare and life sciences.
