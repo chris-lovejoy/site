@@ -28,17 +28,11 @@ panel:
   toc: Contenido
 
 copyright:
-  # Shown at the bottom of the post
-  license:
-    template: Esta entrada está licenciada bajo :LICENSE_NAME por el autor.
-    name: CC BY 4.0
-    link: https://creativecommons.org/licenses/by/4.0/
-
-  # Displayed in the footer
-  brief: Algunos derechos reservados.
+  # Displayed in the footer (see CONTENT-LICENSE.md)
+  brief: Todos los derechos reservados.
   verbose: >-
-    Salvo que se indique explícitamente, las entradas de este blog están licenciadas
-    bajo la Creative Commons Attribution 4.0 International (CC BY 4.0) License por el autor.
+    Los textos, presentaciones e imágenes de este sitio no pueden republicarse sin permiso.
+    Los enlaces y las citas breves con atribución son bienvenidos.
 
 meta: Hecho con :PLATFORM usando el tema :THEME
 
