@@ -50,6 +50,6 @@
         Notebook: https://github.com/chris-lovejoy/MLmedics/blob/master/Predicting_No_Shows.ipynb
     - title: "Coding for Medicine"
       year: 2020
-      summary: "Coding exercises based on medical problems, from building a medical calculator to diagnosing chest X-rays. Includes exercises by other contributors."
+      summary: "Coding exercises based on medical problems, from building a medical calculator to diagnosing chest X-rays."
       links:
         Exercises: https://github.com/chris-lovejoy/CodingForMedicine
