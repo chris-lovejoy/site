@@ -16,17 +16,11 @@ I’m currently looking for a new data science role, but have found it frustrati
 
 But then I remembered; I’m a data scientist. There must be an easier way to automate this process. So I decided to create a pipeline, which involved the following steps, and to automate part of the process using Python:
 
-### 1. Extract all new job postings at a regular interval
+1. **Extract all new job postings at a regular interval.** I decided to write some Python code to web-scrape jobs from the websites I was checking the most. This is what I’ll outline in this post.
 
-I decided to write some Python code to web-scrape jobs from the websites I was checking the most. This is what I’ll outline in this post.
+2. **Check the new job postings against my skills and interests.** I could have tried to automate this, but I didn’t want to risk disregarding a job that may be of interest because of the criteria that I put into the code. I decided to manually review the postings that my web-scraping returned.
 
-### 2. Check the new job postings against my skills and interests
-
-I could have tried to automate this, but I didn’t want to risk disregarding a job that may be of interest because of the criteria that I put into the code. I decided to manually review the postings that my web-scraping returned.
-
-### 3. Spend one session a week applying for the new jobs that made the cut.
-
-I have heard about people [automating this stage.](https://www.fastcompany.com/3069166/i-built-a-bot-to-apply-to-thousands-of-jobs-at-once-heres-what-i-learned) However, I believe chances will be better if you take the time and effort to make tailored applications, and somewhat disagree with this approach on principle.
+3. **Spend one session a week applying for the new jobs that made the cut.** I have heard about people [automating this stage.](https://www.fastcompany.com/3069166/i-built-a-bot-to-apply-to-thousands-of-jobs-at-once-heres-what-i-learned) However, I believe chances will be better if you take the time and effort to make tailored applications, and somewhat disagree with this approach on principle.
 
 ***NOTE: all code discussed in this post is available [here](https://github.com/chris-lovejoy/job-scraper). I’ve also shared my favourite resources for learning everything mentioned in this post at the bottom.***
 
@@ -38,11 +32,11 @@ I decided to use **BeautifulSoup** and, if needed, **Selenium** so my import sta
 
 ---
 
-# Job scraping from Indeed.co.uk — using BeautifulSoup
+## Scraping Indeed with BeautifulSoup
 
 One of the main sites I was checking for data science jobs was [Indeed.co.uk](https://www.indeed.co.uk/).
 
-## (1) Extracting the initial HTML data
+### 1. Extracting the initial HTML data
 
 I was pleased to see that they had a standardised format for URL, which would make the web scraping easier. **The URL was _‘indeed.co.uk/jobs?’_ followed by _‘q=job title’_ & _‘l=location’_** _—_ as below:
 
@@ -64,7 +58,7 @@ Finally, I wanted to find the the appropriate ```<div>``` that contained all of 
 |:--:| 
 | *Screenshot: Indeed.co.uk website* |
 
-## (2) Extracting job details
+### 2. Extracting job details
 
 Now that I had the ‘soup’ of HTML containing all the job listings, the next step was to extract the information I wanted, which were:
 -   The job titles
@@ -77,7 +71,7 @@ For each of these, I again used Inspect to identify the appropriate section, and
 {% gist e6f0f49efccb2eb31ffb69fa4ef21abc %}
 
 
-## (3) Iterating over each job listing
+### 3. Iterating over each job listing
 
 Using ‘Inspect’ I saw that each job card was contained within a div with the class ‘jobsearch-SerpJobCard’, so I used BeautifulSoup’s **.find_all** function as follows:
 
@@ -101,13 +95,13 @@ Using ‘cols’ enabled me to specify the titles for each key for the jobs_list
 
 Using these data structures made compiling the final jobs_list dictionary much easier.
 
-## (4) Storing and saving jobs
+### 4. Storing and saving jobs
 
 I converted the ‘jobs_list’ dictionary into a DataFrame and then exported it to the filename and filetype that the user selects with the following function:
 
 {% gist f3a858bf094878693e807870d9a000ff %}
 
-## (5) Integrating into a single function call
+### 5. Integrating into a single function call
 
 Finally, I wanted users to be do all of the above with a single function call. I did so as follows:
 
@@ -119,7 +113,7 @@ Satisfyingly, this produced a final result which could be called pretty easily, 
 
 ---
 
-# Job scraping from CWjobs.co.uk — using Selenium
+## Scraping CWjobs with Selenium
 
 The next step was to generalise my script to also take in job listings from other websites. Another site I’ve been searching a lot was CWjobs. However, adding this proved more of a challenge.
 
@@ -127,7 +121,7 @@ When I inspected the URL, I noticed that there wasn’t a consistent pattern wit
 
 Therefore, I decided I would use a Selenium Webdriver to interact with the website — to enter the job title and location specified, and to retrieve the search results.
 
-## (1) Downloading and initiating the driver
+### 1. Downloading and initiating the driver
 
 I use Google Chrome, so I downloaded the appropriate web driver from [here](https://sites.google.com/a/chromium.org/chromedriver/downloads) and added it to my working directory. I then created a function to initiate the driver as follows:
 
@@ -135,11 +129,11 @@ I use Google Chrome, so I downloaded the appropriate web driver from [here](htt
 
 (if using an alternative browser, you would need to download the relevant driver, and ensure it has the name and location as specified above)
 
-## (2) Using the driver to extract the job information HTML ‘soup’
+### 2. Using the driver to extract the job information HTML ‘soup’
 
 {% gist 66dd334a644a35ea4d1712955e7af463 %}
 
-## (3) Extracting the job information
+### 3. Extracting the job information
 
 The next step was the same as **Steps 2 and 3** from the Indeed job scraping above, only tailored to CWjobs’ [DOM](https://en.wikipedia.org/wiki/Document_Object_Model) structure, so I won’t go over it again here.
 
@@ -149,7 +143,7 @@ Once I finished the code, it was pretty cool seeing my web browser being control
 
 ---
 
-# Wrapping up
+## Wrapping up
 
 I was pretty happy with my functioning code, and decided to stop there (I did actually have to _apply for the jobs_ after all).
 
@@ -167,7 +161,7 @@ I hope this was helpful/interesting!
 
 ---
 
-# **Best resources I found while working on this project**
+## Best resources
 
 [https://realpython.com/beautiful-soup-web-scraper-python/](https://realpython.com/beautiful-soup-web-scraper-python/) — **a great overview / refresher on web scraping with Beautiful Soup**
 
@@ -181,7 +175,7 @@ I hope this was helpful/interesting!
 
 ---
 
-# A video I made about this
+## A video I made about this
 
 {% include embed/youtube.html id="nK9LzpjeGKc" %}
 
