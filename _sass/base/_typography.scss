@@ -166,7 +166,7 @@ main {
 
   .categories,
   #tags,
-  #archives {
+  #writing-list {
     a:not(:hover) {
       @extend %no-bottom-border;
     }
