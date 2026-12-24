@@ -19,6 +19,26 @@ Here's a talk I gave for the [AI Engineer World Fair](https://www.ai.engineer/) 
 {% include embed/youtube.html id="MRM7oA3JsFs" %}
 
 ### Summary
+
+Today's models reason well. What they lack is the context of a particular industry, and of a particular customer's workflow. This is the last mile problem.
+
+For example, at Anterior we used AI to help review whether treatments were medically necessary. One question might be: "Is there documentation of unsuccessful conservative therapy for at least six weeks?" It looks simple, but what counts as conservative for this patient? Is a partial improvement "unsuccessful"? If the notes say physiotherapy started eight weeks ago and never mention it again, is that enough?
+
+More powerful models and more sophisticated pipelines don't solve this on their own. My bet is that, in vertical AI, the system you build for incorporating domain insights matters more. It has two halves.
+
+**Measuring performance**
+- Choose the one or two metrics your users care about most. For us, that was false approvals.
+- Have domain experts map out the ways your AI fails. Ours fell into three groups: medical record extraction, clinical reasoning and rules interpretation.
+- Have experts record both when they review outputs. You can then see which failures drive the metric you care about, and fix those first.
+
+**Improving performance**
+- Turn each failure mode into a test set of real production cases, which engineers can iterate against.
+- Let domain experts suggest improvements directly, such as a missing piece of medical knowledge. If your evals show it helps, it can go live the same day.
+
+A product manager with domain expertise sits in the middle, deciding what to fix next and what goes live.
+
+Our baseline for approving care requests was about 95% (F1 score). Using this system with a specific customer, we got above 99% within eight weeks.
+
 {% include embed/tweet.html user="ChrisLovejoy_" id="1950537356345303070" %}
 
 ### Slides
