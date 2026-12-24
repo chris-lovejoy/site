@@ -73,6 +73,7 @@
     &:hover::after,
     &:focus-visible::after {
       background: var(--link-color);
+      color: var(--main-bg);
     }
   }
 

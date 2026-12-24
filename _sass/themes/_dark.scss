@@ -120,6 +120,11 @@
     display: none;
   }
 
+  /* Keep dark lines visible in images that have a transparent background */
+  .content img {
+    background-color: white;
+  }
+
   /* Categories */
   .categories.card,
   .list-group-item {

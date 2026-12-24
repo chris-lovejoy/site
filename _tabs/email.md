@@ -30,9 +30,9 @@ I'll never share your email with anyone and you can unsubscribe at any time.
     margin: 2.5rem auto;
     padding: 2rem;
     border-radius: 12px;
-    background-color: #f8f9fa;
+    background-color: var(--sidebar-bg);
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
-    border: 1px solid #e9ecef;
+    border: 1px solid var(--btn-border-color);
   "
 >
   <label 
@@ -42,7 +42,7 @@ I'll never share your email with anyone and you can unsubscribe at any time.
       margin-bottom: 1rem;
       font-weight: 600;
       font-size: 1.1rem;
-      color: #212529;
+      color: var(--heading-color);
     "
   >
     Enter your email to receive updates
@@ -57,15 +57,15 @@ I'll never share your email with anyone and you can unsubscribe at any time.
       width: 100%;
       padding: 0.75rem 1rem;
       margin-bottom: 1.25rem;
-      border: 1px solid #dee2e6;
+      border: 1px solid var(--btn-border-color);
       border-radius: 6px;
       font-size: 1rem;
-      background-color: white;
-      color: #495057;
+      background-color: var(--main-bg);
+      color: var(--text-color);
       transition: all 0.2s ease;
     "
     onFocus="this.style.borderColor='#0d6efd'; this.style.boxShadow='0 0 0 3px rgba(13, 110, 253, 0.25)'"
-    onBlur="this.style.borderColor='#dee2e6'; this.style.boxShadow='none'"
+    onBlur="this.style.borderColor='var(--btn-border-color)'; this.style.boxShadow='none'"
   />
   
   <input type="hidden" name="tag" value="From-Signup-Page" />
