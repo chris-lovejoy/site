@@ -38,14 +38,14 @@ There are several types of data that were previously challenging to analyse, but
 
 **‘Omics’** data refers to genomics, transcriptomics, proteomics and metabolomics. These are best understand with the following diagram:
 
-![](/assets/images/article-images/omics.png)
+![Diagram of the omics: DNA (genomics), mRNA (transcriptomics), proteins (proteomics), and metabolites, lipids and carbohydrates (metabolomics, lipidomics and glycomics)](/assets/images/article-images/omics.png)
 
 
 In summary, genomic information in DNA is used to create proteins, via mRNA messengers, and these proteins are built into molecules.
 
 The interactions between these are extremely complicated, with many different molecules, which exist in many different states, interacting many different other molecules (in different ways depending on their different states). Below is a diagram of a random cell signalling pathway to help demonstrate this:
 
-![](/assets/images/article-images/pathways-2.png)
+![Diagram of cell signalling pathways, with many interacting proteins and the drugs that block them](/assets/images/article-images/pathways-2.png)
 
 By being able to analyse large volumes of complex data, machine learning can enable us to extract meaningful information from the variations between different levels in people’s ‘omics’ data, to provide insights that are relevant to health and disease.
 

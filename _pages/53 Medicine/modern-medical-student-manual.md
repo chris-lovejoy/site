@@ -16,7 +16,7 @@ Below is the official description but I think the [introduction](/intro) gives a
 
 The eBook can be downloaded for free [here](https://chrislovejoy.gumroad.com/l/medstudentmanual), while a paperback copy can be bought from [Amazon](https://amzn.to/2HFGoQY) or [Waterstones](https://www.waterstones.com/book/the-ultimate-guide-to-being-a-medical-student/chris-lovejoy//9781912557417).
 
-![3D-book-cover](/assets/images/article-images/3D-MMSM-book-cover.png)
+![Cover of The Modern Medical Student Manual by Chris Lovejoy](/assets/images/article-images/3D-MMSM-book-cover.png)
 
 
 ### Contents

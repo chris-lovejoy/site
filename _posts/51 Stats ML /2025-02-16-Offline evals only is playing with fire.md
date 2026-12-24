@@ -39,7 +39,7 @@ Another option is **human reviews of outputs**. You can build your own team and 
 
 A third option is **automated online evals**, which assess performance real-time. A popular method for this is the "LLM-as-judge": you can pass your LLM outputs into *another* LLM which generates a score based on a defined scoring system. The scoring system could be anything: from confidence in the correctness of a decision to 'traits' of the LLM output such as conciseness, tone and helpfulness. 
 
-![](/assets/images/article-images/llm-as-judge-pipeline.png)
+![Diagram: inputs go through the LLM pipeline to give an output, which an LLM judge scores using a scoring system](/assets/images/article-images/llm-as-judge-pipeline.png)
 
 Using an LLM to assess your LLM output naturally begs the question: how do you [validate your LLM validator](https://arxiv.org/abs/2404.12272)? At [Anterior](https://anterior.com/) we built a sophisticated human-in-the-loop system to do so, which I describe in detail [[Mission-Critical Evals at Scale: Learnings from 100,000 medical decisions|here]].
 

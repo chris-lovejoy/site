@@ -82,7 +82,7 @@ It's now clear that prompting techniques should be the first point-of-call for i
 
 **What We Did:** I proposed building a scalable library of clinical knowledge which is dynamically injected at inference time based on the context the model is operating within.
 
-|          ![](/assets/images/article-images/domain_knowledge_injection.png)           |
+|          ![Diagram of domain experts using tooling to suggest pipeline changes and add domain knowledge. Domain evals decide what goes live, and pipelines retrieve the relevant knowledge in real time](/assets/images/article-images/domain_knowledge_injection.png)           |
 | :----------------------------------------------------------------------------------: |
 | _Source: [Lessons from building verticalized agents](/lessons-verticalized-agents)._ |
 

@@ -71,7 +71,7 @@ Other ways that you can increase that rate at which you learn include:
 -   Ask other people for feedback. Be accepting of this feedback! If someone is giving you criticism or something you don’t agree with, don’t step in and defend yourself — keep silent for as long as you can and then reflect on what they have told you. Aim to view yourself as objectively as possible.
 -   Always be open to new tips and advice on how to learn. The best approach is to cherry-pick from the inexhaustible information that is out there — try things you hear about and if they work, use them and if they don’t, discard them.
 
-![6-steps-learn-faster](/assets/images/learn-faster-cycle.png){:class="img-responsive"}
+![Six-step cycle: decide what to learn, create optimal conditions, prepare for info intake, learn and memorise, test yourself, reflect and improve](/assets/images/learn-faster-cycle.png){:class="img-responsive"}
 
 Congratulations on making it to the end of this article. However, having read this article will mean nothing if you don’t apply it. Print this off and put it on your wall, by your desk, or somewhere else where you will see it often. Save it on your phone. Repeat these six steps over and over until it becomes second nature — in the words of the wise Uncle Drew:
 

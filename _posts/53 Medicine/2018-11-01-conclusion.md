@@ -16,7 +16,7 @@ I hope that [Chapter 1](/chapter-1) helps you to find that ever-elusive work-lif
 
 Throughout the book, I set four ‘Medical Student Challenges’. Here they are again. Feel free to print the table below, and tick them off once completed.
 
-![](/assets/images/article-images/med-stud-challenges.png)
+![Checklist of the four challenges: self-educate in a topic that interests you, do a research project based on your own idea, get ten hours of teaching experience, and enter an essay prize](/assets/images/article-images/med-stud-challenges.png)
 
 
 ## Epilogue

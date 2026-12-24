@@ -21,7 +21,7 @@ After writing text in a language you're learning, it provides (with the help of 
 - the complexity of the text (using the CEFR framework)
 - an error-proof version of your writing
 
-![check-my-writing-tool](/assets/images/article-images/check-my-writing.webp)
+![Check My Writing giving feedback on a Spanish text, with a summary and a list of errors](/assets/images/article-images/check-my-writing.webp)
 
 The main motivation is that I'm learning Spanish and find writing short essays to be the best way for me to progress.
 
@@ -33,7 +33,7 @@ But stepping back: **what does it take to learn a language, and how could AI mod
 ## The four aspects of language learning
 There are four types of language learning, which vary in two axes: consumption vs creation and time pressure vs no time pressure
 
-![](/assets/images/article-images/language-learning-square.png)
+![Two-by-two grid of language skills. Without time pressure: reading (consumption) and writing (creation). With time pressure: listening (consumption) and speaking (creation)](/assets/images/article-images/language-learning-square.png)
 
 Creating is harder than consuming, and time pressure is harder than no time pressure. So I consider the tasks to increase in difficulty: reading (easiest), listening, writing, speaking (hardest).
 
