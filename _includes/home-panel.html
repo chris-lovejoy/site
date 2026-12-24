@@ -1,0 +1,49 @@
+<!-- Beside the homepage on wide screens, below it on narrower ones -->
+<div id="home-panel">
+  <section>
+    <h2>Start here</h2>
+    <ul>
+      <li>
+        If you’re building AI products that need to last
+        <a href="/sour-lesson">The Sour Lesson</a>
+      </li>
+      <li>
+        If you’re rethinking your career
+        <a href="/paths-out-of-medicine">My winding path from doctor to AI startups</a>
+      </li>
+      <li>
+        If you’re training in medicine
+        <a href="/book">The Modern Medical Student Manual</a>
+      </li>
+    </ul>
+  </section>
+
+  {% comment %} The first entry in _data/talks.yml, which also feeds the Speaking page {% endcomment %}
+  {% assign talk = site.data.talks | first %}
+  {% if talk %}
+    <section>
+      <h2>Latest talk</h2>
+      <a href="{{ '/speaking' | relative_url }}">
+        <img src="{{ talk.image | relative_url }}" alt="" width="640" height="360" loading="lazy">
+        {{ talk.title }}
+      </a>
+      <p>{{ talk.event }}, {{ talk.date }}</p>
+    </section>
+  {% endif %}
+
+  <section>
+    <form
+      action="https://buttondown.com/api/emails/embed-subscribe/chris-lovejoy"
+      method="post"
+      target="popupwindow"
+      onsubmit="window.open('https://buttondown.com/chris-lovejoy', 'popupwindow')"
+    >
+      <label for="home-email">Get new essays by email</label>
+      <div>
+        <input type="email" name="email" id="home-email" placeholder="you@example.com" required>
+        <input type="hidden" name="tag" value="From-Homepage">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+  </section>
+</div>
