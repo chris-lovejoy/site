@@ -1,9 +1,10 @@
+@use '../abstracts/variables' as v;
 @use '../abstracts/breakpoints' as bp;
 @use '../abstracts/mixins' as mx;
 @use '../abstracts/placeholders';
 
 .access {
-  top: 2rem;
+  top: calc(v.$topbar-height + 1rem);
   transition: top 0.2s ease-in-out;
   margin-top: 3rem;
 
