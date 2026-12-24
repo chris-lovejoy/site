@@ -12,14 +12,14 @@ tags:
 ---
 
 
-#### **TL;DR**
+## **TL;DR**
 
 I’m committing to _not_ writing weekly emails or making YouTube videos until atleast mid-2021. I’m also strictly reducing content consumption. Basically, I’m [switching from output to input](/moments). I’m going to be focussed on a few specific areas.
 
 (I’ll still be checking my emails, so feel free to stay in touch.)
 
 
-#### The plans I made
+## The plans I made
 
 This year, I decided to make sharing and learning in public a priority. I’m in a transition period (as a doctor diving into machine learning and data science) and decided to share my thoughts, reflections and experiences.
 
@@ -37,7 +37,7 @@ A month in I added another condition: to avoid superficiality by writing on lar
 Alongside this, I committed to making one YouTube video a week. I played around with various different ‘types’ of video, including vlogs, educational videos and reflections.
 
 
-#### How it went
+## How it went
 
 I wrote several email series:
 
@@ -61,7 +61,7 @@ With the consistency, I saw a slow-and-steady growth rate that gradually increas
 
 But far cooler than the numbers, in my opinion, are all the side perks from sharing in public; meeting cool people, job opportunities, interesting conversations, etc.
 
-#### Benefits of learning in public
+## Benefits of learning in public
 
 **Creating content can be great for:**
 
@@ -74,7 +74,7 @@ But far cooler than the numbers, in my opinion, are all the side perks from shar
 
 I feel that investing a lot of time into content creation this year has given me a good insight into how I could double-down on building a large audience, and I’m confident that if I put my mind to it that it’s something I could do.
 
-#### Why not focus on creating content?
+## Why not focus on creating content?
 
 **But there are also strong arguments against devoting significant time to content creation.**
 
@@ -86,7 +86,7 @@ I would rather take the approach of focussing on building something that I feel 
 
 This will almost certainly mean that my audience will grow more slowly than it could otherwise. But personally, I’m happy with that.
 
-#### What next for this newsletter?
+## What next for this newsletter?
 
 If my top priority was to keep growing this newsletter, then I believe the best approach would be:
 
@@ -109,7 +109,7 @@ However, **that’s not my priority**, so this is what I’m doing to do instea
 
 Maybe you’ll forget about me (maybe you already have 😉). But I’m pretty confident that the average amount of value each email contains will be higher. (Which is a good thing, right?)
 
-#### Plans for 2021
+## Plans for 2021
 
 At least until mid 2021, my plan is as follows:
 

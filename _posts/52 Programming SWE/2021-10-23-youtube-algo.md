@@ -11,11 +11,11 @@ image: assets/images/article-covers/youtube.jpeg
 type: article
 status: complete
 ---
-### _Using the YouTube API and Amazon’s AWS Lambda_
+_Using the YouTube API and Amazon’s AWS Lambda_
 
 ---
 
-# **🚀 Escaping the YouTube algorithm**
+## **🚀 Escaping the YouTube algorithm**
 
 I love watching YouTube videos that improve my life in some tangible way. Unfortunately, the YouTube algorithm doesn’t agree. It likes to feed me clickbait and other garbage.
 
@@ -30,7 +30,7 @@ Here’s how it went.
 {: .prompt-info }
 
 
-# 🗺️ **The best laid plans**
+## 🗺️ **The best laid plans**
 
 I started by visualising what I wanted the tool to do. I wanted something that would **(i) rank videos** based on likely relevance for me and **(ii) automatically send me suggested videos**, which I could select from.
 
@@ -45,7 +45,7 @@ That’s not exactly how it ended up, though.
 ***(If you want to skip the story and see the final code, click [here](https://github.com/chris-lovejoy/YouTube-video-finder).)***
 
 
-# **⛵️ Navigating the YouTube API**
+## **⛵️ Navigating the YouTube API**
 
 I wanted to find metrics that I could use to rank videos in terms of their likely interest to me.
 
@@ -63,7 +63,7 @@ This would return a JSON object, which I could parse to find the appropriate inf
 
 {% gist 441d471226e119dde7b14d69f484258d %}
 
-# **🧮 Finding valuable videos: defining the formula**
+## **🧮 Finding valuable videos: defining the formula**
 
 Now that I could query the appropriate information, I needed to use the values obtained to rank videos in terms of their interest to me.
 
@@ -112,7 +112,7 @@ I tested my code further, and found I was quite consistently identifying great v
 
 ![](/assets/images/article-images/value-function.png)
 
-# **🔬 Testing my new tool**
+## **🔬 Testing my new tool**
 
 First, I tested using the query term ‘medical school’. I got the following results:
 
@@ -144,7 +144,7 @@ Finding these interesting videos with fresh perspectives is much easier using th
 
 Over the last few months, I’ve tried with multiple different search terms based on my interests, such as ‘artificial intelligence’, ‘medical AI’ and ‘Python programming’. Pretty much without fail, there’s been at least one interesting video in the top five that the Video Finder suggests.**
 
-# **🖋 Setting up the workflow**
+## **🖋 Setting up the workflow**
 
 I tidied up all my code and uploaded it to [GitHub](https://github.com/chris-lovejoy/YouTube-video-finder).
 
@@ -169,7 +169,7 @@ After putting around 10–15 hours into scouring StackOverFlow, uploading and re
 **So instead, I settled for a plan B**: I manually run the script on my local computer once a week (after an automatic email prompt). To be honest, it’s not the end of the world.
 
 
-# **🔖 Closing thoughts**
+## **🔖 Closing thoughts**
 
 **All-in-all this was a really fun project**. I learnt how to use the YouTube API, gained familiarity with AWS Lambda and created a tool that I can use going forward.
 
@@ -182,7 +182,7 @@ If you’re interested in joining my journey, you can follow on my **[mailing li
 ---
 
 
-# **_👣 Potential next steps_**
+## **_👣 Potential next steps_**
 
 On the whole, the project is still pretty rough and there’s a lot more I could do.
 
@@ -193,21 +193,21 @@ On the whole, the project is still pretty rough and there’s a lot more I could
 
 ---
 
-# **🔗 Other useful links**
+## **🔗 Other useful links**
 
-## Similar projects:
+### Similar projects:
 
 -   [Automating my job search with Python](https://towardsdatascience.com/automating-my-job-search-with-python-ee2b465c6a8f)
 -   [Creating digital art using AI](/art)
 
-## YouTube API:
+### YouTube API:
 
 -   [Official documentation](https://developers.google.com/youtube/v3/docs/search/list)
 -   [Sample API code](https://github.com/youtube/api-samples/blob/master/python/search.py)
 -   [Series on using the YouTube API (Indian Pythonista)](https://www.youtube.com/watch?v=-QMg39gK624&list=PLyb_C2HpOQSBJRh38CTPvsouV4SBpyt_H&ab_channel=IndianPythonista)
 -   [Alternative series on using the YouTube API (Corey Schafer)](https://www.youtube.com/watch?v=th5_9woFJmk&ab_channel=CoreySchafer)
 
-## AWS Lambda:
+### AWS Lambda:
 
 -   [Using Serverless (blog)](https://www.serverless.com/blog/serverless-python-packaging)
 

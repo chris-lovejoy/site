@@ -20,13 +20,13 @@ This week, I’m happy to say, I graduated from my MBA class and now understand 
 
 Now an MBA is probably a long-winded way to go, and not for everybody. So I just wanted to share some useful ways to improve financial literacy (MBA or no MBA):
 
-#### 1. Watch this video:
+## 1. Watch this video:
 
 https://www.youtube.com/watch?v=PHe0bXAIuk0
 
 There’s not much else to say - the video speaks for itself. I challenge you to find 30-minutes that is more informative.
 
-#### 2. Subscribe to some newsletters
+## 2. Subscribe to some newsletters
 
 There are multiple email newsletters that provide digestible business news and insights. Subscribing can be a good way to build up understanding over time, in 5 minute chunks.
 
@@ -39,7 +39,7 @@ I’ve used:
 - **[Finimize](https://www.finimize.com/?utm_source=chris-lovejoy&utm_medium=email) (**great, but now charging for a subscription)
     
 
-#### 3. Browse financial websites
+## 3. Browse financial websites
 
 For general awareness, I’d recommend:
 
@@ -55,7 +55,7 @@ For personal finance, I’m a big fan of:
 - [Mr Money Moustache](https://www.mrmoneymustache.com/?utm_source=chris-lovejoy&utm_medium=email) - a great blog covering all things personal finance, advocating for saving and spending wisely to achieve financial freedom
     
 
-#### 4. If you want to do an MBA, but don’t want to spend thousands
+## 4. If you want to do an MBA, but don’t want to spend thousands
 
 I obtained my MBA from the _[Quantic School of Business and Technology](https://quantic.edu/?utm_source=chris-lovejoy&utm_medium=email)_. Chances are, you probably haven’t heard of it.
 
