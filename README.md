@@ -10,25 +10,10 @@
 
 This theme is a derivative work based on the [Chirpy Jekyll theme](https://github.com/cotes2020/jekyll-theme-chirpy) at commit [d47f39](https://github.com/cotes2020/jekyll-theme-chirpy/commit/d4f7f39ece2d8feaca963b8bfba331268b28811e).
 
-Copyright (c) 2024 Chris Lovejoy
+## Licence
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+- **Code:** [MIT](LICENSE). You're welcome to reuse it.
+- **Content** (posts, pages, notes, slides, images and PDFs): © Chris Lovejoy, all rights reserved. It is not covered by the MIT licence. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
 
 <!-- 
 [ci]: https://github.com/cotes2020/jekyll-theme-chirpy/actions/workflows/ci.yml?query=event%3Apush+branch%3Amaster

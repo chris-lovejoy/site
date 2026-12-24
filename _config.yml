@@ -244,6 +244,7 @@ exclude:
   - tools
   - README.md
   - LICENSE
+  - CONTENT-LICENSE.md
   - purgecss.js
   - "*.config.js"
   - "package*.json"
