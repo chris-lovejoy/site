@@ -21,7 +21,7 @@
   }
 
   &:hover::before {
-    background: var(--sidebar-bg);
+    background: var(--box-hover-bg);
     box-shadow: var(--card-shadow);
   }
 }
@@ -90,7 +90,7 @@
     color: var(--text-color);
 
     &:hover {
-      background: var(--sidebar-bg);
+      background: var(--box-hover-bg);
     }
   }
 
