@@ -1,0 +1,49 @@
+@use '../abstracts/variables' as v;
+@use '../abstracts/breakpoints' as bp;
+
+.content .projects {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0 2.5rem;
+  padding: 0;
+  list-style: none;
+
+  @include bp.md {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  li {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 1.15rem 1.35rem;
+    border-radius: v.$radius-lg;
+    background: var(--card-bg);
+    box-shadow: var(--card-shadow);
+  }
+
+  h3 {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0 0 0.4rem;
+    font-size: 1.2rem;
+
+    span {
+      color: var(--text-muted-color);
+      font-size: 0.9rem;
+    }
+  }
+
+  p {
+    flex: 1;
+    margin: 0 0 0.5rem;
+    line-height: 1.5;
+  }
+
+  div {
+    display: flex;
+    gap: 1.25rem;
+  }
+}
