@@ -57,6 +57,15 @@
       display: none;
     }
 
+    /* line up with the text above, which has these margins */
+    padding-right: 0.75rem !important;
+    padding-left: 0.75rem !important;
+
+    @include bp.md {
+      padding-right: 1.5rem !important;
+      padding-left: 1.5rem !important;
+    }
+
     .access:empty {
       display: none;
     }
@@ -73,7 +82,6 @@
     margin-top: 3rem;
 
     @include bp.md {
-      padding: 0 1rem;
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
