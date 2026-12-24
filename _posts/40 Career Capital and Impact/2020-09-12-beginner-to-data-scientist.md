@@ -138,7 +138,7 @@ After we implemented this system, we were able to improve the percentage receivi
 
 ![](/assets/images/article-images/excel.png)
 
-### Main takeaway(s):
+#### Main takeaway(s):
 
 -   **You don't always have to write complex code to make a difference.** I didn't write a line of code, but this was the most impactful data science-type thing I'd done at that point. What problem in your work-place could you solve with what you currently know (or could learn)?
 
@@ -243,7 +243,7 @@ I decided to make some coding exercises specifically applied to healthcare, to e
 
 {% include embed/youtube.html id="ve9Mz58p4VA" %}
 
-### Main learnings and reflections:
+#### Main learnings and reflections:
 
 -   **Teaching is an amazing way to consolidate learning.** Doing this was a helpful prompt to re-visit core principles and really reinforce the basics.
 
@@ -325,7 +325,7 @@ I felt the YouTube algorithm was hit-and-miss (at best), so I coded an alternati
 
 The [blog write-up](https://towardsdatascience.com/i-created-my-own-youtube-algorithm-to-stop-me-wasting-time-afd170f4ca3a) ended up ranking first on Medium, which was pretty cool. I had several people reach out, and build on top of the code also.
 
-### Main learnings and reflections:
+#### Main learnings and reflections:
 
 -   **Think about ‘tech’ that you don’t think works well. How could you improve it?**
 
