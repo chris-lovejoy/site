@@ -6,7 +6,7 @@ public_date: 2019-03-31 00:00:00
 categories: [Life & learning]
 tags:
   - Productivity
-image: assets/images/article-covers/bridge.jpeg
+image: /assets/images/posts/forms/cover.jpeg
 type: article
 status: complete
 ---

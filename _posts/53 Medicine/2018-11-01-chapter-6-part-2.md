@@ -6,7 +6,7 @@ public_date: 2018-11-01 10:04:00
 categories: [Medicine]
 tags:
   - Medicine
-image: assets/images/article-covers/laptops-working.jpeg
+image: /assets/images/posts/chapter-6-part-2/cover.jpeg
 type: article
 status: complete
 ---

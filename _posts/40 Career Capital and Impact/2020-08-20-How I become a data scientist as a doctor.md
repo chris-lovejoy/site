@@ -6,7 +6,7 @@ public_date: 2020-08-20 00:00:00
 categories: [Startups & careers, Machine learning & coding]
 tags:
   - Careers
-image: assets/images/article-covers/energy.jpeg
+image: /assets/images/posts/transition/cover.jpeg
 type: article
 status: complete
 ---

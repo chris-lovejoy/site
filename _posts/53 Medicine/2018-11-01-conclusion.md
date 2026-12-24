@@ -6,7 +6,7 @@ public_date: 2018-11-01 17:08:00
 categories: [Medicine]
 tags:
   - Medicine
-image: assets/images/article-covers/tunnel.jpeg
+image: /assets/images/posts/conclusion/cover.jpeg
 type: article
 status: complete
 ---
@@ -16,7 +16,7 @@ I hope that [Chapter 1](/chapter-1) helps you to find that ever-elusive work-lif
 
 Throughout the book, I set four ‘Medical Student Challenges’. Here they are again. Feel free to print the table below, and tick them off once completed.
 
-![Checklist of the four challenges: self-educate in a topic that interests you, do a research project based on your own idea, get ten hours of teaching experience, and enter an essay prize](/assets/images/article-images/med-stud-challenges.png)
+![Checklist of the four challenges: self-educate in a topic that interests you, do a research project based on your own idea, get ten hours of teaching experience, and enter an essay prize](/assets/images/posts/conclusion/med-stud-challenges.png)
 
 
 ## Epilogue

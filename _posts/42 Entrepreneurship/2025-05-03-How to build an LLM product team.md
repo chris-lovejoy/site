@@ -37,7 +37,7 @@ Things that matter for building LLM products are:
 - design: to create the delightful user experience
 - meta traits: being a fast learner, used to high pace of change, be 1st principles thinker, have a sense of urgency
 
-![Meme: What do you want from your first hire? Product sense? Data intuition? SWE skills? Domain expertise? Yes.](/assets/images/article-images/yes-everything-meme.png)
+![Meme: What do you want from your first hire? Product sense? Data intuition? SWE skills? Domain expertise? Yes.](/assets/images/posts/llm-product-team/yes-everything-meme.png)
 
 Nobody exists who has all these skills but you should find people who have multiple (as the company grows, you can relax this requirement and hire more specialists.). It doesn't have to be formal experience per se; they may just have great intuition, or have built some level of competency by hacking on their own thing. Also, as cross-functional collaboration is key, everybody should be expected to upskill in areas they don't have prior experience in.
 

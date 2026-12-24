@@ -25,7 +25,7 @@ In finance, we may have the history of stock prices and we want to know what the
 
 Gradient descent is a common method for finding the **best** mapping between information we have and information we want to know. Finding, for example, the most reliable changes on a chest X-ray for diagnosing pneumonia.
 
-| ![Chest X-ray with a heatmap of the areas an AI used to predict pneumonia, with 85% confidence](assets/images/article-images/chest-x-ray.jpeg) |
+| ![Chest X-ray with a heatmap of the areas an AI used to predict pneumonia, with 85% confidence](/assets/images/posts/gradient-descent/chest-x-ray.jpeg) |
 |:-----------------------------------------------------------------------------:|
 |                          AI looking at a chest X-ray                          |
 
@@ -42,7 +42,7 @@ It keeps on repeating these steps until it has found the best relationship betwe
 
 We can visualise this on a graph, as below, where the y-axis is ‘wrongness’ and the x-axis is the parameters of the model.
 
-| ![Graph of model wrongness: each improved guess moves down the curve towards the best-fitting model at the bottom](assets/images/article-images/gradient-descent.png) | 
+| ![Graph of model wrongness: each improved guess moves down the curve towards the best-fitting model at the bottom](/assets/images/posts/gradient-descent/gradient-descent.png) | 
 |:----------------------------------------------------------------------------:|
 |                             A badly-drawn graph                              |
 

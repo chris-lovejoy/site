@@ -6,7 +6,7 @@ public_date: 2018-08-05 00:00:00
 categories: [Life & learning]
 tags:
   - Perspectives and Reflections
-image: assets/images/article-covers/microphone.jpeg
+image: /assets/images/posts/rap/cover.jpeg
 type: article
 status: complete
 author: mandeep_singh

@@ -7,7 +7,7 @@ categories: [AI in healthcare]
 tags:
   - Machine Learning
   - Medicine
-image: assets/images/article-covers/AI-doctor.jpeg
+image: /assets/images/posts/ai-doctors/cover.jpeg
 type: article
 status: complete
 ---
@@ -49,7 +49,7 @@ Even in tasks that appear ideal for automation with machine learning, such as â€
 
 One consideration is that the different decision-making mechanisms that AI algorithms use bring the potential for unforeseen adverse outcomes. For example, while human doctors are trained to be highly aware of rare but serious conditions, an AI algorithm may be less interested if there are few such examples in the training set. Thus an algorithm may appear to perform better than a doctor, by identifying common pathologies with higher accuracy, but may inadvertently perform poorer on the more serious pathologies.
 
-| ![Diagram of 30 patients seen by a doctor and by an AI. The doctor's errors are one healthy and one unwell patient; the AI's errors are two critically unwell patients](/assets/images/article-images/ai-errors.png) | 
+| ![Diagram of 30 patients seen by a doctor and by an AI. The doctor's errors are one healthy and one unwell patient; the AI's errors are two critically unwell patients](/assets/images/posts/ai-doctors/ai-errors.png) | 
 |:--:| 
 | _Diagram key: grey = healthy, blue = unwell, red = critically unwell. Credit: Luke Oakden-Rayner_ |
 
@@ -81,7 +81,7 @@ We have a different level of acceptance for mistakes by computers than by humans
 
 As a result, we will be resistant to giving algorithms too much control. Using the 5-level scale initially featured in self-driving car discussions (diagram below), it is unlikely that we will progress beyond Level 2 or 3 in healthcare â€“ a point made by Eric Topol in [Deep Medicine](https://www.amazon.co.uk/Deep-Medicine-Artificial-Intelligence-Healthcare/dp/1541644638/).
 
-| ![Six levels of automation for cars, from none to full, above the same levels for medicine. Medicine is at level 0 now, level 4 is marked unlikely and level 5 is crossed out](/assets/images/article-images/automation-levels.png) | 
+| ![Six levels of automation for cars, from none to full, above the same levels for medicine. Medicine is at level 0 now, level 4 is marked unlikely and level 5 is crossed out](/assets/images/posts/ai-doctors/automation-levels.png) | 
 |:--:| 
 | _Credit: Eric Topol_ |
 

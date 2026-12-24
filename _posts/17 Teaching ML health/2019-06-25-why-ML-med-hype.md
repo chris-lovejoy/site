@@ -6,7 +6,7 @@ public_date: 2019-06-25 09:50:00
 categories: [AI in healthcare]
 tags:
   - Machine Learning
-image: assets/images/article-covers/digital-brain.jpg
+image: /assets/images/posts/hype/cover.jpg
 type: article
 status: complete
 ---

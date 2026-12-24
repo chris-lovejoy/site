@@ -7,7 +7,7 @@ categories: [Medicine]
 tags:
   - Medicine
   - Perspectives and Reflections
-image: assets/images/article-covers/window.jpeg
+image: /assets/images/posts/reflection-role-models/cover.jpeg
 type: article
 status: complete
 ---
@@ -29,13 +29,13 @@ From my own experience of medical training, there are times when I have felt out
 
 Various theoretical models describe features of the desirable mid-point. Senninger’s Learning Zone Model categorises experiences into three zones; the Comfort Zone, the Panic Zone and an intermediary Learning Zone (Figure 1). The Learning Zone is optimal, but the other two zones can often be confused for it. Repeated practice of familiar tasks can feel like learning but actually falls in the Comfort Zone and does little to expand skills and abilities. Being thrown into the deep end may feel necessary for learning, but if it is overwhelming and leads to a loss of focus, then it falls into the Panic Zone.
 
-| ![Three circles, from the centre outwards: comfort zone, learning zone and panic zone](/assets/images/article-images/Senningers.png) | 
+| ![Three circles, from the centre outwards: comfort zone, learning zone and panic zone](/assets/images/posts/reflection-role-models/Senningers.png) | 
 |:--:| 
 | *Figure 1 – Senninger’s Learning Zone Model* |
 
 Csikszentmihalyi’s concept of ‘flow’ has significant overlap with this model (Figure 2). It describes an optimal psychological state, involving immersion and concentrated focus on a task, when a task challenges someone at the right level for their current skill.
 
-| ![Graph of challenge against skill: too much challenge brings anxiety, too little brings boredom, and flow is the channel between](/assets/images/article-images/flow.png) | 
+| ![Graph of challenge against skill: too much challenge brings anxiety, too little brings boredom, and flow is the channel between](/assets/images/posts/reflection-role-models/flow.png) | 
 |:--:| 
 | *Figure 2 – “Flow” concept by Csikszentmihalyi* |
 

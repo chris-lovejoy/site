@@ -46,7 +46,7 @@ Leveraging LLMs represents a new paradigm, with major advantages over traditiona
 
 The first unlock comes from the fact that LLMs exhibit strong performance for most tasks without any additional training required. Out-of-the-box LLMs have been trained to be able to generalize to new tasks, so the remaining work is to build the software around them that passes them the information required and prompts the models in the appropriate way. Doing so requires a significantly smaller investment of time and resources.
 
-|                ![Table comparing traditional machine learning and LLM-native approaches on generalisability, measuring performance, methods for improvement and preventing incorrect outputs](/assets/images/article-images/ml_vs_llm_approaches.jpeg)                 |
+|                ![Table comparing traditional machine learning and LLM-native approaches on generalisability, measuring performance, methods for improvement and preventing incorrect outputs](/assets/images/posts/llm-native-vs-traditional-ml/ml_vs_llm_approaches.jpeg)                 |
 | :-----------------------------------------------------------------------------------------: |
 | A table comparing performance of traditional machine learning versus an LLM-native approach |
 
@@ -55,7 +55,7 @@ The value unlock is extended by the ability of the LLMs to generalize. Unlike wi
 
 This is supported by the fact that LLMs are much more flexible in the input data that they can handle. With traditional deep learning, when a model has been trained for its particular task, it requires data in the same format as its training data in order to work. LLMs, in comparison, can handle a wide range of data in an unstructured format, provided it fits into their context windows.
 
-|                 ![Table comparing traditional machine learning and LLM-native approaches on time to value, data requirements, scalability and interoperability](/assets/images/article-images/ml_vs_llm_business_impact.jpeg)                  |
+|                 ![Table comparing traditional machine learning and LLM-native approaches on time to value, data requirements, scalability and interoperability](/assets/images/posts/llm-native-vs-traditional-ml/ml_vs_llm_business_impact.jpeg)                  |
 | :------------------------------------------------------------------------------------------------: |
 | A table comparing impact on business of traditional machine learning versus an LLM-native approach |
 

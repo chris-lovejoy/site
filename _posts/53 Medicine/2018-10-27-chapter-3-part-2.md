@@ -6,7 +6,7 @@ public_date: 2018-10-27 03:35:00
 categories: [Medicine]
 tags:
   - Medicine
-image: assets/images/article-covers/medical-team.jpeg
+image: /assets/images/posts/chapter-3-part-2/cover.jpeg
 type: article
 status: complete
 ---

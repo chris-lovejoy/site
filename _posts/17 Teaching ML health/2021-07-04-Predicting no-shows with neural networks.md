@@ -5,7 +5,7 @@ redirect_form:
 public_date: 2021-07-04 00:00:00
 categories: [AI in healthcare, Machine learning & coding]
 tags:
-image: assets/images/article-covers/hospital-beds.jpeg
+image: /assets/images/posts/no-shows/cover.jpeg
 type: article
 status: complete
 ---
@@ -46,7 +46,7 @@ This can take the form of visually inspecting the data itself, as well as plotti
 
 Thankfully, we have some handy functions for looking at different at different parts of the dataframe:
 
-![Table of ways to view the dataframe: noShows.head() for the top 5 rows, noShows for the whole table, and noShows.tail() for the bottom 5 rows](/assets/images/article-images/noshows-df-functions.png)
+![Table of ways to view the dataframe: noShows.head() for the top 5 rows, noShows for the whole table, and noShows.tail() for the bottom 5 rows](/assets/images/posts/no-shows/noshows-df-functions.png)
 
 
 ## Stage 3 - Tidying and Preparing the Data

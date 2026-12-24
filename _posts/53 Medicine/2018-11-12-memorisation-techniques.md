@@ -7,7 +7,7 @@ categories: [Medicine, Life & learning]
 tags:
   - Medicine
   - Productivity
-image: assets/images/article-covers/brain-garden.jpeg
+image: /assets/images/posts/bonus-3/cover.jpeg
 type: article
 status: complete
 ---
@@ -19,7 +19,7 @@ This section presents just four such techniques, with links to places you can le
 
 For example: complications of myocardial infarctions as DARTH VADER, signs of cerebellar dysfunction as DANISH and the causes as PASTRIES, and the aforementioned branches of the external carotid as Some Attractive Ladies Find Older… etc etc. You can finish that one off.
 
-| ![DARTH VADER mnemonic for complications after a heart attack: death, arrhythmia, rupture, tamponade, heart failure, valve disease, aneurysm of ventricle, Dressler's syndrome, embolism, recurrence](/assets/images/article-images/vader.png) | 
+| ![DARTH VADER mnemonic for complications after a heart attack: death, arrhythmia, rupture, tamponade, heart failure, valve disease, aneurysm of ventricle, Dressler's syndrome, embolism, recurrence](/assets/images/posts/bonus-3/vader.png) | 
 |:--:| 
 | *Figure 1: Star Wars - Return of the MI* |
 

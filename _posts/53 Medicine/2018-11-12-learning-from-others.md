@@ -5,7 +5,7 @@ public_date: 2018-11-12
 categories: [Medicine]
 tags:
 - Medicine
-image: "assets/images/article-covers/boat.jpeg"
+image: "/assets/images/posts/bonus-4/cover.jpeg"
 type: article
 status: complete
 ---

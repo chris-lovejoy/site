@@ -6,7 +6,7 @@ public_date: 2019-08-16 11:57:00
 categories: [AI in healthcare, Startups & careers]
 tags:
   - Machine Learning
-image: assets/images/article-covers/signpost.jpeg
+image: /assets/images/posts/career/cover.jpeg
 type: article
 status: complete
 ---

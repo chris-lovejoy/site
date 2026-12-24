@@ -7,7 +7,7 @@ categories: [Machine learning & coding, Life & learning]
 tags:
   - Coding
   - Productivity
-image: assets/images/article-covers/youtube.jpeg
+image: /assets/images/posts/youtube-algorithm/cover.jpeg
 type: article
 status: complete
 ---
@@ -36,7 +36,7 @@ I started by visualising what I wanted the tool to do. I wanted something that w
 
 I figured I could make some major productivity gains if I could batch-decide the videos I was going to watch each week and eliminate infinity scrolling YouTube browsing.
 
-![Distracted boyfriend meme: me looking at YouTube recommendations instead of important work](/assets/images/article-images/YT-Meme.png)
+![Distracted boyfriend meme: me looking at YouTube recommendations instead of important work](/assets/images/posts/youtube-algorithm/YT-Meme.png)
 
 I knew I’d need the YouTube API to get video information ([what’s an API?](https://medium.com/@perrysetgo/what-exactly-is-an-api-69f36968a41f)). I’d then create a formula which processed that information to rank videos. For the final step, I planned to set up an automated email to myself using AWS Lambda, which would list the top-ranked videos.
 
@@ -85,7 +85,7 @@ I tested ranking based solely on the **view-to-subscriber ratio** (ie. by dividi
 
 When I looked at the results, some of them looked promising. However, I did notice a problem: For videos with really small subscriber counts, the score would get heavily amplified and surface to the top.
 
-| ![Table of videos with their custom score, views, subscribers and view-to-subscriber ratio](/assets/images/article-images/video-results.png) | 
+| ![Table of videos with their custom score, views, subscribers and view-to-subscriber ratio](/assets/images/posts/youtube-algorithm/video-results.png) | 
 |:--:| 
 | While the top video looks potentially interesting, the second and third aren’t really what I was looking for. |
 
@@ -110,19 +110,19 @@ I also added ‘days since published’ into the ranking metric. I decided to di
 
 I tested my code further, and found I was quite consistently identifying great videos that I wanted to watch. I played around with different variations and weighting of different components of my formula, but I found it to be an inexact science, so I settled on the following formula which I found balanced simplicity with effectiveness:
 
-![Formula: video value equals views times the view-to-subscriber ratio (capped at 5), divided by days since published](/assets/images/article-images/value-function.png)
+![Formula: video value equals views times the view-to-subscriber ratio (capped at 5), divided by days since published](/assets/images/posts/youtube-algorithm/value-function.png)
 
 ## **🔬 Testing my new tool**
 
 First, I tested using the query term ‘medical school’. I got the following results:
 
-![Tool output listing the top five videos for the search term medical school, with views, subscribers and links](/assets/images/article-images/search_med_school.png)
+![Tool output listing the top five videos for the search term medical school, with views, subscribers and links](/assets/images/posts/youtube-algorithm/search_med_school.png)
 
 I then went to YouTube and manually searched for videos related to medicine and medical school. I found that my tool had captured all the ones I’d be interested in watching. In particular, the second video by a doctor called Kevin Jabbal was one that enjoyed.
 
 I tested on another search term; ‘productivity’, and was again pretty happy with the results:
 
-![Tool output listing the top five videos for the search term productivity, with views, subscribers and links](/assets/images/article-images/productivity_search.png)
+![Tool output listing the top five videos for the search term productivity, with views, subscribers and links](/assets/images/posts/youtube-algorithm/productivity_search.png)
 
 
 The second video was a slightly rogue one — and not the type of video I was looking for. But I couldn’t think of a simple way to screen out these videos, which were picked up due to an alternative meaning of the search term.
@@ -136,7 +136,7 @@ It’s an interesting video from a creator with only a few thousand subscribers.
 
 If I make the same search on YouTube.com, I have to scroll past videos about GPT-3 from all the big channels before finally finding the above video in 31st place.
 
-| ![YouTube results for GPT-3 videos by Computerphile and Two Minute Papers, each with over 200,000 views](/assets/images/article-images/gpt-search.png) | 
+| ![YouTube results for GPT-3 videos by Computerphile and Two Minute Papers, each with over 200,000 views](/assets/images/posts/youtube-algorithm/gpt-search.png) | 
 |:--:| 
 | GPT-3 videos from channels with larger audiences |
 

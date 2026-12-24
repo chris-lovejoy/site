@@ -17,6 +17,6 @@ _Plus Bonus Chapters:_
 -   _**[Bonus Chapter 4](/bonus-4): Learning from Others in Medicine**_
 
 
-![Cover of The Modern Medical Student Manual by Chris Lovejoy](/assets/images/article-images/3D-MMSM-book-cover-smaller.png)
+![Cover of The Modern Medical Student Manual by Chris Lovejoy](/assets/images/shared/3D-MMSM-book-cover-smaller.png)
 
 _**The full book is also available as an [eBook](https://chrislovejoy.gumroad.com/l/medstudentmanual) or [Paperback](https://amzn.to/2HFGoQY).**_

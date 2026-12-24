@@ -5,7 +5,7 @@ public_date: 2020-10-31 00:00:00
 categories: [Machine learning & coding]
 tags:
   - Machine Learning
-image: assets/images/article-covers/mesh.jpeg
+image: /assets/images/posts/correlation-causation/cover.jpeg
 type: article
 status: complete
 ---
@@ -44,7 +44,7 @@ Let's say we notice a correlation between sunburn and ice cream sales. Are peopl
 
 Perhaps, but this is insignificant compared to the true cause of the correlation. There's a common cause for both; the sunny weather. Here, the sun is a 'confounder' - something which impacts both variables of interest at the same time (leading to the correlation).
 
-![Diagram: sunny weather causes both ice cream eating and sunburn, so the two are correlated without one causing the other](/assets/images/article-images/sunny-causation.png)
+![Diagram: sunny weather causes both ice cream eating and sunburn, so the two are correlated without one causing the other](/assets/images/posts/correlation-causation/sunny-causation.png)
 
 So, in summary, to go from correlation to causation, we need to remove all possible confounders. If we control for all confounders (and account for random chance), and we still observe an association, we can say that there is causation.
 
@@ -56,7 +56,7 @@ The gold-standard is the **randomised control trial (RCT)**.
 Here, we divide our sample population into two, completely randomly. One half gets one treatment and one half gets another. Because the split was (at least in theory) completely random, any differences between outcome are down to the different treatment.
 
 
-|                                                                                              ![Trial design: people needing a colonoscopy are randomly split between review by a second doctor and review by AI, then the outcomes are compared](/assets/images/article-images/colonoscopy_RCT.png)                                                                                              |
+|                                                                                              ![Trial design: people needing a colonoscopy are randomly split between review by a second doctor and review by AI, then the outcomes are compared](/assets/images/posts/correlation-causation/colonoscopy_RCT.png)                                                                                              |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | Source: [What is the role of AI in healthcare? What the current evidence shows](https://www.youtube.com/watch?v=NdL6RW7Aa30) — Chris Lovejoy. [Original paper](https://www.thelancet.com/pdfs/journals/langas/PIIS2468-1253%2819%2930411-X.pdf). |
 
@@ -114,7 +114,7 @@ This a key step towards utilising the power of machine learning for real-world b
 
 Judea Pearl describes a ladder of causal inference.
 
-![Ladder of causal inference, from bottom to top: associational, interventional and counterfactual](/assets/images/article-images/causal-ladder.png)
+![Ladder of causal inference, from bottom to top: associational, interventional and counterfactual](/assets/images/posts/correlation-causation/causal-ladder.png)
 
 When moving beyond associational inference, he considers two main types: **interventional causal inference** and **counterfactual causal inference.**
 

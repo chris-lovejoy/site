@@ -6,7 +6,7 @@ public_date: 2020-12-22 00:00:00
 categories: [Life & learning]
 tags:
   - Perspectives and Reflections
-image: assets/images/article-covers/cliff-view.jpeg
+image: /assets/images/posts/year-in-review-2020/cover.jpeg
 type: article
 status: complete
 ---
@@ -42,7 +42,7 @@ I saw a slow-and-steady growth rate that gradually increased. For example, my Yo
 
 Much cooler than the numbers, in my opinion, were the side benefits. I met some cool people, got some job opportunities and had interesting conversations. I get regular emails (like the one below) from people who’ve found my content helpful which always adds a spring to my step.
 
-![Email from an Australian medical student thanking Chris for his advice, which helped them get an internship at an AI healthcare start-up](/assets/images/article-images/email-thank-you.png)
+![Email from an Australian medical student thanking Chris for his advice, which helped them get an internship at an AI healthcare start-up](/assets/images/posts/year-in-review-2020/email-thank-you.png)
 
 It’s been really cool foraying into this world of ‘content creation’. I’ve had fun, built some new skills and I believe I have pretty good insight now into what it would take to successfully build a large audience.
 
@@ -113,7 +113,7 @@ I experimented with various different systems for managing my learning this year
 
 Right now, I’m planning to make a full switch to Obsidian over the course of 2021, and build out a second brain of networked thought. Perhaps by the end of the year, my knowledge graph will reach the level of [this guy](https://www.youtube.com/watch?v=058Tvff2Fso&ab_channel=LinkingYourThinking):
 
-![YouTube video showing Obsidian's graph view, with hundreds of linked notes drawn as connected dots](/assets/images/article-images/LYT-graph.png)
+![YouTube video showing Obsidian's graph view, with hundreds of linked notes drawn as connected dots](/assets/images/posts/year-in-review-2020/LYT-graph.png)
 
 **In 2021:** I will gradually shift my existing notes over into Obsidian, build up a network of linked notes and thoughts, and continually improve how I interact with my digital knowledge
 

@@ -7,7 +7,7 @@ categories: [Machine learning & coding]
 tags:
   - Machine Learning
   - Coding
-image: assets/images/article-covers/Alexanderplatz-1.jpg
+image: /assets/images/shared/Alexanderplatz.jpg
 type: article
 status: complete
 ---
@@ -15,37 +15,37 @@ After hearing about the AI technique of 'style transfer', I decided to try my ha
 
 The basic idea of **style transfer** is that you take the _**style**_ of one image (e.g. a painting by Picasso) and you apply it to the _**content**_ of another image (perhaps a picture of personal significance) to create artwork of your chosen image in the chosen style:
 
-![Style transfer example: a photo of Persepolis plus Van Gogh's The Starry Night gives Persepolis in Van Gogh's style](/assets/images/article-images/transfer-learning.png)
+![Style transfer example: a photo of Persepolis plus Van Gogh's The Starry Night gives Persepolis in Van Gogh's style](/assets/images/posts/art/transfer-learning.png)
 
 After playing around, I settled on the following images:
 
 ### Caius Dining Hall, Cambridge (in the style of ["The Scream"](https://en.wikipedia.org/wiki/The_Scream))
 
-![Caius dining hall full of people at long tables, in wavy red and orange tones](/assets/images/article-images/Caius_Hall.jpeg)
+![Caius dining hall full of people at long tables, in wavy red and orange tones](/assets/images/posts/art/Caius_Hall.jpeg)
 
 _I spent a good many evenings eating in this dining hall throughout my 6 years at university, and I felt the wavy, red tones captured my mood when I think back to these times._
 
 ### Alexanderplatz, Berlin (in the style of ["The Great Wave"](https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa))
 
-![Berlin's TV tower and skyline, with swirling blue and cream clouds](/assets/images/article-images/Alexanderplatz.jpg)
+![Berlin's TV tower and skyline, with swirling blue and cream clouds](/assets/images/shared/Alexanderplatz.jpg)
 
 _I met my partner in Alexanderplatz - this style felt right_
 
 ### A mountain house (in the style of ['Wreck' by Peter Lanyon](https://www.tate.org.uk/art/artworks/lanyon-wreck-t03693))
 
-![Wooden house with a grass roof in a green mountain valley, under dark clouds](/assets/images/article-images/mountain_house-wreck_CL2.jpg)
+![Wooden house with a grass roof in a green mountain valley, under dark clouds](/assets/images/posts/art/mountain_house-wreck_CL2.jpg)
 
 _I want to live in a mountain house_
 
 ### Church Stretton, Shropshire
 
-![Church Stretton below a hill, in orange and dark green brushstrokes](/assets/images/article-images/church_stretton-scream_CL.jpeg)
+![Church Stretton below a hill, in orange and dark green brushstrokes](/assets/images/posts/art/church_stretton-scream_CL.jpeg)
 
 _I grew up in this village_
 
 ### Caius Library, Cambridge (in the style of [Udnie by Picabia](https://en.wikipedia.org/wiki/File:Francis_Picabia,_1913,_Udnie_(Young_American_Girl,_The_Dance),_oil_on_canvas,_290_x_300_cm,_Mus%C3%A9e_National_d%E2%80%99Art_Moderne,_Centre_Georges_Pompidou,_Paris..jpg))
 
-![Caius library, with a vaulted ceiling, tall bookcases and reading tables, in a painted style](/assets/images/article-images/caius_lib-udnie_CL2.jpg)
+![Caius library, with a vaulted ceiling, tall bookcases and reading tables, in a painted style](/assets/images/posts/art/caius_lib-udnie_CL2.jpg)
 
 _I spent perhaps more time than I should have studying in this library_
 

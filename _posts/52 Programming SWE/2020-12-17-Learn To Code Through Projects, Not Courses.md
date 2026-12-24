@@ -6,7 +6,7 @@ public_date: 2020-12-17 00:00:00
 categories: [Machine learning & coding]
 tags:
   - Coding
-image: assets/images/article-covers/construction.jpeg
+image: /assets/images/posts/learn-projects/cover.jpeg
 type: article
 status: complete
 ---
@@ -30,7 +30,7 @@ At the end of the day, what is the purpose of learning to code?
 
 The exact end goal will vary, but in a broad sense for many it will be:
 
-![Cycle: identify a real-world problem, think of a potential solution, write code to execute it, then update the solution or expand to new problems](/assets/images/article-images/iteration-cycle.png)
+![Cycle: identify a real-world problem, think of a potential solution, write code to execute it, then update the solution or expand to new problems](/assets/images/posts/learn-projects/iteration-cycle.png)
 
 Your aim should be to build the ability to do that, as soon as possible.
 
@@ -52,7 +52,7 @@ But it can also quickly get frustrating. There are times when you just can’t f
 
 If you’re learning to code in your free-time, and don’t have any true [“skin in the game”](https://amzn.to/3mdgtza), it can be easy to give up. Seth Godin calls this [The Dip](https://amzn.to/373ChJ6).
 
-![Graph of results against effort: results rise at first, fall into The Dip, then climb much higher](/assets/images/article-images/the-dip.jpeg)
+![Graph of results against effort: results rise at first, fall into The Dip, then climb much higher](/assets/images/posts/learn-projects/the-dip.jpeg)
 
 What’s the best source of momentum to get through The Dip? Fun.
 
@@ -86,7 +86,7 @@ With time, this can become a really invaluable resource, for you and potentially
 
 I use Notion to track the projects (but a plain-old word document would do fine). For the code, I use GitHub. (If you don’t have a GitHub account, I’d recommend signing up and starting to upload your code.) You may not feel confident in your code right now, but you can always (i) put the code in a private repository or (ii) delete it later.
 
-![Numbered lanes on a red running track](/assets/images/article-images/starting-line.jpeg)
+![Numbered lanes on a red running track](/assets/images/posts/learn-projects/starting-line.jpeg)
 
 
 ## 🛠 (4) Projects can be useful
