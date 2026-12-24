@@ -7,7 +7,7 @@ categories: [Medicine, Startups & careers]
 tags:
   - Medicine
   - Perspectives and Reflections
-image: assets/images/article-covers/sign-posts.jpeg
+image:
 type: article
 status: complete
 ---

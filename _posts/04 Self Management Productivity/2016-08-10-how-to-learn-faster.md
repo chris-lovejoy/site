@@ -5,7 +5,7 @@ public_date: 2016-08-10 00:00:00
 categories: [Life & learning]
 tags:
   - Productivity
-image: assets/images/woman-reading.jpeg
+image:
 type: article
 status: complete
 ---
