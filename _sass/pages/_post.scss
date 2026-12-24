@@ -11,10 +11,10 @@
 
 header {
   .post-desc {
-    @extend %heading;
-
-    font-size: 1.125rem;
-    line-height: 1.6;
+    margin: 0.9rem 0 1.25rem;
+    color: var(--text-muted-color);
+    font-size: 1.1875rem;
+    line-height: 1.5;
   }
 
   .post-meta {
@@ -36,6 +36,38 @@ header {
 
   h1 + .post-meta {
     margin-top: 1.5rem;
+  }
+}
+
+/* About 80 characters a line, which is easier to read than the full column */
+.essay,
+body:has(.essay) #tail-wrapper > * {
+  max-width: 40rem;
+}
+
+.essay {
+  @include bp.lt(bp.get(xl)) {
+    margin-inline: auto;
+  }
+
+  h1 {
+    text-wrap: balance;
+  }
+
+  .content {
+    font-size: 1.125rem;
+
+    @include bp.md {
+      font-size: 1.1875rem;
+    }
+  }
+
+  .post-meta a {
+    white-space: nowrap;
+  }
+
+  .authors {
+    margin-top: 0.35rem;
   }
 }
 
@@ -103,8 +135,6 @@ header {
 
     .toc-link {
       display: block;
-
-      @extend %text-ellipsis;
 
       &:hover {
         color: var(--toc-highlight);
