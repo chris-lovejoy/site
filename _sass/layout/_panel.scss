@@ -53,7 +53,86 @@
   }
 
   @include bp.lt(bp.get(xl)) {
-    display: none;
+    &:not(:has(#home-panel)) {
+      display: none;
+    }
+
+    .access:empty {
+      display: none;
+    }
+  }
+}
+
+#home-panel {
+  display: grid;
+  gap: 2.5rem;
+  margin-top: 4.5rem;
+  color: var(--text-color);
+
+  @include bp.lt(bp.get(xl)) {
+    margin-top: 3rem;
+
+    @include bp.md {
+      padding: 0 1rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  label,
+  h2 {
+    margin: 0 0 0.6rem;
+    font-family: inherit;
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+
+  form > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  input[type='email'] {
+    flex: 1 1 10rem;
+    min-width: 0;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 6px;
+    background: var(--main-bg);
+    color: var(--text-color);
+  }
+
+  button {
+    padding: 0.5rem 1rem;
+    border: 0;
+    border-radius: 6px;
+    background: var(--link-color);
+    color: var(--main-bg);
+    font-weight: 600;
+  }
+
+  input:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--link-color);
+    outline-offset: 2px;
+  }
+
+  a {
+    line-height: 1.4;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.6rem;
+    border-radius: 10px;
+  }
+
+  p {
+    margin: 0.25rem 0 0;
+    color: var(--text-muted-color);
+    font-size: 0.95rem;
   }
 }
 
