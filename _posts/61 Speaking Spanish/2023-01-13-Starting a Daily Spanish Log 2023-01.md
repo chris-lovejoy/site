@@ -108,4 +108,4 @@ Given that I'm writing about areas I'm interested in, there's a pretty decent ch
 
 
 ## Actualizaciones
-En todos los textos, estoy escribiendo una versión editada. Para esto, estoy usando mi herramienta [CheckMyWriting](https://web.archive.org/web/20230930094815/https://checkmyforeignwriting.com/).
+En todos los textos, estoy escribiendo una versión editada. Para esto, estoy usando mi herramienta CheckMyWriting.

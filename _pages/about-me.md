@@ -4,6 +4,8 @@ icon: fas fa-info-circle
 # order: 9
 title: About Me
 permalink: about-me
+# Retired for now: visitors are sent to the homepage. To bring this page back, delete the next line.
+redirect_to: /
 redirect_from: 
 image: /assets/images/CL.png
 ---
