@@ -1,6 +1,7 @@
 ---
 image:
 title: How does a machine learning model learn?
+excerpt: "Slides and video on how machine learning models are trained, ready to solve real-world problems."
 permalink: how-machine-learns
 redirect_from:
 public_date: 2023-05-10

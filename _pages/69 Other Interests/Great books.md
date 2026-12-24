@@ -1,6 +1,7 @@
 ---
 image:
 title: Great books
+description: "Books I recommend, across educational non-fiction, narrative non-fiction and fiction."
 permalink: books
 public_date: 2025-11-02
 tags:

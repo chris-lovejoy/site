@@ -1,5 +1,6 @@
 ---
 title: "From Correlation to Causation in Machine Learning: Why and How our AI needs to understand causality"
+excerpt: "Why algorithms that mistake correlation for causation can do harm, how to remove confounders, and where causal machine learning is heading."
 permalink: correlation-causation
 public_date: 2020-10-31 00:00:00
 categories: [Machine learning & coding]

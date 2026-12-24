@@ -1,5 +1,6 @@
 ---
 title: UK healthcare AI companies to be aware of
+excerpt: "Short profiles of the main UK companies working on AI in healthcare as of October 2019, with notes on career opportunities."
 permalink: companies
 redirect_from:
 public_date: 2019-10-11 00:01:00

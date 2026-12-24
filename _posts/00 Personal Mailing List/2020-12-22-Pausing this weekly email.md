@@ -1,6 +1,7 @@
 ---
 image: 
 title: Pausing this weekly email
+excerpt: "Why I'm stopping my weekly emails and YouTube videos until mid-2021, how a year of learning in public went, and what I'll focus on instead."
 permalink: pausing
 redirect_from: 
 public_date: 2020-12-22

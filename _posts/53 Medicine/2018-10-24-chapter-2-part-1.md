@@ -1,5 +1,6 @@
 ---
 title: The Fundamentals of Fast Learning (Part 1)
+excerpt: "How to learn medicine faster and remember it for longer, using spaced repetition and learning for understanding."
 permalink: chapter-2
 redirect_from:
 public_date: 2018-10-24 19:24:00

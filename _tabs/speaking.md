@@ -3,6 +3,7 @@ layout: page
 icon: fas fa-microphone-alt
 order: 3
 title: Speaking
+description: "Talks and podcasts by Chris Lovejoy on building AI products with domain expertise, evals, and machine learning in healthcare."
 permalink: speaking
 redirect_from:
 image: 

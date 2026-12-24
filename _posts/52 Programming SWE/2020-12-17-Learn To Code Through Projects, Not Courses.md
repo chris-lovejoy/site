@@ -1,5 +1,6 @@
 ---
 title: Learn To Code Through Projects, Not Courses
+excerpt: "Six reasons to learn to code by building your own projects instead of following courses, and how to get started."
 permalink: learn-projects
 redirect_from:
 public_date: 2020-12-17 00:00:00

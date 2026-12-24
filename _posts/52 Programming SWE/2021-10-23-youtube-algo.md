@@ -1,5 +1,6 @@
 ---
 title: I created my own YouTube algorithm (to find videos I genuinely want to watch)
+excerpt: "How I used Python and the YouTube API to find videos worth watching, so I no longer depend on YouTube's own recommendations."
 permalink: youtube-algorithm
 redirect_from:
 public_date: 2021-10-23 00:00:00
