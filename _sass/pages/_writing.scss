@@ -104,6 +104,25 @@
 }
 
 #archives {
+  $title-start: 6.2rem;
+
+  /* long titles wrap, lined up under the title rather than the date */
+  ul li {
+    overflow: visible;
+    padding: 0.75rem 0 0.75rem $title-start;
+    line-height: 1.4;
+    text-indent: -$title-start;
+    white-space: normal;
+
+    > * {
+      text-indent: 0;
+    }
+
+    a::before {
+      top: 0.4rem;
+    }
+  }
+
   .book {
     color: var(--text-muted-color);
     font-size: 0.85rem;
@@ -112,8 +131,7 @@
     @include bp.lt(bp.get(lg)) {
       display: block;
       line-height: 1.2;
-      margin-left: 6.3rem;
-      padding-bottom: 0.6rem;
+      margin: 0.2rem 0 0;
     }
   }
 
@@ -122,8 +140,7 @@
     font-size: 0.92rem;
     line-height: 1.5;
     white-space: normal;
-    margin: 0 0 0 6.3rem;
-    padding-bottom: 0.8rem;
+    margin: 0.3rem 0 0;
 
     mark {
       padding: 0 0.1em;
@@ -144,7 +161,7 @@
   }
 
   ul li a::before {
-    left: 75px;
+    left: calc(75px - $title-start);
   }
 
   /* Popular: one ranked list, so no dates or timeline */
@@ -155,13 +172,17 @@
 
     ul li {
       counter-increment: rank;
+      padding-left: 2.2rem;
+      text-indent: -2.2rem;
 
       &::before {
         content: counter(rank);
         position: static;
         display: inline-block;
-        width: 2rem;
+        width: 2.2rem;
         height: auto;
+        margin-right: -0.25em; /* the space before the title */
+        text-indent: 0;
         background: none;
         color: var(--text-muted-color);
         font-size: 0.9rem;
@@ -179,16 +200,6 @@
 
       a {
         margin-left: 0;
-      }
-    }
-
-    .snippet {
-      margin-left: 2.2rem;
-    }
-
-    @include bp.lt(bp.get(lg)) {
-      .book {
-        margin-left: 2.2rem;
       }
     }
   }
