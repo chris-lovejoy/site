@@ -1,19 +1,21 @@
 <!-- Beside the homepage on wide screens, below it on narrower ones -->
 <div id="home-panel">
   <section>
-    <form
-      action="https://buttondown.com/api/emails/embed-subscribe/chris-lovejoy"
-      method="post"
-      target="popupwindow"
-      onsubmit="window.open('https://buttondown.com/chris-lovejoy', 'popupwindow')"
-    >
-      <label for="home-email">Get new essays by email</label>
-      <div>
-        <input type="email" name="email" id="home-email" placeholder="you@example.com" required>
-        <input type="hidden" name="tag" value="From-Homepage">
-        <button type="submit">Subscribe</button>
-      </div>
-    </form>
+    <h2>Start here</h2>
+    <ul>
+      <li>
+        If you’re building AI products
+        <a href="/llm-native-expert-system">Own your vertical: the playbook</a>
+      </li>
+      <li>
+        If you’re a clinician moving into tech
+        <a href="/paths-out-of-medicine">My path from doctor to AI startups</a>
+      </li>
+      <li>
+        If you’re learning about AI in healthcare
+        <a href="/ml-health">Machine Learning for Healthcare videos</a>
+      </li>
+    </ul>
   </section>
 
   {% comment %} The first entry in _data/talks.yml, which also feeds the Speaking page {% endcomment %}
@@ -28,4 +30,20 @@
       <p>{{ talk.event }}, {{ talk.date }}</p>
     </section>
   {% endif %}
+
+  <section>
+    <form
+      action="https://buttondown.com/api/emails/embed-subscribe/chris-lovejoy"
+      method="post"
+      target="popupwindow"
+      onsubmit="window.open('https://buttondown.com/chris-lovejoy', 'popupwindow')"
+    >
+      <label for="home-email">Get new essays by email</label>
+      <div>
+        <input type="email" name="email" id="home-email" placeholder="you@example.com" required>
+        <input type="hidden" name="tag" value="From-Homepage">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+  </section>
 </div>
