@@ -62,7 +62,11 @@
       {% endif %}
     </div>
 
-    <!-- balances the menu button so the title stays centred -->
-    <span id="topbar-spacer" aria-hidden="true"></span>
+    {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}
+      <button type="button" id="mode-toggle" role="switch" aria-checked="false" aria-label="Dark mode">
+        <i class="fas fa-sun" aria-hidden="true"></i>
+        <i class="fas fa-moon" aria-hidden="true"></i>
+      </button>
+    {% endunless %}
   </div>
 </header>

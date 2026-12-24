@@ -1,46 +1,31 @@
 /**
- * Sets up the mode toggle dropdown, allowing users to switch between light, dark, and system themes.
+ * The day/night switch in the top bar. Until it is used, the site follows the device.
  *
  * Dependencies:
  *  - Theme (${JS_ROOT}/theme.js)
  */
 
-import 'bootstrap/js/src/dropdown.js';
+const toggle = document.getElementById('mode-toggle');
 
-const ACTIVE_CLASS = 'active';
-const dropdown = document.querySelector('#mode-toggle + .dropdown-menu');
-const activeMode = Theme.isSystemTheme
-  ? Theme.Mode.SYSTEM
-  : Theme.resolvedTheme;
+function syncState() {
+  toggle.setAttribute('aria-checked', Theme.isDark);
+}
 
 export function modeWatcher() {
-  if (!Theme.isToggleable) {
+  if (!toggle || !Theme.isToggleable) {
     return;
   }
 
-  dropdown.querySelectorAll('.dropdown-item').forEach((option) => {
-    const mode = option.dataset.themeMode;
-    if (mode === activeMode) {
-      option.classList.add(ACTIVE_CLASS);
-      return;
-    }
+  syncState();
+
+  toggle.addEventListener('click', () => {
+    Theme.update(Theme.isDark ? Theme.Mode.LIGHT : Theme.Mode.DARK);
   });
 
-  dropdown.addEventListener('click', (event) => {
-    const current = event.target.closest('.dropdown-item');
-
-    if (!current) {
-      return;
+  // Also covers the device switching between light and dark
+  window.addEventListener('message', (event) => {
+    if (event.source === window && event.data?.id === Theme.eventId) {
+      syncState();
     }
-
-    const lastActive = dropdown.querySelector(`.${ACTIVE_CLASS}`);
-
-    if (lastActive === current) {
-      return;
-    }
-
-    lastActive.classList.remove(ACTIVE_CLASS);
-    current.classList.add(ACTIVE_CLASS);
-    Theme.update(current.dataset.themeMode);
   });
 }
