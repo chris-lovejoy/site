@@ -1,0 +1,48 @@
+@use '../abstracts/variables' as v;
+@use '../abstracts/breakpoints' as bp;
+
+.popular-cards {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+
+  @include bp.md {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  li {
+    position: relative;
+    padding: 1rem 1.15rem;
+    border-radius: v.$radius-lg;
+    background: var(--card-bg);
+    box-shadow: var(--card-shadow);
+
+    &:hover {
+      background: var(--sidebar-bg);
+    }
+  }
+
+  span {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: var(--text-muted-color);
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  a {
+    color: var(--heading-color);
+    font-family: v.$font-family-heading;
+    line-height: 1.4;
+
+    /* make the whole card clickable */
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+    }
+  }
+}
