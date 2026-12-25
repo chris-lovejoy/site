@@ -31,7 +31,9 @@ layout: page
       <button type="button" data-sort="recent" aria-pressed="true">Recent</button>
       <button type="button" data-sort="popular" aria-pressed="false">Popular</button>
     </span>
-    <button type="button" id="writing-titles" aria-pressed="false">Titles only</button>
+    {% if site.essay_summaries %}
+      <button type="button" id="writing-titles" aria-pressed="false">Titles only</button>
+    {% endif %}
     <span id="writing-status" role="status"></span>
   </div>
 </div>
@@ -52,7 +54,7 @@ layout: page
         <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
         {% if rank <= 15 %}<span class="popular">Popular</span>{% endif %}
         {% if book.posts contains key %}<span class="book">{{ book.name }}</span>{% endif %}
-        {% if post.description %}<p class="summary">{{ post.description }}</p>{% endif %}
+        {% if site.essay_summaries and post.description %}<p class="summary">{{ post.description }}</p>{% endif %}
       </div>
     </li>
   {% endfor %}

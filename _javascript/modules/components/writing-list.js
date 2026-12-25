@@ -69,6 +69,7 @@ export function initWritingList() {
   const input = document.getElementById('writing-search-input');
   const status = document.getElementById('writing-status');
   const topicButtons = [...controls.querySelectorAll('[data-topic]')];
+  // only there when summaries are shown (essay_summaries in _config.yml)
   const titlesButton = document.getElementById('writing-titles');
   const sortButtons = [...controls.querySelectorAll('[data-sort]')];
 
@@ -136,7 +137,7 @@ export function initWritingList() {
     list.classList.toggle('ranked', state.sort === 'popular');
     list.classList.toggle('titles-only', state.titlesOnly);
     list.replaceChildren(...shown.map((post) => post.el));
-    titlesButton.setAttribute('aria-pressed', state.titlesOnly);
+    titlesButton?.setAttribute('aria-pressed', state.titlesOnly);
 
     topicButtons.forEach((button) => {
       const { topic } = button.dataset;
@@ -184,7 +185,7 @@ export function initWritingList() {
     });
   });
 
-  titlesButton.addEventListener('click', () => {
+  titlesButton?.addEventListener('click', () => {
     state.titlesOnly = !state.titlesOnly;
     update();
   });
