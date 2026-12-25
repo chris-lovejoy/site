@@ -1,5 +1,6 @@
 ---
 title: "Personal Year in Review: 2020"
+description: "My first public year review: landing a data science job, learning Spanish, growing a YouTube channel, and too little time with friends."
 permalink: year-in-review-2020
 redirect_from:
 public_date: 2020-12-22 00:00:00

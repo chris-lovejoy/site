@@ -1,5 +1,6 @@
 ---
 title: Memorisation Techniques
+description: "Four ways to memorise lists and numbers in medicine: mnemonics, memory palaces, the Major System and linking facts to colours and emotions."
 permalink: bonus-3
 redirect_from:
 public_date: 2018-11-12 13:19:00

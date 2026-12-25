@@ -1,5 +1,6 @@
 ---
 title: "Lessons on applying AI in vertical industries"
+description: "Three takeaways from the AI Engineer World's Fair: layer your evals, bring experts in at the right moments, and structure domain knowledge."
 permalink: lessons-ai-verticals
 redirect_from:
 public_date: 2025-07-09

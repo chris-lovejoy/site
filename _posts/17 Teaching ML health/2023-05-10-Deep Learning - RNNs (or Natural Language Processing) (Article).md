@@ -1,7 +1,7 @@
 ---
 image:
 title: Analysing sequential health data such as natural language with deep learning
-excerpt: "Slides and video on analysing sequential health data, from the history of natural language processing to transformers in healthcare."
+description: "Slides and video on analysing sequential health data, from the history of natural language processing to transformers in healthcare."
 permalink: sequential
 redirect_from:
 public_date: 2023-05-10

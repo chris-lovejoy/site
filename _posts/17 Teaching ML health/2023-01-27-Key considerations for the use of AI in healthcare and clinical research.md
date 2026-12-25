@@ -1,6 +1,7 @@
 ---
 image:
 title: Key considerations for the use of AI in healthcare and clinical research
+description: "Why medical AI should start with a problem rather than a solution, plus its main limits: interpretability, data quality and unclear regulation."
 permalink: considerations-ai-research
 redirect_form:
 public_date: 2023-01-27

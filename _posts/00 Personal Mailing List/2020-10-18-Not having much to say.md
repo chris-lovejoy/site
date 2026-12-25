@@ -1,6 +1,7 @@
 ---
 image: 
 title: Not having much to say
+description: "On the pressure to keep posting online, and why it can be okay to share nothing in a week when you have nothing new to say."
 permalink: not-much-to-say
 redirect_from: 
 public_date: 2020-10-18

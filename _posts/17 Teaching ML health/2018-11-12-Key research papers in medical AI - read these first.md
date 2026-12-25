@@ -1,6 +1,6 @@
 ---
 title: Key research papers in medical AI - read these first
-excerpt: "A starter reading list of landmark peer-reviewed papers on AI in medicine, with links to short summaries of several of them."
+description: "A starter reading list of landmark peer-reviewed papers on AI in medicine, with links to short summaries of several of them."
 permalink: research
 redirect_from:
 public_date: 2018-11-12 00:00:00

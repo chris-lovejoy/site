@@ -1,5 +1,6 @@
 ---
 title: "Who to hire first for your LLM product team? 3 principles for building LLM product teams"
+description: "Why your first LLM product hires should be generalists, software engineers before AI specialists, and a domain expert who can code."
 permalink: llm-product-team
 redirect_from: 
 public_date: 2025-05-03

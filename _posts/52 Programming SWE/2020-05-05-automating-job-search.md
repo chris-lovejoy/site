@@ -1,6 +1,6 @@
 ---
 title: Automating my job search with Python (Using BeautifulSoup and Selenium)
-excerpt: "How I wrote Python code to collect new data science jobs from Indeed and CWJobs automatically, using BeautifulSoup and Selenium."
+description: "How I wrote Python code to collect new data science jobs from Indeed and CWJobs automatically, using BeautifulSoup and Selenium."
 permalink: job-scraper
 redirect_from:
 public_date: 2020-05-05 00:00:00

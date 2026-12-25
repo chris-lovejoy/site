@@ -1,6 +1,7 @@
 ---
 image: 
 title: 3 Learnings From My Masters Degree So Far
+description: "What a term of machine learning taught me after six years of medicine: adapt how you study, break down overwhelming concepts, and protect sleep."
 permalink: masters
 redirect_from: 
 public_date: 2019-12-01

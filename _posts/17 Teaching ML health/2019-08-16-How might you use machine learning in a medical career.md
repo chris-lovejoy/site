@@ -1,5 +1,6 @@
 ---
 title: How might you use machine learning in a medical career?
+description: "Five ways to combine a clinical background with machine learning, from research to start-ups, with rough requirements and next steps."
 permalink: career
 redirect_from:
 public_date: 2019-08-16 11:57:00

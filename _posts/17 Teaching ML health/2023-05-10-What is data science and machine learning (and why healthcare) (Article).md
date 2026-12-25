@@ -1,7 +1,7 @@
 ---
 image:
 title: What is data science and machine learning? And why healthcare?
-excerpt: "Slides and video on what AI, machine learning and data science are, and why they suit healthcare, with current uses."
+description: "Slides and video on what AI, machine learning and data science are, and why they suit healthcare, with current uses."
 permalink: why-ml-healthcare
 redirect_from:
 public_date: 2023-05-10

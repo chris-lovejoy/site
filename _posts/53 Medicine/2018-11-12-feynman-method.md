@@ -1,5 +1,6 @@
 ---
 title: The Feynman Method
+description: "How to find the gaps in your understanding by explaining a concept to a five-year-old, with a worked example on kidneys and blood pressure."
 permalink: feynman
 redirect_from:
 public_date: 2018-11-12 11:43:00

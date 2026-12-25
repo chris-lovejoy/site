@@ -1,7 +1,7 @@
 ---
 image:
 title: A crowd-sourced list of medical datasets for education
-excerpt: "A crowd-sourced list of medical datasets for teaching machine learning, checked for quality and easy to access."
+description: "A crowd-sourced list of medical datasets for teaching machine learning, checked for quality and easy to access."
 permalink: medical-datasets
 redirect_from:
 public_date: 2023-03-10

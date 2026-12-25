@@ -1,6 +1,7 @@
 ---
 image: 
 title: On Freedom, Purpose and Investors
+description: "How taking investment can cost a founder autonomy, and why I still chose the ambitious start-up idea that needed it."
 permalink: freedom-and-investors
 redirect_from:
 public_date: 2022-01-09

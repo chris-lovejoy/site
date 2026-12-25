@@ -1,6 +1,7 @@
 ---
 image: 
 title: Consumption vs Creation
+description: "Why I alternate between months of input (studying, reading) and months of output (writing, projects), and how each one feeds the other."
 permalink: consumption-creation
 redirect_from: 
 public_date: 2019-12-22

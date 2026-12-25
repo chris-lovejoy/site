@@ -1,5 +1,6 @@
 ---
 title: "Machine learning in medicine in the 2020s: My thoughts"
+description: "How AI could generate, analyse and use medical information, and why I expect slow, steady progress and many failed start-ups this decade."
 permalink: PT2020S
 redirect_from:
 public_date: 2020-01-13 00:00:00

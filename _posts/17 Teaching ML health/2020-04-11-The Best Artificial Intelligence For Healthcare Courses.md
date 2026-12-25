@@ -1,5 +1,6 @@
 ---
 title: The Best Artificial Intelligence For Healthcare Courses
+description: "Three online courses on AI in healthcare compared by cost, content and how much coding you need, as of 2020."
 permalink: ai-courses
 redirect_from:
 public_date: 2020-04-11 00:00:00

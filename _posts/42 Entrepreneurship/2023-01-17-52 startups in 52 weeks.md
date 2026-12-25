@@ -1,6 +1,7 @@
 ---
 image:
 title: "I'm launching 52 startups in 52 weeks"
+description: "Why I set out to launch a startup every week, what I shipped in the first weeks, and why I switched to 12 in 12 months."
 permalink: 52-startups
 redirect_form:
 public_date: 2023-01-17

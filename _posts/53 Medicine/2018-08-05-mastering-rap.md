@@ -1,5 +1,6 @@
 ---
 title: Mastering Rap by Dr Mandeep Singh
+description: "How to get good at rap, by Dr Mandeep Singh: write short verses about mundane things, study the music you hear, and make it harder when you plateau."
 permalink: rap
 redirect_from:
 public_date: 2018-08-05 00:00:00

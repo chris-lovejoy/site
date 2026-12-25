@@ -1,6 +1,7 @@
 ---
 image: 
 title: "Mistakes to avoid - Machine Learning in Healthcare"
+description: "Five common mistakes in healthcare machine learning projects, from asking the wrong question to not planning how to monitor performance."
 permalink: mistakes-avoid-ml-health
 redirect_from:
 public_date: 2022-01-30

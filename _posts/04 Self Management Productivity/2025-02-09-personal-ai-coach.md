@@ -1,5 +1,6 @@
 ---
 title: "I fired my personal coach and built one with AI - it knows me better, gives great advice and saves me $$$ every month"
+description: "How I replaced a £150-a-month human coach with a private AI one in Obsidian that updates its picture of my life, with steps to build your own."
 permalink: personal-ai-coach
 redirect_from: 
 public_date: 2025-02-09 00:00:00

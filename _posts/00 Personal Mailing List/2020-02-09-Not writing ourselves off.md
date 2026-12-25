@@ -1,6 +1,7 @@
 ---
 image: 
 title: Not writing ourselves off
+description: "What finishing coursework with a newborn taught me: however tired I am, never rule out getting something useful done that day."
 permalink: write-off
 redirect_from: 
 public_date: 2020-02-09

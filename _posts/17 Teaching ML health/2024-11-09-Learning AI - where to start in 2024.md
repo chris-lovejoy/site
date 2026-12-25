@@ -1,6 +1,7 @@
 ---
 image:
 title: Learning AI - where to start in 2024
+description: "Where to start with generative AI, deep learning or traditional ML, and why you should learn to code but only need maths for deep learning."
 permalink: learn-ai-in-2024
 redirect_from:
 public_date: 2024-11-09

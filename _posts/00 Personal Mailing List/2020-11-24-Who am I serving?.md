@@ -1,6 +1,7 @@
 ---
 image: 
 title: Who am I serving?
+description: "Using a who, what, where, when and why framework to define my content, and finding I had two distinct audiences."
 permalink: who-am-i-serving
 redirect_from: 
 public_date: 2020-11-24

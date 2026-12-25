@@ -1,6 +1,6 @@
 ---
 title: "How I became a Data Scientist during COVID (as a Doctor): 5 takeaways from an unconventional career transition"
-excerpt: "Five lessons from moving from hospital medicine to a full-time data science job, from finding technical friends to building a portfolio."
+description: "Five lessons from moving from hospital medicine to a full-time data science job, from finding technical friends to building a portfolio."
 permalink: transition
 redirect_from:
 public_date: 2020-08-20 00:00:00

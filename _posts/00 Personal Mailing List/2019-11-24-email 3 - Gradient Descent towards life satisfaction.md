@@ -1,6 +1,7 @@
 ---
 image: 
 title: Gradient Descent towards life satisfaction
+description: "What a machine learning method suggests about improving your life: assess where you are, make one small change, re-assess and repeat."
 permalink: gradient-descent
 redirect_from: 
 public_date: 2019-11-24

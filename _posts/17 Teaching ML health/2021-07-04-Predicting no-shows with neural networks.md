@@ -1,5 +1,6 @@
 ---
 title: Predicting Hospital No-Shows using Neural Networks (Coding Exercise)
+description: "A step-by-step Python exercise: clean real appointment data, train a neural network to predict who won't attend, and measure how well it does."
 permalink: no-shows
 redirect_form:
 public_date: 2021-07-04 00:00:00

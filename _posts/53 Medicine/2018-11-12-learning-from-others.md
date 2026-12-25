@@ -1,5 +1,6 @@
 ---
 title: Learning from Others in Medicine
+description: "The most memorable advice doctors gave me at medical school, from 'neurox, not xerox' to always asking why."
 permalink: bonus-4
 public_date: 2018-11-12 
 categories: [Medicine]

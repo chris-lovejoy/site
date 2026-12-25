@@ -1,6 +1,6 @@
 ---
 title: The Fundamentals of Fast Learning (Part 2)
-excerpt: "How to create the conditions for deep work, by removing distractions and using the Pomodoro Method, and how to keep improving."
+description: "How to create the conditions for deep work, by removing distractions and using the Pomodoro Method, and how to keep improving."
 permalink: chapter-2-part-2
 redirect_from:
 public_date: 2018-10-24 19:25:00

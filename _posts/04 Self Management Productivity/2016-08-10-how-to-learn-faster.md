@@ -1,5 +1,6 @@
 ---
 title: How To Learn Faster In Six Steps
+description: "A six-step cycle for learning anything: choose one thing, set up your environment, prepare, use spaced repetition, test yourself and reflect."
 permalink: learn
 public_date: 2016-08-10 00:00:00
 categories: [Life & learning]

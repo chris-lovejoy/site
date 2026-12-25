@@ -1,7 +1,7 @@
 ---
 image:
 title: A checklist for papers applying machine learning to healthcare
-excerpt: "Questions to ask when reading a paper that applies machine learning to healthcare, covering data, methodology, performance and conclusions."
+description: "Questions to ask when reading a paper that applies machine learning to healthcare, covering data, methodology, performance and conclusions."
 permalink: ml-papers-checklist
 redirect_from: 
 public_date: 2023-09-14

@@ -1,6 +1,7 @@
 ---
 image: 
 title: Starting from Zero
+description: "Why the most important thing is often just to start, and to avoid comparing your early work with other people's finished projects."
 permalink: zero
 redirect_from: 
 public_date: 2019-11-10

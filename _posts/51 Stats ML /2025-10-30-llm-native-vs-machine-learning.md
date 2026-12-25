@@ -1,5 +1,6 @@
 ---
 title: "The new AI playbook: why LLM-native beats traditional ML in verticals"
+description: "Why LLMs cut the time and data needed to build AI for an industry, and four things that define an LLM-native approach."
 permalink: llm-native-vs-traditional-ml
 redirect_from:
 public_date: 2025-10-30

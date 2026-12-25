@@ -1,5 +1,6 @@
 ---
 title: Why should doctors understand machine learning?
+description: "Three reasons for doctors to understand machine learning: explaining it to patients, contributing to research and seeing through the hype."
 permalink: why
 redirect_from:
 public_date: 2019-06-30 00:00:00

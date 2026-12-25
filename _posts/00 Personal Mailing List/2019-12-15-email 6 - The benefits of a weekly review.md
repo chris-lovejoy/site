@@ -1,6 +1,7 @@
 ---
 image: 
 title: A weekly review
+description: "How I review each week in under an hour: what went well, what to improve, and which priority tasks go where in the week ahead."
 permalink: weekly-review
 redirect_from: 
 public_date: 2019-12-15

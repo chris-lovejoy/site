@@ -1,6 +1,7 @@
 ---
 image: 
 title: Know just enough for the next step
+description: "Why it's more efficient to pick a project first and learn only what each step needs, rather than studying all the theory up front."
 permalink: know-enough-next-step
 redirect_from: 
 public_date: 2020-08-09

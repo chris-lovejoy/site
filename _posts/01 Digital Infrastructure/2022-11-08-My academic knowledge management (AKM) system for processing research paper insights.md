@@ -1,5 +1,6 @@
 ---
 title: "The Academic Knowledge Management (AKM) system that 10x'd my research productivity"
+description: "How I published 15 papers without working as an academic, using Zotero and Obsidian to turn reading into notes that build on each other."
 permalink: akm
 public_date: 2022-11-08
 categories: [Life & learning]
