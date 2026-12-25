@@ -69,7 +69,7 @@ export function initWritingList() {
   const input = document.getElementById('writing-search-input');
   const status = document.getElementById('writing-status');
   const topicButtons = [...controls.querySelectorAll('[data-topic]')];
-  // only there when summaries are shown (summaries_everywhere in _config.yml)
+  // only there when summaries are shown (essay_summaries in _config.yml)
   const titlesButton = document.getElementById('writing-titles');
   const sortButtons = [...controls.querySelectorAll('[data-sort]')];
 

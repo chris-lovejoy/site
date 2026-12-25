@@ -1,6 +1,5 @@
 ---
 title: "The Sour Lesson: A Guide to Building AGI-Pilled Products"
-description: "Why the AI products that win compound with model progress, with examples that aged well or badly and a scorecard for your own bets."
 permalink: sour-lesson
 redirect_from:
 public_date: 2026-02-12
