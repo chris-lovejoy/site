@@ -37,7 +37,7 @@
       display: none;
     }
 
-    @include bp.between(bp.get(lg), calc(#{bp.get(xl)} - 1px)) {
+    @include bp.lg {
       width: 65%;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -172,6 +172,13 @@
   border: 1px solid var(--mode-toggle-border-color);
   border-radius: 1rem;
   background: var(--mode-toggle-bg);
+
+  /* centred over the right-hand column, which is a quarter of the width */
+  @include bp.xl {
+    position: absolute;
+    right: calc(12.5% + 0.125rem);
+    transform: translateX(50%);
+  }
 
   &::before {
     content: '';
